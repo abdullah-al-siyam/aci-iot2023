@@ -1,0 +1,63 @@
+{
+ "created_utc": "2026-11-28T11:17:08Z",
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scapy": "2.8.0",
+  "sympy": "1.14.0",
+  "torch": "2.15.0+cu132"
+ },
+ "files": {
+  "eim/PREREGISTRATION_v3.md": "a7637eb305b28fbcafcbdaea9f8a0a76b274a3bebc49dfe80283f71067643e90",
+  "eim/BASELINE_PROTOCOL_v3.md": "98fa8b53077b50db7a75a0098abafb33173bda4134e487a6de23eb9690456a72",
+  "eim/v3/kaggle_baselines.ipynb": "96361d9fd5cab676ad674e0fc4946711cfb5725e8e3fa2c117847694d314fc29",
+  "eim/THIRD_DATASET_SELECTION.md": "b8d8c974285220547320fd36b5178fec0cc4fcceb4ef08396ae240964f21cb1e",
+  "eim/CSE2018_GROUND_TRUTH.md": "e37ba08f12db5df20f628bd73a0cb7e7064888b4883e6bf846aff43c0517f57c",
+  "eim/UNIT_MAP_REVIEW.md": "629a758be85d4cae2ba9184d04e5ea923a5a1a430a718c2651f2ac95abe8b03f",
+  "eim/lab.py": "25f88b29c2b2838352c43f4e67701f106f7be88b1bd6cc46d914028bde6fa8ba",
+  "eim/mine.py": "4fd352c284ec3d09c708841d2611a9c49749c6decdde4e3442e10c0e7329b802",
+  "eim/reduce.py": "f5e492a6b858a645935e5b257eb44dbfe31b15f48720ac7d697f29ac0d754735",
+  "eim/v3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "eim/v3/deps.py": "b80acd3abfee3ca8729217d757b4c62f3bff6ef3c77085b520683e58027e54f0",
+  "eim/v3/eval_reduced_v3.py": "7d5bc7ff77a4d265a446a10958ad54f6c9b294a375f2ce20f3923b1e3cc20b99",
+  "eim/v3/export_baselines.py": "b7f95432d913d8da9ec8e8cf22fa477c026622c923a9b101a8614f39b00608dc",
+  "eim/v3/freeze.py": "31d8a6eddfd20091766136a6183aa1ae1606b633635a98f096fb6a069c92328d",
+  "eim/v3/lab_v3.py": "09ecd0c90cfea08102c059fae4c3f4eeb23fa3724df9baec53b87ca9946a7a4a",
+  "eim/v3/mine_v3.py": "488fdc3fb503204f7b15bd866b9f4884437cc2e949ed7678fe61b04c5c69e8ed",
+  "eim/v3/random_flows.py": "65f507bda0434edb1fce5fd2f20ce93d03cc7a962448a9eefa9f6176bf766dac",
+  "eim/v3/reduce_v3.py": "11649a30f04e7df1fbeb4a7873110a6195123ce1052678f7a0f71f8caa08d74b",
+  "eim/v3/run_v3.py": "c19954814f9a20afd5cf767d55dc5377fa66686b6fc871edb688831bfe969fda",
+  "eim/v3/score_baselines.py": "cc10bd2acd6fb6ca799815df768912b0e74219a1518f2896b5cc80d5d36a9135",
+  "eim/v3/test_negative.py": "02ee09b56ff8f0f45e44b8176fec5533a7a5b2835664f56156d05636bc410395",
+  "eim/v3/test_synthetic.py": "1d9a14a5897f94a38162a2057929e3ea56d897ab5f5c6040f33bb244037f8ef9",
+  "eim/v3/units.py": "9cbd70ce84a305fe4f6e7c184fbd47a11fa2477d281787e6e9b3d32fb0f79767",
+  "pcap_val/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pcap_val/extractor.py": "c1e1343ac8f778f65854710140a4a3adf8ae36c39115ceb0cac8acb334c7e51e",
+  "pcap_val/validate_mutator.py": "d2288c0149950cea4e6e3fd33d576e2e7441e7788dbb3c01593063f379892784",
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/common.py": "1ba434e6d09580230bae2b1dd90c0d5a54341d05d02692fb1da33436c4c2ff75",
+  "src/mutation.py": "e5f79fe8345f2d277845fc0f63409ad775e482bc7bfeda9869a0234057dcf042"
+ },
+ "data": {
+  "aci": {
+   "data/clean/aci_clean.parquet": "f699cd14c924703a4ac42e938f019db89375b42f78c51901644b11b28235cd13"
+  },
+  "aseados": {
+   "data/clean/aseados_clean.parquet": "6a748e5d17daf1c7c12dd63fe40c0b78ccd3dfc725a3090ea897d84a446643ae"
+  },
+  "unsw": {
+   "data/raw/UNSW/unsw_test.csv": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa"
+  },
+  "ciciot": {
+   "data/raw/CICIoT2023/Merged01.csv": "8b43d6552a8cafd3b0ca2cedf6464ca3fe644d7fc9bb5dfe906368f1542792fe"
+  },
+  "cse2018": {
+   "data/raw/CSE-CIC-IDS2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv": "acff8bc61376ee031d80878ee6099e0b1a87a1bd711d8068298421418c9f8147"
+  },
+  "uwf": {
+   "data/raw/UWF-ZeekData22/part-00000-7c2e9adb-5430-4792-a42b-10ff5bbd46e8-c000.snappy.parquet": "a4158d14b8bca292a4a68e7171e5e1505f4170e83a5abf6d400fb6f439bc3b3d"
+  }
+ }
+}
