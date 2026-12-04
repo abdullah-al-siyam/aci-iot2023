@@ -1,0 +1,66 @@
+{
+ "created_utc": "2026-12-04T07:26:38Z",
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scapy": "2.8.0",
+  "sympy": "1.14.0",
+  "torch": "2.15.0+cu132"
+ },
+ "v3_manifest_sha256": "488b0af2cc8ab17b058b475445c0cfdbd305763998f52cd3091563da76b13f38",
+ "files": {
+  "eim/PREREGISTRATION_v4.md": "39f85c571cdac1d82006cd2415611a439d8d46d65a87ab160840e34d4b80d7e0",
+  "eim/v4/audit/labels_author.json": "c709bd2c54bfca364b9df4843fd477822a3b1e0a55d40c746a5f971fed032704",
+  "eim/v4/audit/audit_items_full.json": "37eb162fba6ed8f5f028d896c5f1243c57c7530fb94ad25a4f0bb58537a66b88",
+  "eim/v4/audit/labels_author.sha256": "0f3013703e0cacea9e3f95aeee3bc5525c2cf9d21e3cf61daf1fcdf0b52ff97e",
+  "eim/out/v4/speed/IDENTITY_CHECK.json": "805dd231c0f0ea3cab350a1c85373449f898dc5d48e0bfac771ebb21f843742d",
+  "eim/v4/kaggle_lab_v4.ipynb": "c2547760ab3e44f73ff785373ec013987b3a0ea8a719885ee08789b5b6ef8e26",
+  "eim/lab.py": "25f88b29c2b2838352c43f4e67701f106f7be88b1bd6cc46d914028bde6fa8ba",
+  "eim/mine.py": "4fd352c284ec3d09c708841d2611a9c49749c6decdde4e3442e10c0e7329b802",
+  "eim/reduce.py": "f5e492a6b858a645935e5b257eb44dbfe31b15f48720ac7d697f29ac0d754735",
+  "eim/v3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "eim/v3/deps.py": "b80acd3abfee3ca8729217d757b4c62f3bff6ef3c77085b520683e58027e54f0",
+  "eim/v3/eval_reduced_v3.py": "7d5bc7ff77a4d265a446a10958ad54f6c9b294a375f2ce20f3923b1e3cc20b99",
+  "eim/v3/export_baselines.py": "b7f95432d913d8da9ec8e8cf22fa477c026622c923a9b101a8614f39b00608dc",
+  "eim/v3/freeze.py": "31d8a6eddfd20091766136a6183aa1ae1606b633635a98f096fb6a069c92328d",
+  "eim/v3/lab_v3.py": "09ecd0c90cfea08102c059fae4c3f4eeb23fa3724df9baec53b87ca9946a7a4a",
+  "eim/v3/mine_v3.py": "488fdc3fb503204f7b15bd866b9f4884437cc2e949ed7678fe61b04c5c69e8ed",
+  "eim/v3/random_flows.py": "65f507bda0434edb1fce5fd2f20ce93d03cc7a962448a9eefa9f6176bf766dac",
+  "eim/v3/reduce_v3.py": "11649a30f04e7df1fbeb4a7873110a6195123ce1052678f7a0f71f8caa08d74b",
+  "eim/v3/score_baselines.py": "cc10bd2acd6fb6ca799815df768912b0e74219a1518f2896b5cc80d5d36a9135",
+  "eim/v3/units.py": "9cbd70ce84a305fe4f6e7c184fbd47a11fa2477d281787e6e9b3d32fb0f79767",
+  "eim/v4/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "eim/v4/audit/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "eim/v4/audit/kappa.py": "c650db82d2eca365a8600226f30adf637fe778142d979c64b86b25994debaff2",
+  "eim/v4/audit/label_validity.py": "c80863a611a7363e2b6718ebc7c0d96b2a8b6215a91042c8b628f4cf7e788548",
+  "eim/v4/data_v4.py": "192b737a92f2347ba223a65b309052ced172231f03b41c5c4459be7606102a71",
+  "eim/v4/eval_v4.py": "1c46ee81e4747eb006e3727f4f4bd0b8d80f21cc40463020bb475c37a603e9e2",
+  "eim/v4/freeze_v4.py": "4fb453f42de29c95afd5cee212e28c045287ff941db8f69aa6009a5c311f5a2b",
+  "eim/v4/lab_v4.py": "d77fc7ddd60718c6a2c50df1a1e1ebf641832427d3260f6932a2e65be5650474",
+  "eim/v4/reduce_v4.py": "58faa06f0a89b978cf8f6faaf1f954f370c922ac86e6bfebb3fcd08bd43940f5",
+  "eim/v4/run_v4.py": "329cc552a01ae8569dd9970e569509e4f6abb0b67b78bad07eab59cf34e14dd7",
+  "eim/v4/score_baselines_v4.py": "53fd3e0532cb36189ba439485c4d1c56b3c9dab020811ee6d5ec387ac74c170f",
+  "eim/v4/semantic.py": "1590643121454cbab8fffafb80c7c8aa6a96020cbc6837d9d958e5f5f48494f7",
+  "eim/v4/test_semantic.py": "b14cc9c784f03783b37667227f1b7ba8b43eef5f23e406e66f525b8a912d34e8",
+  "eim/v4/test_v3_suites_on_v4.py": "75d712bfb5a76e51a7beea1adbe3a059ab48cfb8e8bc71922342dceffa02800e",
+  "pcap_val/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pcap_val/extractor.py": "c1e1343ac8f778f65854710140a4a3adf8ae36c39115ceb0cac8acb334c7e51e",
+  "pcap_val/validate_mutator.py": "d2288c0149950cea4e6e3fd33d576e2e7441e7788dbb3c01593063f379892784",
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/common.py": "1ba434e6d09580230bae2b1dd90c0d5a54341d05d02692fb1da33436c4c2ff75",
+  "src/mutation.py": "e5f79fe8345f2d277845fc0f63409ad775e482bc7bfeda9869a0234057dcf042"
+ },
+ "data": {
+  "cse2018thu": {
+   "data/raw/CSE-CIC-IDS2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv": "fa2947a8256d81ee9103ae16139d62d0e17aa23e696ee80d9e76fb51c01c9c4b"
+  },
+  "aci": {
+   "data/clean/aci_clean.parquet": "f699cd14c924703a4ac42e938f019db89375b42f78c51901644b11b28235cd13"
+  },
+  "aseados": {
+   "data/clean/aseados_clean.parquet": "6a748e5d17daf1c7c12dd63fe40c0b78ccd3dfc725a3090ea897d84a446643ae"
+  }
+ }
+}

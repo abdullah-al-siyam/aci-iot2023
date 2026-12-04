@@ -1,0 +1,907 @@
+{
+ "items": [
+  {
+   "id": "R001",
+   "dataset": "cse2018",
+   "relation": "if fwd_pkts = 2: fwd_len_max = 1\u00b7(fwd_bytes \u2212 fwd_len_min)",
+   "support_rows": 2560,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R002",
+   "dataset": "aseados",
+   "relation": "pkt_len_std = pkt_len_var^0.5",
+   "support_rows": 25994,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R003",
+   "dataset": "aci",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts+bwd_pkts) / flow_pkts_s",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R004",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (down_up_ratio+0))",
+   "support_rows": 34773,
+   "hold_rate": 0.9992
+  },
+  {
+   "id": "R005",
+   "dataset": "aci",
+   "relation": "if fwd_pkts = 2: fwd_len_std = 0.707107\u00b7(fwd_len_max \u2212 fwd_len_min)",
+   "support_rows": 2904,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R006",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (bwd_psh+down_up_ratio-1))",
+   "support_rows": 12682,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R007",
+   "dataset": "aseados",
+   "relation": "fwd_iat_max = 0.99998\u00b7idle_max\u00b7g(bwd_psh+rst_cnt), g = u",
+   "support_rows": 3576,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R008",
+   "dataset": "aseados",
+   "relation": "if bwd_bytes = 1: bwd_iat_tot = 1.49931\u00b7(flow_duration \u2212 bwd_iat_mean)",
+   "support_rows": 3020,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R009",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (bwd_psh+down_up_ratio-1))",
+   "support_rows": 12682,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R010",
+   "dataset": "aci",
+   "relation": "flow_duration = 1.00004\u00b7fwd_iat_tot\u00b7g(fwd_urg+subflow_fwd_pkts), g = 1/u",
+   "support_rows": 25553,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R011",
+   "dataset": "aci",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts) / fwd_pkts_s",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R012",
+   "dataset": "aseados",
+   "relation": "pkt_len_mean = 1\u00b7pkt_size_avg\u00b7g(fwd_pkts+bwd_pkts), g = u/(u+1)",
+   "support_rows": 26086,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R013",
+   "dataset": "ciciot",
+   "relation": "number = 1\u00b7(syn_count) / syn_flag_number",
+   "support_rows": 13008,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R014",
+   "dataset": "aci",
+   "relation": "subflow_fwd_byts = floor(fwd_bytes / (fwd_pkts+bwd_pkts+0))",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R015",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (bwd_psh+rst_cnt+0))",
+   "support_rows": 8892,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R016",
+   "dataset": "aci",
+   "relation": "flow_iat_min = 2\u00b7fwd_iat_min\u00b7g(fwd_urg+subflow_fwd_pkts), g = u/(u+1)",
+   "support_rows": 25454,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R017",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (ack_cnt+down_up_ratio-1))",
+   "support_rows": 14129,
+   "hold_rate": 0.9994
+  },
+  {
+   "id": "R018",
+   "dataset": "cse2018",
+   "relation": "fwd_bytes = 1\u00b7fwd_len_mean\u00b7g(fwd_pkts), g = u",
+   "support_rows": 28461,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R019",
+   "dataset": "cse2018",
+   "relation": "pkt_len_std = pkt_len_var^0.5",
+   "support_rows": 28095,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R020",
+   "dataset": "aci",
+   "relation": "flow_byts_s = 1e+06\u00b7(fwd_bytes+bwd_bytes) / flow_duration",
+   "support_rows": 23947,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R021",
+   "dataset": "ciciot",
+   "relation": "rst_count = 1\u00b7number\u00b7g(rst_flag_number), g = u",
+   "support_rows": 6300,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R022",
+   "dataset": "aci",
+   "relation": "flow_iat_max = 0.999976\u00b7fwd_iat_max\u00b7g(fwd_urg+subflow_fwd_pkts), g = u",
+   "support_rows": 25553,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R023",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_len_max = 1\u00b7(fwd_bytes \u2212 fwd_len_min)",
+   "support_rows": 3762,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R024",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (bwd_psh+down_up_ratio-1))",
+   "support_rows": 12682,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R025",
+   "dataset": "aci",
+   "relation": "flow_iat_max = 1.00002\u00b7fwd_iat_max\u00b7g(fwd_urg+subflow_fwd_pkts), g = 1/u",
+   "support_rows": 25553,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R026",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_len_max = 2\u00b7(fwd_len_mean \u2212 fwd_len_min)",
+   "support_rows": 3736,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R027",
+   "dataset": "cse2018",
+   "relation": "flow_duration = 1\u00b7flow_iat_mean\u00b7g(fwd_pkts+bwd_pkts-1), g = u",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R028",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (down_up_ratio+0))",
+   "support_rows": 34773,
+   "hold_rate": 0.9992
+  },
+  {
+   "id": "R029",
+   "dataset": "aci",
+   "relation": "if fwd_pkts = 2: fwd_len_max = 1\u00b7(fwd_bytes \u2212 fwd_len_min)",
+   "support_rows": 4601,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R030",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (bwd_psh+rst_cnt+0))",
+   "support_rows": 8892,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R031",
+   "dataset": "aci",
+   "relation": "flow_iat_mean = 0.999878\u00b7fwd_iat_mean\u00b7g(fwd_urg+subflow_fwd_pkts), g = u",
+   "support_rows": 25553,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R032",
+   "dataset": "aseados",
+   "relation": "down_up_ratio = floor(bwd_pkts / (fwd_pkts+0))",
+   "support_rows": 47320,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R033",
+   "dataset": "aci",
+   "relation": "if fwd_pkts = 2: fwd_len_std = 1.41421\u00b7(fwd_len_max \u2212 fwd_len_mean)",
+   "support_rows": 2904,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R034",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (bwd_psh+fin_cnt+0))",
+   "support_rows": 13255,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R035",
+   "dataset": "cse2018",
+   "relation": "down_up_ratio = floor(bwd_pkts_s / (fwd_pkts_s+0))",
+   "support_rows": 50000,
+   "hold_rate": 0.999
+  },
+  {
+   "id": "R036",
+   "dataset": "aseados",
+   "relation": "if bwd_bytes = 1: flow_duration = 1.50048\u00b7(bwd_iat_tot \u2212 bwd_iat_mean)",
+   "support_rows": 3020,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R037",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (ack_cnt+down_up_ratio-1))",
+   "support_rows": 14129,
+   "hold_rate": 0.9994
+  },
+  {
+   "id": "R038",
+   "dataset": "ciciot",
+   "relation": "std = variance^0.5",
+   "support_rows": 13155,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R039",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (bwd_psh+fin_cnt+0))",
+   "support_rows": 13255,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R040",
+   "dataset": "aci",
+   "relation": "flow_duration = 1\u00b7flow_iat_mean\u00b7g(fwd_pkts+bwd_pkts-1), g = u",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R041",
+   "dataset": "cse2018",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts) / fwd_pkts_s",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R042",
+   "dataset": "cse2018",
+   "relation": "bwd_pkts = 1e-06\u00b7bwd_pkts_s\u00b7g(flow_duration), g = u",
+   "support_rows": 43123,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R043",
+   "dataset": "aci",
+   "relation": "fwd_bytes = 1\u00b7fwd_len_mean\u00b7g(fwd_pkts), g = u",
+   "support_rows": 23316,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R044",
+   "dataset": "aseados",
+   "relation": "if bwd_len_max = 1: flow_duration = 1.50048\u00b7(bwd_iat_tot \u2212 bwd_iat_mean)",
+   "support_rows": 3020,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R045",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (syn_cnt+ack_cnt+0))",
+   "support_rows": 33808,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R046",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 1\u00b7idle_max\u00b7g(bwd_psh+syn_cnt), g = 1/u",
+   "support_rows": 4622,
+   "hold_rate": 0.9996
+  },
+  {
+   "id": "R047",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (syn_cnt+ack_cnt+0))",
+   "support_rows": 33808,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R048",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (bwd_psh+rst_cnt+0))",
+   "support_rows": 8892,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R049",
+   "dataset": "ciciot",
+   "relation": "fin_count = 1\u00b7fin_flag_number\u00b7g(number), g = u",
+   "support_rows": 5816,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R050",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (ack_cnt+down_up_ratio-1))",
+   "support_rows": 14129,
+   "hold_rate": 0.9994
+  },
+  {
+   "id": "R051",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 1\u00b7idle_max\u00b7g(syn_cnt+ack_cnt), g = 1/u",
+   "support_rows": 4801,
+   "hold_rate": 0.9996
+  },
+  {
+   "id": "R052",
+   "dataset": "aci",
+   "relation": "pkt_len_mean = 1\u00b7pkt_size_avg\u00b7g(fwd_pkts+bwd_pkts), g = u/(u+1)",
+   "support_rows": 23947,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R053",
+   "dataset": "aseados",
+   "relation": "flow_duration = 1\u00b7flow_iat_mean\u00b7g(fwd_pkts+bwd_pkts-1), g = u",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R054",
+   "dataset": "aci",
+   "relation": "flow_duration = 1.9995\u00b7fwd_iat_tot\u00b7g(fwd_urg+subflow_fwd_pkts), g = u/(u+1)",
+   "support_rows": 25553,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R055",
+   "dataset": "aseados",
+   "relation": "bwd_pkts = 1e-06\u00b7bwd_pkts_s\u00b7g(flow_duration), g = u",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R056",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (down_up_ratio+0))",
+   "support_rows": 34773,
+   "hold_rate": 0.9993
+  },
+  {
+   "id": "R057",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_bytes = 1\u00b7(fwd_len_max \u2212 fwd_len_min)",
+   "support_rows": 3736,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R058",
+   "dataset": "cse2018",
+   "relation": "fwd_iat_mean = 1\u00b7fwd_iat_tot\u00b7g(fwd_pkts), g = 1/(u-1)",
+   "support_rows": 26865,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R059",
+   "dataset": "cse2018",
+   "relation": "pkt_len_mean = 1\u00b7pkt_size_avg\u00b7g(fwd_pkts+bwd_pkts), g = u/(u+1)",
+   "support_rows": 28476,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R060",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (bwd_psh+down_up_ratio-1))",
+   "support_rows": 12682,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R061",
+   "dataset": "aci",
+   "relation": "flow_iat_mean = 1.99998\u00b7fwd_iat_mean\u00b7g(fwd_urg+subflow_fwd_pkts), g = u/(u+1)",
+   "support_rows": 25553,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R062",
+   "dataset": "aci",
+   "relation": "pkt_len_std = pkt_len_var^0.5",
+   "support_rows": 19810,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R063",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (bwd_psh+fin_cnt+0))",
+   "support_rows": 13255,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R064",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (bwd_psh+rst_cnt+0))",
+   "support_rows": 8892,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R065",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (syn_cnt+ack_cnt+0))",
+   "support_rows": 33808,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R066",
+   "dataset": "aseados",
+   "relation": "if bwd_len_max = 1: bwd_iat_tot = 1.49931\u00b7(flow_duration \u2212 bwd_iat_mean)",
+   "support_rows": 3020,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R067",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (bwd_psh+fin_cnt+0))",
+   "support_rows": 13255,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R068",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (bwd_psh+fin_cnt+0))",
+   "support_rows": 13255,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R069",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 1\u00b7idle_max",
+   "support_rows": 17081,
+   "hold_rate": 0.9999
+  },
+  {
+   "id": "R070",
+   "dataset": "aseados",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts) / fwd_pkts_s",
+   "support_rows": 47320,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R071",
+   "dataset": "aci",
+   "relation": "subflow_bwd_byts = floor(bwd_bytes / (fwd_pkts+bwd_pkts+0))",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R072",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (down_up_ratio+0))",
+   "support_rows": 34773,
+   "hold_rate": 0.9993
+  },
+  {
+   "id": "R073",
+   "dataset": "aci",
+   "relation": "flow_duration = 0.999986\u00b7fwd_iat_tot\u00b7g(fwd_urg+subflow_fwd_pkts), g = u",
+   "support_rows": 25553,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R074",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (bwd_psh+fin_cnt+0))",
+   "support_rows": 13255,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R075",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_len_std = 0.707107\u00b7(fwd_len_max \u2212 fwd_len_min)",
+   "support_rows": 3736,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R076",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (down_up_ratio+0))",
+   "support_rows": 34773,
+   "hold_rate": 0.9993
+  },
+  {
+   "id": "R077",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (bwd_psh+rst_cnt+0))",
+   "support_rows": 8892,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R078",
+   "dataset": "cse2018",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts+bwd_pkts) / flow_pkts_s",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R079",
+   "dataset": "aci",
+   "relation": "flow_iat_min = 1\u00b7fwd_iat_min\u00b7g(fwd_urg+subflow_fwd_pkts), g = 1/u",
+   "support_rows": 25454,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R080",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (down_up_ratio+0))",
+   "support_rows": 34773,
+   "hold_rate": 0.9992
+  },
+  {
+   "id": "R081",
+   "dataset": "aci",
+   "relation": "bwd_bytes = 1\u00b7bwd_len_mean\u00b7g(bwd_pkts), g = u",
+   "support_rows": 14666,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R082",
+   "dataset": "cse2018",
+   "relation": "bwd_iat_mean = 1\u00b7bwd_iat_tot\u00b7g(bwd_pkts), g = 1/(u-1)",
+   "support_rows": 18385,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R083",
+   "dataset": "aseados",
+   "relation": "fwd_iat_mean = 1\u00b7fwd_iat_tot\u00b7g(fwd_pkts), g = 1/(u-1)",
+   "support_rows": 34595,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R084",
+   "dataset": "aseados",
+   "relation": "fwd_bytes = 1\u00b7fwd_len_mean\u00b7g(fwd_pkts), g = u",
+   "support_rows": 22535,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R085",
+   "dataset": "aseados",
+   "relation": "bwd_bytes = 1\u00b7bwd_len_mean\u00b7g(bwd_pkts), g = u",
+   "support_rows": 22623,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R086",
+   "dataset": "aseados",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts+bwd_pkts) / flow_pkts_s",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R087",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (syn_cnt+ack_cnt+0))",
+   "support_rows": 33808,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R088",
+   "dataset": "aci",
+   "relation": "flow_iat_max = 1.99977\u00b7fwd_iat_max\u00b7g(fwd_urg+subflow_fwd_pkts), g = u/(u+1)",
+   "support_rows": 25553,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R089",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (down_up_ratio+0))",
+   "support_rows": 34773,
+   "hold_rate": 0.9992
+  },
+  {
+   "id": "R090",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (bwd_psh+down_up_ratio-1))",
+   "support_rows": 12682,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R091",
+   "dataset": "unsw",
+   "relation": "rate = 1\u00b7(spkts+dpkts-1) / dur",
+   "support_rows": 49177,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R092",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (bwd_psh+down_up_ratio-1))",
+   "support_rows": 12682,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R093",
+   "dataset": "aci",
+   "relation": "down_up_ratio = floor(bwd_pkts / (fwd_pkts+0))",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R094",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (bwd_psh+fin_cnt+0))",
+   "support_rows": 13255,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R095",
+   "dataset": "aci",
+   "relation": "flow_iat_min = 1\u00b7fwd_iat_min\u00b7g(fwd_urg+subflow_fwd_pkts), g = u",
+   "support_rows": 25454,
+   "hold_rate": 0.9991
+  },
+  {
+   "id": "R096",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (down_up_ratio+0))",
+   "support_rows": 34773,
+   "hold_rate": 0.9993
+  },
+  {
+   "id": "R097",
+   "dataset": "aci",
+   "relation": "bwd_iat_mean = 1\u00b7bwd_iat_tot\u00b7g(bwd_pkts), g = 1/(u-1)",
+   "support_rows": 10780,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R098",
+   "dataset": "aci",
+   "relation": "fwd_iat_mean = 1\u00b7fwd_iat_tot\u00b7g(fwd_pkts), g = 1/(u-1)",
+   "support_rows": 38614,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R099",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (ack_cnt+down_up_ratio-1))",
+   "support_rows": 14129,
+   "hold_rate": 0.9994
+  },
+  {
+   "id": "R100",
+   "dataset": "aci",
+   "relation": "flow_pkts_s = fwd_pkts_s + bwd_pkts_s",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R101",
+   "dataset": "cse2018",
+   "relation": "if bwd_pkts = 1: pkt_len_std = 0.57735\u00b7(pkt_len_max \u2212 fwd_len_max)",
+   "support_rows": 7788,
+   "hold_rate": 0.9997
+  },
+  {
+   "id": "R102",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (bwd_psh+fin_cnt+0))",
+   "support_rows": 13255,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R103",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (ack_cnt+down_up_ratio-1))",
+   "support_rows": 14129,
+   "hold_rate": 0.9994
+  },
+  {
+   "id": "R104",
+   "dataset": "unsw",
+   "relation": "tcprtt = synack + ackdat",
+   "support_rows": 22642,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R105",
+   "dataset": "aseados",
+   "relation": "fwd_iat_max = 0.99998\u00b7idle_max\u00b7g(bwd_psh+rst_cnt), g = 1/u",
+   "support_rows": 3576,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R106",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (bwd_psh+rst_cnt+0))",
+   "support_rows": 8892,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R107",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 0.999954\u00b7idle_max\u00b7g(bwd_psh+fin_cnt), g = u",
+   "support_rows": 3563,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R108",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_len_std = 1.41421\u00b7(fwd_len_max \u2212 fwd_len_mean)",
+   "support_rows": 3736,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R109",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_bytes = 2\u00b7(fwd_len_max \u2212 fwd_len_mean)",
+   "support_rows": 3736,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R110",
+   "dataset": "ciciot",
+   "relation": "avg = 1\u00b7(tot_sum) / number",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R111",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 1\u00b7idle_max\u00b7g(bwd_psh+rst_cnt), g = 1/u",
+   "support_rows": 3576,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R112",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (ack_cnt+down_up_ratio-1))",
+   "support_rows": 14129,
+   "hold_rate": 0.9994
+  },
+  {
+   "id": "R113",
+   "dataset": "aseados",
+   "relation": "fwd_iat_max = 1.99996\u00b7idle_max\u00b7g(bwd_psh+rst_cnt), g = u/(u+1)",
+   "support_rows": 3576,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R114",
+   "dataset": "aseados",
+   "relation": "bwd_iat_mean = 1\u00b7bwd_iat_tot\u00b7g(bwd_pkts), g = 1/(u-1)",
+   "support_rows": 29755,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R115",
+   "dataset": "aseados",
+   "relation": "flow_byts_s = 1e+06\u00b7(fwd_bytes+bwd_bytes) / flow_duration",
+   "support_rows": 26086,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R116",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (ack_cnt+down_up_ratio-1))",
+   "support_rows": 14129,
+   "hold_rate": 0.9994
+  },
+  {
+   "id": "R117",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (ack_cnt+down_up_ratio-1))",
+   "support_rows": 14129,
+   "hold_rate": 0.9994
+  },
+  {
+   "id": "R118",
+   "dataset": "cse2018",
+   "relation": "down_up_ratio = floor(bwd_pkts / (fwd_pkts+0))",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R119",
+   "dataset": "aci",
+   "relation": "if syn_cnt = 1: flow_iat_min = 0.999987\u00b7(flow_duration \u2212 fwd_iat_tot)",
+   "support_rows": 4222,
+   "hold_rate": 0.9993
+  },
+  {
+   "id": "R120",
+   "dataset": "cse2018",
+   "relation": "flow_pkts_s = fwd_pkts_s + bwd_pkts_s",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R121",
+   "dataset": "aci",
+   "relation": "bwd_pkts = 1e-06\u00b7bwd_pkts_s\u00b7g(flow_duration), g = u",
+   "support_rows": 24449,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R122",
+   "dataset": "cse2018",
+   "relation": "flow_byts_s = 1e+06\u00b7(fwd_bytes+bwd_bytes) / flow_duration",
+   "support_rows": 28476,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R123",
+   "dataset": "ciciot",
+   "relation": "ack_count = 1\u00b7ack_flag_number\u00b7g(number), g = u",
+   "support_rows": 12822,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R124",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (bwd_psh+down_up_ratio-1))",
+   "support_rows": 12682,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R125",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (bwd_psh+rst_cnt+0))",
+   "support_rows": 8892,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R126",
+   "dataset": "cse2018",
+   "relation": "bwd_bytes = 1\u00b7bwd_len_mean\u00b7g(bwd_pkts), g = u",
+   "support_rows": 26104,
+   "hold_rate": 1.0
+  },
+  {
+   "id": "R127",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (bwd_psh+rst_cnt+0))",
+   "support_rows": 8892,
+   "hold_rate": 0.9998
+  },
+  {
+   "id": "R128",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (bwd_psh+down_up_ratio-1))",
+   "support_rows": 12682,
+   "hold_rate": 0.9995
+  },
+  {
+   "id": "R129",
+   "dataset": "aseados",
+   "relation": "flow_pkts_s = fwd_pkts_s + bwd_pkts_s",
+   "support_rows": 50000,
+   "hold_rate": 1.0
+  }
+ ]
+}

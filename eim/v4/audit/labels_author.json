@@ -1,0 +1,521 @@
+{
+ "labeller": "first author (Claude-assisted, against CICFlowMeter / dataset documentation)",
+ "labels": {
+  "R001": {
+   "label": "definitional",
+   "reason": "two packets: max = total - min"
+  },
+  "R002": {
+   "label": "definitional",
+   "reason": "std is the square root of the variance"
+  },
+  "R003": {
+   "label": "definitional",
+   "reason": "rate = packets / duration"
+  },
+  "R004": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R005": {
+   "label": "convention",
+   "reason": "sample (n-1) std (G1)"
+  },
+  "R006": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R007": {
+   "label": "artefact",
+   "reason": "forward IAT max equals idle max only on a traffic-specific subpopulation"
+  },
+  "R008": {
+   "label": "artefact",
+   "reason": "coefficient 1.5 on a small traffic-specific subpopulation"
+  },
+  "R009": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R010": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R011": {
+   "label": "definitional",
+   "reason": "rate = packets / duration"
+  },
+  "R012": {
+   "label": "convention",
+   "reason": "first packet counted twice in pkt_len_mean (G2)"
+  },
+  "R013": {
+   "label": "convention",
+   "reason": "count = flag value x packet number: an aggregation choice of the extractor, not implied by the documented definitions"
+  },
+  "R014": {
+   "label": "convention",
+   "reason": "subflow bytes = bytes / total packets, integer (H3)"
+  },
+  "R015": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R016": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R017": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R018": {
+   "label": "definitional",
+   "reason": "total = mean x count"
+  },
+  "R019": {
+   "label": "definitional",
+   "reason": "std is the square root of the variance"
+  },
+  "R020": {
+   "label": "definitional",
+   "reason": "byte rate = bytes / duration (us)"
+  },
+  "R021": {
+   "label": "convention",
+   "reason": "count = flag value x packet number: an aggregation choice of the extractor, not implied by the documented definitions"
+  },
+  "R022": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R023": {
+   "label": "definitional",
+   "reason": "two packets: max = total - min"
+  },
+  "R024": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R025": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R026": {
+   "label": "artefact",
+   "reason": "holds only when the smaller packet has length 0"
+  },
+  "R027": {
+   "label": "definitional",
+   "reason": "duration = mean IAT x (n-1)"
+  },
+  "R028": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R029": {
+   "label": "definitional",
+   "reason": "two packets: max = total - min"
+  },
+  "R030": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R031": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R032": {
+   "label": "definitional",
+   "reason": "down/up ratio, integer division (rates share the duration)"
+  },
+  "R033": {
+   "label": "convention",
+   "reason": "sample (n-1) std (G1)"
+  },
+  "R034": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R035": {
+   "label": "definitional",
+   "reason": "down/up ratio, integer division (rates share the duration)"
+  },
+  "R036": {
+   "label": "artefact",
+   "reason": "coefficient 1.5 on a small traffic-specific subpopulation"
+  },
+  "R037": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R038": {
+   "label": "definitional",
+   "reason": "std is the square root of the variance"
+  },
+  "R039": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R040": {
+   "label": "definitional",
+   "reason": "duration = mean IAT x (n-1)"
+  },
+  "R041": {
+   "label": "definitional",
+   "reason": "rate = packets / duration"
+  },
+  "R042": {
+   "label": "definitional",
+   "reason": "packet rate x duration = packets"
+  },
+  "R043": {
+   "label": "definitional",
+   "reason": "total = mean x count"
+  },
+  "R044": {
+   "label": "artefact",
+   "reason": "coefficient 1.5 on a small traffic-specific subpopulation"
+  },
+  "R045": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R046": {
+   "label": "definitional",
+   "reason": "an idle period is an IAT above the activity timeout, so max IAT = max idle"
+  },
+  "R047": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R048": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R049": {
+   "label": "convention",
+   "reason": "count = flag value x packet number: an aggregation choice of the extractor, not implied by the documented definitions"
+  },
+  "R050": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R051": {
+   "label": "definitional",
+   "reason": "an idle period is an IAT above the activity timeout, so max IAT = max idle"
+  },
+  "R052": {
+   "label": "convention",
+   "reason": "first packet counted twice in pkt_len_mean (G2)"
+  },
+  "R053": {
+   "label": "definitional",
+   "reason": "duration = mean IAT x (n-1)"
+  },
+  "R054": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R055": {
+   "label": "definitional",
+   "reason": "packet rate x duration = packets"
+  },
+  "R056": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R057": {
+   "label": "artefact",
+   "reason": "holds only when the smaller packet has length 0"
+  },
+  "R058": {
+   "label": "definitional",
+   "reason": "mean IAT = total IAT / (n-1)"
+  },
+  "R059": {
+   "label": "convention",
+   "reason": "first packet counted twice in pkt_len_mean (G2)"
+  },
+  "R060": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R061": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R062": {
+   "label": "definitional",
+   "reason": "std is the square root of the variance"
+  },
+  "R063": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R064": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R065": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R066": {
+   "label": "artefact",
+   "reason": "coefficient 1.5 on a small traffic-specific subpopulation"
+  },
+  "R067": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R068": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R069": {
+   "label": "definitional",
+   "reason": "an idle period is an IAT above the activity timeout, so max IAT = max idle"
+  },
+  "R070": {
+   "label": "definitional",
+   "reason": "rate = packets / duration"
+  },
+  "R071": {
+   "label": "convention",
+   "reason": "subflow bytes = bytes / total packets, integer (H3)"
+  },
+  "R072": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R073": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R074": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R075": {
+   "label": "convention",
+   "reason": "sample (n-1) std (G1)"
+  },
+  "R076": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R077": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R078": {
+   "label": "definitional",
+   "reason": "rate = packets / duration"
+  },
+  "R079": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R080": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R081": {
+   "label": "definitional",
+   "reason": "total = mean x count"
+  },
+  "R082": {
+   "label": "definitional",
+   "reason": "mean IAT = total IAT / (n-1)"
+  },
+  "R083": {
+   "label": "definitional",
+   "reason": "mean IAT = total IAT / (n-1)"
+  },
+  "R084": {
+   "label": "definitional",
+   "reason": "total = mean x count"
+  },
+  "R085": {
+   "label": "definitional",
+   "reason": "total = mean x count"
+  },
+  "R086": {
+   "label": "definitional",
+   "reason": "rate = packets / duration"
+  },
+  "R087": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R088": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R089": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R090": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R091": {
+   "label": "convention",
+   "reason": "rate uses n-1 packets (implementation choice, undocumented)"
+  },
+  "R092": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R093": {
+   "label": "definitional",
+   "reason": "down/up ratio, integer division (rates share the duration)"
+  },
+  "R094": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R095": {
+   "label": "definitional",
+   "reason": "gate = 1 exactly on unidirectional flows, where flow IAT stats equal forward IAT stats"
+  },
+  "R096": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R097": {
+   "label": "definitional",
+   "reason": "mean IAT = total IAT / (n-1)"
+  },
+  "R098": {
+   "label": "definitional",
+   "reason": "mean IAT = total IAT / (n-1)"
+  },
+  "R099": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R100": {
+   "label": "definitional",
+   "reason": "flow rate = sum of directional rates"
+  },
+  "R101": {
+   "label": "artefact",
+   "reason": "holds for a specific three-packet length pattern"
+  },
+  "R102": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R103": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R104": {
+   "label": "definitional",
+   "reason": "documented: tcprtt = synack + ackdat"
+  },
+  "R105": {
+   "label": "artefact",
+   "reason": "forward IAT max equals idle max only on a traffic-specific subpopulation"
+  },
+  "R106": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R107": {
+   "label": "definitional",
+   "reason": "an idle period is an IAT above the activity timeout, so max IAT = max idle"
+  },
+  "R108": {
+   "label": "convention",
+   "reason": "sample (n-1) std (G1)"
+  },
+  "R109": {
+   "label": "artefact",
+   "reason": "holds only when the smaller packet has length 0"
+  },
+  "R110": {
+   "label": "definitional",
+   "reason": "average = sum / number"
+  },
+  "R111": {
+   "label": "definitional",
+   "reason": "an idle period is an IAT above the activity timeout, so max IAT = max idle"
+  },
+  "R112": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R113": {
+   "label": "artefact",
+   "reason": "forward IAT max equals idle max only on a traffic-specific subpopulation"
+  },
+  "R114": {
+   "label": "definitional",
+   "reason": "mean IAT = total IAT / (n-1)"
+  },
+  "R115": {
+   "label": "definitional",
+   "reason": "byte rate = bytes / duration (us)"
+  },
+  "R116": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R117": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R118": {
+   "label": "definitional",
+   "reason": "down/up ratio, integer division (rates share the duration)"
+  },
+  "R119": {
+   "label": "artefact",
+   "reason": "traffic-specific timing pattern"
+  },
+  "R120": {
+   "label": "definitional",
+   "reason": "flow rate = sum of directional rates"
+  },
+  "R121": {
+   "label": "definitional",
+   "reason": "packet rate x duration = packets"
+  },
+  "R122": {
+   "label": "definitional",
+   "reason": "byte rate = bytes / duration (us)"
+  },
+  "R123": {
+   "label": "convention",
+   "reason": "count = flag value x packet number: an aggregation choice of the extractor, not implied by the documented definitions"
+  },
+  "R124": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R125": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R126": {
+   "label": "definitional",
+   "reason": "total = mean x count"
+  },
+  "R127": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R128": {
+   "label": "artefact",
+   "reason": "active/idle values mostly 0 or single-period; divisor is an unrelated count"
+  },
+  "R129": {
+   "label": "definitional",
+   "reason": "flow rate = sum of directional rates"
+  }
+ }
+}
