@@ -1,0 +1,57 @@
+{
+ "created_utc": "2026-12-04T21:06:25Z",
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scapy": "2.8.0",
+  "sympy": "1.14.0",
+  "torch": "2.15.0+cu132"
+ },
+ "v3_manifest_sha256": "488b0af2cc8ab17b058b475445c0cfdbd305763998f52cd3091563da76b13f38",
+ "v4_manifest_sha256": "9fa00ecd8edfee6f522532211c4fa6fe00938a13cadc39cdc2cd29e765930ee1",
+ "files": {
+  "eim/PREREGISTRATION_v5.md": "b0873629a7d433ecd2844449974f29b70066fd8eca27ef2e2350886aabcb0b07",
+  "eim/out/v5/speed/IDENTITY_CHECK_v5.json": "c09eb27185ecde596a085d4d95f29342fbd13bbdf68b0e5c59a77e777fac6bbd",
+  "eim/v5/kaggle_lab_v5.ipynb": "7c4298ae128c82338ab9772d10a3b6c3dbe37748f0be73aa577bb121a9ece56f",
+  "eim/PREREGISTRATION_v4.sha256": "9fa00ecd8edfee6f522532211c4fa6fe00938a13cadc39cdc2cd29e765930ee1",
+  "eim/lab.py": "25f88b29c2b2838352c43f4e67701f106f7be88b1bd6cc46d914028bde6fa8ba",
+  "eim/mine.py": "4fd352c284ec3d09c708841d2611a9c49749c6decdde4e3442e10c0e7329b802",
+  "eim/reduce.py": "f5e492a6b858a645935e5b257eb44dbfe31b15f48720ac7d697f29ac0d754735",
+  "eim/v3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "eim/v3/deps.py": "b80acd3abfee3ca8729217d757b4c62f3bff6ef3c77085b520683e58027e54f0",
+  "eim/v3/eval_reduced_v3.py": "7d5bc7ff77a4d265a446a10958ad54f6c9b294a375f2ce20f3923b1e3cc20b99",
+  "eim/v3/export_baselines.py": "b7f95432d913d8da9ec8e8cf22fa477c026622c923a9b101a8614f39b00608dc",
+  "eim/v3/freeze.py": "31d8a6eddfd20091766136a6183aa1ae1606b633635a98f096fb6a069c92328d",
+  "eim/v3/lab_v3.py": "09ecd0c90cfea08102c059fae4c3f4eeb23fa3724df9baec53b87ca9946a7a4a",
+  "eim/v3/mine_v3.py": "488fdc3fb503204f7b15bd866b9f4884437cc2e949ed7678fe61b04c5c69e8ed",
+  "eim/v3/random_flows.py": "65f507bda0434edb1fce5fd2f20ce93d03cc7a962448a9eefa9f6176bf766dac",
+  "eim/v3/reduce_v3.py": "11649a30f04e7df1fbeb4a7873110a6195123ce1052678f7a0f71f8caa08d74b",
+  "eim/v3/score_baselines.py": "cc10bd2acd6fb6ca799815df768912b0e74219a1518f2896b5cc80d5d36a9135",
+  "eim/v3/units.py": "9cbd70ce84a305fe4f6e7c184fbd47a11fa2477d281787e6e9b3d32fb0f79767",
+  "eim/v4/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "eim/v4/eval_v4.py": "1c46ee81e4747eb006e3727f4f4bd0b8d80f21cc40463020bb475c37a603e9e2",
+  "eim/v4/semantic.py": "1590643121454cbab8fffafb80c7c8aa6a96020cbc6837d9d958e5f5f48494f7",
+  "eim/v5/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "eim/v5/data_v5.py": "929b284c38164498506adab31b5067cdeea780758342ba9126f5b91d3dd59849",
+  "eim/v5/eval_v5.py": "12b99771c60a660e4c3b81ee391227820b179fb28fdeb7e9958d15da98b3710f",
+  "eim/v5/freeze_v5.py": "a7721d5747d5c60e494939456c5da5a7f809c2171dcd932a1584cab81547cff8",
+  "eim/v5/lab_v5.py": "4de054e761f65aa8fea1903cedd7b0ccc968f0d58a588bae2e19c9fe05013fdb",
+  "eim/v5/reduce_v5.py": "726f093e3d96756a5158c9cb42afec0d2501d655ce53bc65e0a60dca92957b23",
+  "eim/v5/run_v5.py": "f63ca464a2ce028b088804e169758229ed734f5c738b3b2ad012fcd2a3bbcc96",
+  "eim/v5/score_baselines_v5.py": "c730bf7591ceafae2f84773e3b1c9469f5f76ce5a4eab71f3572a91cd790379c",
+  "eim/v5/test_v3_suites_on_v5.py": "b51174d838c0326605fa4d07896945573940476f0ad43b512a0011f60857fc17",
+  "pcap_val/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pcap_val/extractor.py": "c1e1343ac8f778f65854710140a4a3adf8ae36c39115ceb0cac8acb334c7e51e",
+  "pcap_val/validate_mutator.py": "d2288c0149950cea4e6e3fd33d576e2e7441e7788dbb3c01593063f379892784",
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/common.py": "1ba434e6d09580230bae2b1dd90c0d5a54341d05d02692fb1da33436c4c2ff75",
+  "src/mutation.py": "e5f79fe8345f2d277845fc0f63409ad775e482bc7bfeda9869a0234057dcf042"
+ },
+ "data": {
+  "cic2017": {
+   "data/raw/CIC-IDS2017/Friday-WorkingHours-Morning.pcap_ISCX.csv": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000"
+  }
+ }
+}

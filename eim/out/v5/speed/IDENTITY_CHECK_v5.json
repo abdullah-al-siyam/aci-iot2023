@@ -1,0 +1,39 @@
+{
+ "rule": "S1: reduce_v5 with D1 off (EIM_V4_COMPAT=1) must equal v4: exactly against reduce_v4 run on the same machine from the same inputs; for the slowest variant (v4 run only on Kaggle), relation by relation (logs, copy classes, every relation text/kind/scope/support; floats to 1e-9 relative)",
+ "exact_same_machine": [
+  {
+   "inputs": "lab d1-dupyes-sftotal-flfirst (seed 31)",
+   "identical": true,
+   "v4_reduce_s": 113.4,
+   "v5_reduce_s": 95.2
+  },
+  {
+   "inputs": "lab d1-dupyes-sffloor-flfirst (seed 31)",
+   "identical": true,
+   "v4_reduce_s": 544.9,
+   "v5_reduce_s": 202.1
+  },
+  {
+   "inputs": "ACI seed 0",
+   "identical": true,
+   "v5_reduce_s": 48.6
+  },
+  {
+   "inputs": "ASEADOS seed 0",
+   "identical": true,
+   "v5_reduce_s": 45.7
+  }
+ ],
+ "cross_machine": {
+  "inputs": "lab d1-dupyes-sffloor-flcount (seed 31) vs Kaggle v4 output",
+  "logs_equal": true,
+  "relation_texts_equal_all_lists": true,
+  "conditional_basis": 407,
+  "differences": "46 conditional-basis entries differ only in the last digits of fitted constants (<= 2e-15 relative) and in the 'substitutable' flag annotation; the same kind of difference exists between reduce_v4 run here and reduce_v4 on Kaggle for d1-dupyes-sftotal-flfirst (miner floating point differs across machines)",
+  "v4_kaggle_reduce_s": 24078.2,
+  "v5_here_reduce_s": 5144.2,
+  "first_attempt": "run 1 (5303.7 s) gave the same comparison; a still earlier attempt ran out of memory before cache bounds were added"
+ },
+ "all_pass": true,
+ "reduce_v5_sha256": "726f093e3d96756a5158c9cb42afec0d2501d655ce53bc65e0a60dca92957b23"
+}

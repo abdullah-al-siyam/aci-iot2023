@@ -1,0 +1,1733 @@
+{
+ "n_items": 129,
+ "n_assessable": 117,
+ "defconv_assessable": 65,
+ "defconv_hold_share": 0.6461538461538462,
+ "artefact_assessable": 52,
+ "artefact_fail_share": 1.0,
+ "kappa_label_vs_behaviour": 0.6187845303867404,
+ "kappa_ci95": [
+  0.4851485148514851,
+  0.7470908111516199
+ ],
+ "pass_": false,
+ "rules": [
+  {
+   "id": "R001",
+   "dataset": "cse2018",
+   "relation": "if fwd_pkts = 2: fwd_len_max = 1\u00b7(fwd_bytes \u2212 fwd_len_min)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 2598
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 12413
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R002",
+   "dataset": "aseados",
+   "relation": "pkt_len_std = pkt_len_var^0.5",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R003",
+   "dataset": "aci",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts+bwd_pkts) / flow_pkts_s",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R004",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (down_up_ratio+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2960
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R005",
+   "dataset": "aci",
+   "relation": "if fwd_pkts = 2: fwd_len_std = 0.707107\u00b7(fwd_len_max \u2212 fwd_len_min)",
+   "label": "convention",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 2598
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R006",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (bwd_psh+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3976
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R007",
+   "dataset": "aseados",
+   "relation": "fwd_iat_max = 0.99998\u00b7idle_max\u00b7g(bwd_psh+rst_cnt), g = u",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R008",
+   "dataset": "aseados",
+   "relation": "if bwd_bytes = 1: bwd_iat_tot = 1.49931\u00b7(flow_duration \u2212 bwd_iat_mean)",
+   "label": "artefact",
+   "T1": {
+    "assessable": false,
+    "holds": null,
+    "rows": 0
+   },
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R009",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (bwd_psh+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3976
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R010",
+   "dataset": "aci",
+   "relation": "flow_duration = 1.00004\u00b7fwd_iat_tot\u00b7g(fwd_urg+subflow_fwd_pkts), g = 1/u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3907
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R011",
+   "dataset": "aci",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts) / fwd_pkts_s",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R012",
+   "dataset": "aseados",
+   "relation": "pkt_len_mean = 1\u00b7pkt_size_avg\u00b7g(fwd_pkts+bwd_pkts), g = u/(u+1)",
+   "label": "convention",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R013",
+   "dataset": "ciciot",
+   "relation": "number = 1\u00b7(syn_count) / syn_flag_number",
+   "label": "convention",
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R014",
+   "dataset": "aci",
+   "relation": "subflow_fwd_byts = floor(fwd_bytes / (fwd_pkts+bwd_pkts+0))",
+   "label": "convention",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R015",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (bwd_psh+rst_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R016",
+   "dataset": "aci",
+   "relation": "flow_iat_min = 2\u00b7fwd_iat_min\u00b7g(fwd_urg+subflow_fwd_pkts), g = u/(u+1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R017",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (ack_cnt+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3681
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R018",
+   "dataset": "cse2018",
+   "relation": "fwd_bytes = 1\u00b7fwd_len_mean\u00b7g(fwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R019",
+   "dataset": "cse2018",
+   "relation": "pkt_len_std = pkt_len_var^0.5",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R020",
+   "dataset": "aci",
+   "relation": "flow_byts_s = 1e+06\u00b7(fwd_bytes+bwd_bytes) / flow_duration",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 5873
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R021",
+   "dataset": "ciciot",
+   "relation": "rst_count = 1\u00b7number\u00b7g(rst_flag_number), g = u",
+   "label": "convention",
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R022",
+   "dataset": "aci",
+   "relation": "flow_iat_max = 0.999976\u00b7fwd_iat_max\u00b7g(fwd_urg+subflow_fwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R023",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_len_max = 1\u00b7(fwd_bytes \u2212 fwd_len_min)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 2598
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R024",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (bwd_psh+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3976
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R025",
+   "dataset": "aci",
+   "relation": "flow_iat_max = 1.00002\u00b7fwd_iat_max\u00b7g(fwd_urg+subflow_fwd_pkts), g = 1/u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3907
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R026",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_len_max = 2\u00b7(fwd_len_mean \u2212 fwd_len_min)",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2598
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R027",
+   "dataset": "cse2018",
+   "relation": "flow_duration = 1\u00b7flow_iat_mean\u00b7g(fwd_pkts+bwd_pkts-1), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R028",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (down_up_ratio+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2960
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R029",
+   "dataset": "aci",
+   "relation": "if fwd_pkts = 2: fwd_len_max = 1\u00b7(fwd_bytes \u2212 fwd_len_min)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 2598
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R030",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (bwd_psh+rst_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R031",
+   "dataset": "aci",
+   "relation": "flow_iat_mean = 0.999878\u00b7fwd_iat_mean\u00b7g(fwd_urg+subflow_fwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R032",
+   "dataset": "aseados",
+   "relation": "down_up_ratio = floor(bwd_pkts / (fwd_pkts+0))",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R033",
+   "dataset": "aci",
+   "relation": "if fwd_pkts = 2: fwd_len_std = 1.41421\u00b7(fwd_len_max \u2212 fwd_len_mean)",
+   "label": "convention",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 2598
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R034",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (bwd_psh+fin_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1822
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R035",
+   "dataset": "cse2018",
+   "relation": "down_up_ratio = floor(bwd_pkts_s / (fwd_pkts_s+0))",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": false,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R036",
+   "dataset": "aseados",
+   "relation": "if bwd_bytes = 1: flow_duration = 1.50048\u00b7(bwd_iat_tot \u2212 bwd_iat_mean)",
+   "label": "artefact",
+   "T1": {
+    "assessable": false,
+    "holds": null,
+    "rows": 0
+   },
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R037",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (ack_cnt+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3681
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R038",
+   "dataset": "ciciot",
+   "relation": "std = variance^0.5",
+   "label": "definitional",
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R039",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (bwd_psh+fin_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1822
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R040",
+   "dataset": "aci",
+   "relation": "flow_duration = 1\u00b7flow_iat_mean\u00b7g(fwd_pkts+bwd_pkts-1), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R041",
+   "dataset": "cse2018",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts) / fwd_pkts_s",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R042",
+   "dataset": "cse2018",
+   "relation": "bwd_pkts = 1e-06\u00b7bwd_pkts_s\u00b7g(flow_duration), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R043",
+   "dataset": "aci",
+   "relation": "fwd_bytes = 1\u00b7fwd_len_mean\u00b7g(fwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R044",
+   "dataset": "aseados",
+   "relation": "if bwd_len_max = 1: flow_duration = 1.50048\u00b7(bwd_iat_tot \u2212 bwd_iat_mean)",
+   "label": "artefact",
+   "T1": {
+    "assessable": false,
+    "holds": null,
+    "rows": 1
+   },
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R045",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (syn_cnt+ack_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3067
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R046",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 1\u00b7idle_max\u00b7g(bwd_psh+syn_cnt), g = 1/u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1806
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R047",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (syn_cnt+ack_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3067
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R048",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (bwd_psh+rst_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R049",
+   "dataset": "ciciot",
+   "relation": "fin_count = 1\u00b7fin_flag_number\u00b7g(number), g = u",
+   "label": "convention",
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R050",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (ack_cnt+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3681
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R051",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 1\u00b7idle_max\u00b7g(syn_cnt+ack_cnt), g = 1/u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3067
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R052",
+   "dataset": "aci",
+   "relation": "pkt_len_mean = 1\u00b7pkt_size_avg\u00b7g(fwd_pkts+bwd_pkts), g = u/(u+1)",
+   "label": "convention",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R053",
+   "dataset": "aseados",
+   "relation": "flow_duration = 1\u00b7flow_iat_mean\u00b7g(fwd_pkts+bwd_pkts-1), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R054",
+   "dataset": "aci",
+   "relation": "flow_duration = 1.9995\u00b7fwd_iat_tot\u00b7g(fwd_urg+subflow_fwd_pkts), g = u/(u+1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R055",
+   "dataset": "aseados",
+   "relation": "bwd_pkts = 1e-06\u00b7bwd_pkts_s\u00b7g(flow_duration), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R056",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (down_up_ratio+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2960
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R057",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_bytes = 1\u00b7(fwd_len_max \u2212 fwd_len_min)",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2598
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R058",
+   "dataset": "cse2018",
+   "relation": "fwd_iat_mean = 1\u00b7fwd_iat_tot\u00b7g(fwd_pkts), g = 1/(u-1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 5133
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 33951
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R059",
+   "dataset": "cse2018",
+   "relation": "pkt_len_mean = 1\u00b7pkt_size_avg\u00b7g(fwd_pkts+bwd_pkts), g = u/(u+1)",
+   "label": "convention",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R060",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (bwd_psh+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3976
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R061",
+   "dataset": "aci",
+   "relation": "flow_iat_mean = 1.99998\u00b7fwd_iat_mean\u00b7g(fwd_urg+subflow_fwd_pkts), g = u/(u+1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R062",
+   "dataset": "aci",
+   "relation": "pkt_len_std = pkt_len_var^0.5",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R063",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (bwd_psh+fin_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1822
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R064",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (bwd_psh+rst_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R065",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (syn_cnt+ack_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3067
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R066",
+   "dataset": "aseados",
+   "relation": "if bwd_len_max = 1: bwd_iat_tot = 1.49931\u00b7(flow_duration \u2212 bwd_iat_mean)",
+   "label": "artefact",
+   "T1": {
+    "assessable": false,
+    "holds": null,
+    "rows": 1
+   },
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R067",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (bwd_psh+fin_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1822
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R068",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (bwd_psh+fin_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1822
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R069",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 1\u00b7idle_max",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R070",
+   "dataset": "aseados",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts) / fwd_pkts_s",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R071",
+   "dataset": "aci",
+   "relation": "subflow_bwd_byts = floor(bwd_bytes / (fwd_pkts+bwd_pkts+0))",
+   "label": "convention",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R072",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (down_up_ratio+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2960
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R073",
+   "dataset": "aci",
+   "relation": "flow_duration = 0.999986\u00b7fwd_iat_tot\u00b7g(fwd_urg+subflow_fwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R074",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (bwd_psh+fin_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1822
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R075",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_len_std = 0.707107\u00b7(fwd_len_max \u2212 fwd_len_min)",
+   "label": "convention",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 2598
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R076",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (down_up_ratio+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2960
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R077",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (bwd_psh+rst_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R078",
+   "dataset": "cse2018",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts+bwd_pkts) / flow_pkts_s",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R079",
+   "dataset": "aci",
+   "relation": "flow_iat_min = 1\u00b7fwd_iat_min\u00b7g(fwd_urg+subflow_fwd_pkts), g = 1/u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3907
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R080",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_mean / (down_up_ratio+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2960
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R081",
+   "dataset": "aci",
+   "relation": "bwd_bytes = 1\u00b7bwd_len_mean\u00b7g(bwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R082",
+   "dataset": "cse2018",
+   "relation": "bwd_iat_mean = 1\u00b7bwd_iat_tot\u00b7g(bwd_pkts), g = 1/(u-1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 5151
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 31574
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R083",
+   "dataset": "aseados",
+   "relation": "fwd_iat_mean = 1\u00b7fwd_iat_tot\u00b7g(fwd_pkts), g = 1/(u-1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 5133
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R084",
+   "dataset": "aseados",
+   "relation": "fwd_bytes = 1\u00b7fwd_len_mean\u00b7g(fwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R085",
+   "dataset": "aseados",
+   "relation": "bwd_bytes = 1\u00b7bwd_len_mean\u00b7g(bwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R086",
+   "dataset": "aseados",
+   "relation": "flow_duration = 1e+06\u00b7(fwd_pkts+bwd_pkts) / flow_pkts_s",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R087",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (syn_cnt+ack_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3067
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R088",
+   "dataset": "aci",
+   "relation": "flow_iat_max = 1.99977\u00b7fwd_iat_max\u00b7g(fwd_urg+subflow_fwd_pkts), g = u/(u+1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R089",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_mean / (down_up_ratio+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2960
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R090",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (bwd_psh+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3976
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R091",
+   "dataset": "unsw",
+   "relation": "rate = 1\u00b7(spkts+dpkts-1) / dur",
+   "label": "convention",
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R092",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (bwd_psh+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3976
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R093",
+   "dataset": "aci",
+   "relation": "down_up_ratio = floor(bwd_pkts / (fwd_pkts+0))",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R094",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (bwd_psh+fin_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1822
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R095",
+   "dataset": "aci",
+   "relation": "flow_iat_min = 1\u00b7fwd_iat_min\u00b7g(fwd_urg+subflow_fwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R096",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (down_up_ratio+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2960
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R097",
+   "dataset": "aci",
+   "relation": "bwd_iat_mean = 1\u00b7bwd_iat_tot\u00b7g(bwd_pkts), g = 1/(u-1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 5151
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R098",
+   "dataset": "aci",
+   "relation": "fwd_iat_mean = 1\u00b7fwd_iat_tot\u00b7g(fwd_pkts), g = 1/(u-1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 5133
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R099",
+   "dataset": "aseados",
+   "relation": "idle_max = floor(idle_min / (ack_cnt+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3681
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R100",
+   "dataset": "aci",
+   "relation": "flow_pkts_s = fwd_pkts_s + bwd_pkts_s",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R101",
+   "dataset": "cse2018",
+   "relation": "if bwd_pkts = 1: pkt_len_std = 0.57735\u00b7(pkt_len_max \u2212 fwd_len_max)",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 849
+   },
+   "T2": {
+    "assessable": true,
+    "holds": false,
+    "rows": 18426
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R102",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (bwd_psh+fin_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1822
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R103",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (ack_cnt+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3681
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R104",
+   "dataset": "unsw",
+   "relation": "tcprtt = synack + ackdat",
+   "label": "definitional",
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R105",
+   "dataset": "aseados",
+   "relation": "fwd_iat_max = 0.99998\u00b7idle_max\u00b7g(bwd_psh+rst_cnt), g = 1/u",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R106",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (bwd_psh+rst_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R107",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 0.999954\u00b7idle_max\u00b7g(bwd_psh+fin_cnt), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R108",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_len_std = 1.41421\u00b7(fwd_len_max \u2212 fwd_len_mean)",
+   "label": "convention",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 2598
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R109",
+   "dataset": "aseados",
+   "relation": "if fwd_pkts = 2: fwd_bytes = 2\u00b7(fwd_len_max \u2212 fwd_len_mean)",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2598
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R110",
+   "dataset": "ciciot",
+   "relation": "avg = 1\u00b7(tot_sum) / number",
+   "label": "definitional",
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R111",
+   "dataset": "aseados",
+   "relation": "flow_iat_max = 1\u00b7idle_max\u00b7g(bwd_psh+rst_cnt), g = 1/u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R112",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (ack_cnt+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3681
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R113",
+   "dataset": "aseados",
+   "relation": "fwd_iat_max = 1.99996\u00b7idle_max\u00b7g(bwd_psh+rst_cnt), g = u/(u+1)",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R114",
+   "dataset": "aseados",
+   "relation": "bwd_iat_mean = 1\u00b7bwd_iat_tot\u00b7g(bwd_pkts), g = 1/(u-1)",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 5151
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R115",
+   "dataset": "aseados",
+   "relation": "flow_byts_s = 1e+06\u00b7(fwd_bytes+bwd_bytes) / flow_duration",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 5873
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R116",
+   "dataset": "aseados",
+   "relation": "idle_min = floor(idle_max / (ack_cnt+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3681
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R117",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (ack_cnt+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3681
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R118",
+   "dataset": "cse2018",
+   "relation": "down_up_ratio = floor(bwd_pkts / (fwd_pkts+0))",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R119",
+   "dataset": "aci",
+   "relation": "if syn_cnt = 1: flow_iat_min = 0.999987\u00b7(flow_duration \u2212 fwd_iat_tot)",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 2074
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R120",
+   "dataset": "cse2018",
+   "relation": "flow_pkts_s = fwd_pkts_s + bwd_pkts_s",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R121",
+   "dataset": "aci",
+   "relation": "bwd_pkts = 1e-06\u00b7bwd_pkts_s\u00b7g(flow_duration), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R122",
+   "dataset": "cse2018",
+   "relation": "flow_byts_s = 1e+06\u00b7(fwd_bytes+bwd_bytes) / flow_duration",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 5873
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R123",
+   "dataset": "ciciot",
+   "relation": "ack_count = 1\u00b7ack_flag_number\u00b7g(number), g = u",
+   "label": "convention",
+   "assessable": false,
+   "holds": null
+  },
+  {
+   "id": "R124",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_min / (bwd_psh+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3976
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R125",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_mean / (bwd_psh+rst_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R126",
+   "dataset": "cse2018",
+   "relation": "bwd_bytes = 1\u00b7bwd_len_mean\u00b7g(bwd_pkts), g = u",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "T2": {
+    "assessable": true,
+    "holds": true,
+    "rows": 50000
+   },
+   "assessable": true,
+   "holds": true
+  },
+  {
+   "id": "R127",
+   "dataset": "aseados",
+   "relation": "active_min = floor(active_max / (bwd_psh+rst_cnt+0))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 1797
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R128",
+   "dataset": "aseados",
+   "relation": "active_max = floor(active_mean / (bwd_psh+down_up_ratio-1))",
+   "label": "artefact",
+   "T1": {
+    "assessable": true,
+    "holds": false,
+    "rows": 3976
+   },
+   "assessable": true,
+   "holds": false
+  },
+  {
+   "id": "R129",
+   "dataset": "aseados",
+   "relation": "flow_pkts_s = fwd_pkts_s + bwd_pkts_s",
+   "label": "definitional",
+   "T1": {
+    "assessable": true,
+    "holds": true,
+    "rows": 6000
+   },
+   "assessable": true,
+   "holds": true
+  }
+ ]
+}
