@@ -1,0 +1,14 @@
+{
+ "note": "Amendment A1 check on SYNTHETIC dry-run inputs only (seeds 101-103): EIM v6 (mining, reduction, step C) with A1 applied vs the rule lists of the frozen code in the step D dry-run",
+ "reference": "bridge/dryrun_out/stepd/pipeline_run1.json (results.<ds>.step_D.rules)",
+ "aseados": {
+  "rules_with_A1": 282,
+  "rules_frozen": 282,
+  "identical": true
+ },
+ "aci": {
+  "rules_with_A1": 408,
+  "rules_frozen": 408,
+  "identical": true
+ }
+}

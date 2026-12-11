@@ -1,0 +1,34 @@
+2026-12-11T06:43:25+00:00 START manifest verified: 56 files, manifest sha256 7dc26c0c5396080eba612f6a2383520bf69284ae7e08a0b33bb0f5e7cefde63c
+2026-12-11T06:43:25+00:00 [aseados] loading inputs
+Traceback (most recent call last):
+  File "/home/claude/ws/bridge/run_bridge.py", line 93, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/ws/bridge/run_bridge.py", line 79, in main
+    res, meta = STY.run_dataset(ds, inp, H, log=log)
+                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ws/bridge/study.py", line 228, in run_dataset
+    R, Rc, elog = PL.eim_rules(ds, F, Xtr, inp["Xval"])
+                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ws/bridge/pipeline.py", line 26, in eim_rules
+    R = reduce_v5(ds, F, disc, hold, M, inv, np.random.default_rng(0), 2); timing["reduce"] = round(time.time() - t0, 1)
+  File "/home/claude/ws/eim/v5/reduce_v5.py", line 599, in reduce_v5
+    cB, cd = build(cond, gB)
+             ~~~~~^^^^^^^^^^
+  File "/home/claude/ws/eim/v5/reduce_v5.py", line 565, in build
+    used = derivable(r, prior + B, calc, support_of, hold_on, cond_of)
+  File "/home/claude/ws/eim/v5/reduce_v5.py", line 378, in derivable
+    for lhs, rhs, q, divs in calc.try_derive(r, order):
+                             ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/claude/ws/eim/v5/reduce_v5.py", line 355, in try_derive
+    yield from rec(0, eq[0], eq[1], [den(eq[1])])
+  File "/home/claude/ws/eim/v5/reduce_v5.py", line 354, in rec
+    yield from rec(i + 1, self.sub(lhs, sy, expr), self.sub(rhs, sy, expr), divs + [den(expr), den(beq[1])])
+  File "/home/claude/ws/eim/v5/reduce_v5.py", line 354, in rec
+    yield from rec(i + 1, self.sub(lhs, sy, expr), self.sub(rhs, sy, expr), divs + [den(expr), den(beq[1])])
+  File "/home/claude/ws/eim/v5/reduce_v5.py", line 346, in rec
+    yield lhs, rhs, float(q), divs + [den(lhs), den(rhs)]
+                    ~~~~~^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/core/expr.py", line 374, in __float__
+    raise TypeError("Cannot convert complex to float")
+TypeError: Cannot convert complex to float
