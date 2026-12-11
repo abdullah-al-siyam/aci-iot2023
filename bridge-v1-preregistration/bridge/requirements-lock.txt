@@ -1,0 +1,13 @@
+# Exact versions used for the bridge step D dry-run and study run (Python 3.13.18, Linux x86_64, CPU).
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+torch==2.15.0
+sympy==1.14.0
+z3-solver==5.5.0.0
+scapy==2.8.0
+lightgbm==4.7.0
+xgboost==3.4.1
+scikit-learn==1.9.1
+pyarrow==26.0.1
+cicflowmeter==0.5.0

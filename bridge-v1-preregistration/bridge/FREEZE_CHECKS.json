@@ -1,0 +1,121 @@
+{
+ "created_utc": "2026-12-11T06:20:34+00:00",
+ "manifest_files": 56,
+ "manifest_sha256": "7dc26c0c5396080eba612f6a2383520bf69284ae7e08a0b33bb0f5e7cefde63c",
+ "eim_v6_code_used_by_bridge_vs_v6_manifest": {
+  "eim/mine.py": {
+   "v6_manifest": "4fd352c284ec3d09c708841d2611a9c49749c6decdde4e3442e10c0e7329b802",
+   "today": "4fd352c284ec3d09c708841d2611a9c49749c6decdde4e3442e10c0e7329b802",
+   "same": true
+  },
+  "eim/v3/__init__.py": {
+   "v6_manifest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "today": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "same": true
+  },
+  "eim/v3/mine_v3.py": {
+   "v6_manifest": "488fdc3fb503204f7b15bd866b9f4884437cc2e949ed7678fe61b04c5c69e8ed",
+   "today": "488fdc3fb503204f7b15bd866b9f4884437cc2e949ed7678fe61b04c5c69e8ed",
+   "same": true
+  },
+  "eim/v3/score_baselines.py": {
+   "v6_manifest": "cc10bd2acd6fb6ca799815df768912b0e74219a1518f2896b5cc80d5d36a9135",
+   "today": "cc10bd2acd6fb6ca799815df768912b0e74219a1518f2896b5cc80d5d36a9135",
+   "same": true
+  },
+  "eim/v3/units.py": {
+   "v6_manifest": "9cbd70ce84a305fe4f6e7c184fbd47a11fa2477d281787e6e9b3d32fb0f79767",
+   "today": "9cbd70ce84a305fe4f6e7c184fbd47a11fa2477d281787e6e9b3d32fb0f79767",
+   "same": true
+  },
+  "eim/v4/__init__.py": {
+   "v6_manifest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "today": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "same": true
+  },
+  "eim/v4/semantic.py": {
+   "v6_manifest": "1590643121454cbab8fffafb80c7c8aa6a96020cbc6837d9d958e5f5f48494f7",
+   "today": "1590643121454cbab8fffafb80c7c8aa6a96020cbc6837d9d958e5f5f48494f7",
+   "same": true
+  },
+  "eim/v5/__init__.py": {
+   "v6_manifest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "today": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "same": true
+  },
+  "eim/v6/__init__.py": {
+   "v6_manifest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "today": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "same": true
+  },
+  "eim/v6/confirm_v6.py": {
+   "v6_manifest": "cc0aa4bc1909a620059e8493dc94446233bae2f8f2e18e062bdd796d2bb52038",
+   "today": "cc0aa4bc1909a620059e8493dc94446233bae2f8f2e18e062bdd796d2bb52038",
+   "same": true
+  },
+  "eim/v6/score_v6.py": {
+   "v6_manifest": "601f752a04290c36a19e25e9975ff71c20bb1f4789c3ba63b92dc74e152c7e9c",
+   "today": "601f752a04290c36a19e25e9975ff71c20bb1f4789c3ba63b92dc74e152c7e9c",
+   "same": true
+  },
+  "pcap_val/__init__.py": {
+   "v6_manifest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "today": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "same": true
+  },
+  "pcap_val/extractor.py": {
+   "v6_manifest": "c1e1343ac8f778f65854710140a4a3adf8ae36c39115ceb0cac8acb334c7e51e",
+   "today": "c1e1343ac8f778f65854710140a4a3adf8ae36c39115ceb0cac8acb334c7e51e",
+   "same": true
+  },
+  "pcap_val/validate_mutator.py": {
+   "v6_manifest": "d2288c0149950cea4e6e3fd33d576e2e7441e7788dbb3c01593063f379892784",
+   "today": "d2288c0149950cea4e6e3fd33d576e2e7441e7788dbb3c01593063f379892784",
+   "same": true
+  },
+  "src/__init__.py": {
+   "v6_manifest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "today": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "same": true
+  },
+  "src/common.py": {
+   "v6_manifest": "1ba434e6d09580230bae2b1dd90c0d5a54341d05d02692fb1da33436c4c2ff75",
+   "today": "1ba434e6d09580230bae2b1dd90c0d5a54341d05d02692fb1da33436c4c2ff75",
+   "same": true
+  },
+  "src/mutation.py": {
+   "v6_manifest": "e5f79fe8345f2d277845fc0f63409ad775e482bc7bfeda9869a0234057dcf042",
+   "today": "e5f79fe8345f2d277845fc0f63409ad775e482bc7bfeda9869a0234057dcf042",
+   "same": true
+  },
+  "eim/v5/reduce_v5.py": {
+   "v5_manifest": "726f093e3d96756a5158c9cb42afec0d2501d655ce53bc65e0a60dca92957b23",
+   "today": "726f093e3d96756a5158c9cb42afec0d2501d655ce53bc65e0a60dca92957b23",
+   "same": true
+  }
+ },
+ "all_eim_v6_used_files_unchanged": true,
+ "v3_public_record_files": {
+  "src/mutation.py": {
+   "v3_public": "e5f79fe8345f2d277845fc0f63409ad775e482bc7bfeda9869a0234057dcf042",
+   "today": "e5f79fe8345f2d277845fc0f63409ad775e482bc7bfeda9869a0234057dcf042",
+   "same": true
+  },
+  "src/common.py": {
+   "v3_public": "1ba434e6d09580230bae2b1dd90c0d5a54341d05d02692fb1da33436c4c2ff75",
+   "today": "1ba434e6d09580230bae2b1dd90c0d5a54341d05d02692fb1da33436c4c2ff75",
+   "same": true
+  },
+  "pcap_val/extractor.py": {
+   "v3_public": "c1e1343ac8f778f65854710140a4a3adf8ae36c39115ceb0cac8acb334c7e51e",
+   "today": "c1e1343ac8f778f65854710140a4a3adf8ae36c39115ceb0cac8acb334c7e51e",
+   "same": true
+  },
+  "pcap_val/validate_mutator.py": {
+   "v3_public": "d2288c0149950cea4e6e3fd33d576e2e7441e7788dbb3c01593063f379892784",
+   "today": "d2288c0149950cea4e6e3fd33d576e2e7441e7788dbb3c01593063f379892784",
+   "same": true
+  }
+ },
+ "all_v3_record_files_unchanged": true
+}

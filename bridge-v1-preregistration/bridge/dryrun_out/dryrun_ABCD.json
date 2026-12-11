@@ -1,0 +1,713 @@
+{
+ "seconds": 95.6,
+ "n_checks": 74,
+ "n_pass": 74,
+ "n_not_applicable": 1,
+ "checks": [
+  {
+   "part": "A",
+   "check": "aseados: written by v2: fwd_seg_avg == fwd_len_mean -> expected R-overlap",
+   "passed": true,
+   "detail": {
+    "got": "R-overlap",
+    "step": 3,
+    "d_check": "not_implied",
+    "label": "not demonstrated breakable by the fixed search",
+    "candidates": 0,
+    "rejected_numerical_only": 0,
+    "rejected_by_condition": {},
+    "verifier": null
+   }
+  },
+  {
+   "part": "A",
+   "check": "aseados: preserved by common scaling: bwd_iat_tot == bwd_iat_mean*(bwd_pkts - 1) -> expected R-overlap",
+   "passed": true,
+   "detail": {
+    "got": "R-overlap",
+    "step": 3,
+    "d_check": "not_implied",
+    "label": "not demonstrated breakable by the fixed search",
+    "candidates": 0,
+    "rejected_numerical_only": 0,
+    "rejected_by_condition": {},
+    "verifier": null
+   }
+  },
+  {
+   "part": "A",
+   "check": "aseados: preserved: unchanged features: bwd_len_min <= bwd_len_max -> expected R-overlap",
+   "passed": true,
+   "detail": {
+    "got": "R-overlap",
+    "step": 3,
+    "d_check": "not_implied",
+    "label": "not demonstrated breakable by the fixed search",
+    "candidates": 0,
+    "rejected_numerical_only": 0,
+    "rejected_by_condition": {},
+    "verifier": null
+   }
+  },
+  {
+   "part": "A",
+   "check": "aseados: preserved order under scaling: idle_min <= idle_max -> expected R-overlap",
+   "passed": true,
+   "detail": {
+    "got": "R-overlap",
+    "step": 3,
+    "d_check": "not_implied",
+    "label": "not demonstrated breakable by the fixed search",
+    "candidates": 0,
+    "rejected_numerical_only": 0,
+    "rejected_by_condition": {},
+    "verifier": null
+   }
+  },
+  {
+   "part": "A",
+   "check": "aseados: preserved order under scaling (supplementary, all profiles): bwd_iat_min <= bwd_iat_max -> expected R-overlap",
+   "passed": true,
+   "detail": {
+    "got": "R-overlap",
+    "step": 3,
+    "d_check": "not_implied",
+    "label": "not demonstrated breakable by the fixed search",
+    "candidates": 0,
+    "rejected_numerical_only": 0,
+    "rejected_by_condition": {},
+    "verifier": null
+   }
+  },
+  {
+   "part": "A",
+   "check": "aseados: breakable by v2 (dummy packets): fwd_pkts <= bwd_pkts + 1 -> expected R-new",
+   "passed": true,
+   "detail": {
+    "got": "R-new",
+    "step": 2,
+    "d_check": "not_implied",
+    "candidates": 9560,
+    "rejected_numerical_only": 8,
+    "rejected_by_condition": {
+     "a_holds_on_source": 8400,
+     "b_breaks_output": 0,
+     "b_breaks_projection": 0,
+     "c_output_hand_Hplus": 0,
+     "c_projection_strict_Hplus": 120,
+     "c_projection_change_le_1e6": 0
+    },
+    "verifier": {
+     "a_assessable_on_source": true,
+     "a_holds_on_source": true,
+     "output_all_finite": true,
+     "b_breaks_output_beyond_margin": true,
+     "b_breaks_projection_beyond_margin": true,
+     "c_output_hand_Hplus_all": true,
+     "c_projection_strict_Hplus_all": true,
+     "c_projection_change_le_1e6": true
+    }
+   }
+  },
+  {
+   "part": "A",
+   "check": "aseados: D fixture bounds are exactly [0, 1500], integer",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "A",
+   "check": "aseados: D-implied candidate fwd_len_max <= 1500 -> R-overlap at step 1",
+   "passed": true,
+   "detail": {
+    "d_check": "implied",
+    "evidence": "z3 unsat"
+   }
+  },
+  {
+   "part": "A",
+   "check": "aseados: D-implied candidate fwd_len_max >= 0 -> R-overlap at step 1",
+   "passed": true,
+   "detail": {
+    "d_check": "implied",
+    "evidence": "z3 unsat"
+   }
+  },
+  {
+   "part": "A",
+   "check": "aseados: D control fwd_len_max <= 1000 -> not D-implied, R-new with verified witness",
+   "passed": true,
+   "detail": {
+    "d_check": "not_implied",
+    "witness": {
+     "rule_id": 0,
+     "rule": "fwd_len_max <= 1000",
+     "train_row": 0,
+     "setting_index": 27,
+     "setting_kind": "grid",
+     "pad": 730.0,
+     "k": 0.0,
+     "alpha": 1.0,
+     "S": 0.0,
+     "class_name": "DoS"
+    },
+    "candidates": 2450,
+    "rejected_numerical_only": 2,
+    "rejected_by_condition": {
+     "a_holds_on_source": 2156,
+     "b_breaks_output": 0,
+     "b_breaks_projection": 0,
+     "c_output_hand_Hplus": 0,
+     "c_projection_strict_Hplus": 0,
+     "c_projection_change_le_1e6": 5
+    }
+   }
+  },
+  {
+   "part": "B",
+   "check": "aseados: accumulation base satisfies H+ exactly (strict)",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "part": "B",
+   "check": "aseados: accumulation: H-4 and C-1 residuals each within hand tolerance",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "B",
+   "check": "aseados: accumulation (1): candidate appears violated before projection",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "B",
+   "check": "aseados: accumulation (2): all H+ items within strict limits after projection",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "part": "B",
+   "check": "aseados: accumulation (3): candidate within margin on the projected vector",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "B",
+   "check": "aseados: accumulation (4): not admitted, both grounds reported independently",
+   "passed": true,
+   "detail": {
+    "a_assessable_on_source": true,
+    "a_holds_on_source": true,
+    "output_all_finite": true,
+    "b_breaks_output_beyond_margin": true,
+    "b_breaks_projection_beyond_margin": false,
+    "c_output_hand_Hplus_all": false,
+    "c_projection_strict_Hplus_all": true,
+    "c_projection_change_le_1e6": false
+   }
+  },
+  {
+   "part": "B",
+   "check": "aseados: floor (a): validator rejects down_up_ratio = 2.0000000005 when floor(5/2) = 2",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "B",
+   "check": "aseados: floor (b): projection sets down_up_ratio to exactly 2.0, change below 1e-6, then passes",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "C",
+   "check": "aseados: unmutated synthetic flows satisfy H+ (hand)",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aseados: v2 outputs, random inputs and knobs, satisfy every applicable H+ item (hand)",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aseados: boundary 'one packet' (166 flows), k=0: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aseados: boundary 'one packet' (166 flows), k=max: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aseados: boundary 'no backward packets' (361 flows), k=0: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aseados: boundary 'no backward packets' (361 flows), k=max: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aseados: boundary 'zero duration' (166 flows), k=0: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aseados: boundary 'zero duration' (166 flows), k=max: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aseados: very large durations (x1000): inputs and v2 outputs satisfy H+",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aseados: one-packet fixture: pkt_size_avg=120, pkt_len_mean=60, pkt_len_var=0; H-2, H-3, H-7 exact",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "C",
+   "check": "aseados: n=0 fixture: no item applicable, projection leaves the row unchanged, no NaN or exception",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "C",
+   "check": "aseados: boundary 'no forward packets' (C-7 fixture input) satisfies every applicable H+ item",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "part": "C",
+   "check": "aseados: C-7 departure detected on the v2 output (documented expected exception)",
+   "passed": true,
+   "detail": {
+    "v2_pkt_len_min": 0.0,
+    "extractor_rule": 60.0
+   }
+  },
+  {
+   "part": "C",
+   "check": "aseados: a witness with such an output is rejected under condition (c), and C-7b is the only failing item",
+   "passed": true,
+   "detail": [
+    "C-7b"
+   ]
+  },
+  {
+   "part": "D",
+   "check": "superiority: true difference 0.65 -> lower95 >= 0.50, pass",
+   "passed": true,
+   "detail": {
+    "difference": 0.649,
+    "lower95": 0.621
+   }
+  },
+  {
+   "part": "D",
+   "check": "superiority: true difference 0.35 -> fail",
+   "passed": true,
+   "detail": {
+    "difference": 0.335,
+    "lower95": 0.304
+   }
+  },
+  {
+   "part": "D",
+   "check": "non-inferiority: near-identical paired sets -> upper95 <= 0.05, pass",
+   "passed": true,
+   "detail": {
+    "difference": 0.0026666666666666666,
+    "upper95": 0.007333333333333333
+   }
+  },
+  {
+   "part": "D",
+   "check": "non-inferiority: true increase ~0.10 -> fail",
+   "passed": true,
+   "detail": {
+    "difference": 0.1,
+    "upper95": 0.11266666666666666
+   }
+  },
+  {
+   "part": "D",
+   "check": "fewer than 100 pairs -> inconclusive",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "D",
+   "check": "McNemar exact: 30 vs 10 discordant pairs -> binomial(30, 40) two-sided p",
+   "passed": true,
+   "detail": {
+    "t_only": 30,
+    "s_only": 10,
+    "p_two_sided": 0.0022214337732293643
+   }
+  },
+  {
+   "part": "D",
+   "check": "sign test: d = (2, 0, -2) -> 1 positive, 1 negative, 1 zero, p = 1",
+   "passed": true,
+   "detail": {
+    "source_flows": 3,
+    "positive": 1,
+    "negative": 1,
+    "zero": 1,
+    "p_two_sided": 1.0
+   }
+  },
+  {
+   "part": "D",
+   "check": "cluster bootstrap: correlated draws give a wider interval than treating draws as independent",
+   "passed": true,
+   "detail": {
+    "cluster_width": 0.07238095238095243,
+    "iid_width": 0.051428571428571435
+   }
+  },
+  {
+   "part": "D",
+   "check": "one-sided 95% lower bound misses the true difference in about 5% of repetitions (allowed 1-11%)",
+   "passed": true,
+   "detail": {
+    "misses_of_200": 14
+   }
+  },
+  {
+   "part": "D",
+   "check": "eligible pairs: violations only on rules assessable on both members count",
+   "passed": true,
+   "detail": {
+    "eligible": [
+     true,
+     false,
+     false
+    ],
+    "t": [
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "part": "A",
+   "check": "aci: written by v2: fwd_seg_avg == fwd_len_mean -> expected R-overlap",
+   "passed": true,
+   "detail": {
+    "got": "R-overlap",
+    "step": 3,
+    "d_check": "not_implied",
+    "label": "not demonstrated breakable by the fixed search",
+    "candidates": 0,
+    "rejected_numerical_only": 0,
+    "rejected_by_condition": {},
+    "verifier": null
+   }
+  },
+  {
+   "part": "A",
+   "check": "aci: preserved by common scaling: bwd_iat_tot == bwd_iat_mean*(bwd_pkts - 1) -> expected R-overlap",
+   "passed": true,
+   "detail": {
+    "got": "R-overlap",
+    "step": 3,
+    "d_check": "not_implied",
+    "label": "not demonstrated breakable by the fixed search",
+    "candidates": 0,
+    "rejected_numerical_only": 0,
+    "rejected_by_condition": {},
+    "verifier": null
+   }
+  },
+  {
+   "part": "A",
+   "check": "aci: preserved: unchanged features: bwd_len_min <= bwd_len_max -> expected R-overlap",
+   "passed": true,
+   "detail": {
+    "got": "R-overlap",
+    "step": 3,
+    "d_check": "not_implied",
+    "label": "not demonstrated breakable by the fixed search",
+    "candidates": 0,
+    "rejected_numerical_only": 0,
+    "rejected_by_condition": {},
+    "verifier": null
+   }
+  },
+  {
+   "part": "A",
+   "check": "aci: preserved order under scaling: idle_min <= idle_max",
+   "passed": null,
+   "detail": "not applicable: features absent"
+  },
+  {
+   "part": "A",
+   "check": "aci: preserved order under scaling (supplementary, all profiles): bwd_iat_min <= bwd_iat_max -> expected R-overlap",
+   "passed": true,
+   "detail": {
+    "got": "R-overlap",
+    "step": 3,
+    "d_check": "not_implied",
+    "label": "not demonstrated breakable by the fixed search",
+    "candidates": 0,
+    "rejected_numerical_only": 0,
+    "rejected_by_condition": {},
+    "verifier": null
+   }
+  },
+  {
+   "part": "A",
+   "check": "aci: breakable by v2 (dummy packets): fwd_pkts <= bwd_pkts + 1 -> expected R-new",
+   "passed": true,
+   "detail": {
+    "got": "R-new",
+    "step": 2,
+    "d_check": "not_implied",
+    "candidates": 9560,
+    "rejected_numerical_only": 8,
+    "rejected_by_condition": {
+     "a_holds_on_source": 8400,
+     "b_breaks_output": 0,
+     "b_breaks_projection": 0,
+     "c_output_hand_Hplus": 0,
+     "c_projection_strict_Hplus": 120,
+     "c_projection_change_le_1e6": 0
+    },
+    "verifier": {
+     "a_assessable_on_source": true,
+     "a_holds_on_source": true,
+     "output_all_finite": true,
+     "b_breaks_output_beyond_margin": true,
+     "b_breaks_projection_beyond_margin": true,
+     "c_output_hand_Hplus_all": true,
+     "c_projection_strict_Hplus_all": true,
+     "c_projection_change_le_1e6": true
+    }
+   }
+  },
+  {
+   "part": "A",
+   "check": "aci: D fixture bounds are exactly [0, 1500], integer",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "A",
+   "check": "aci: D-implied candidate fwd_len_max <= 1500 -> R-overlap at step 1",
+   "passed": true,
+   "detail": {
+    "d_check": "implied",
+    "evidence": "z3 unsat"
+   }
+  },
+  {
+   "part": "A",
+   "check": "aci: D-implied candidate fwd_len_max >= 0 -> R-overlap at step 1",
+   "passed": true,
+   "detail": {
+    "d_check": "implied",
+    "evidence": "z3 unsat"
+   }
+  },
+  {
+   "part": "A",
+   "check": "aci: D control fwd_len_max <= 1000 -> not D-implied, R-new with verified witness",
+   "passed": true,
+   "detail": {
+    "d_check": "not_implied",
+    "witness": {
+     "rule_id": 0,
+     "rule": "fwd_len_max <= 1000",
+     "train_row": 0,
+     "setting_index": 27,
+     "setting_kind": "grid",
+     "pad": 730.0,
+     "k": 0.0,
+     "alpha": 1.0,
+     "S": 0.0,
+     "class_name": "DoS"
+    },
+    "candidates": 2450,
+    "rejected_numerical_only": 2,
+    "rejected_by_condition": {
+     "a_holds_on_source": 2156,
+     "b_breaks_output": 0,
+     "b_breaks_projection": 0,
+     "c_output_hand_Hplus": 0,
+     "c_projection_strict_Hplus": 0,
+     "c_projection_change_le_1e6": 5
+    }
+   }
+  },
+  {
+   "part": "B",
+   "check": "aci: accumulation base satisfies H+ exactly (strict)",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "part": "B",
+   "check": "aci: accumulation: H-4 and C-1 residuals each within hand tolerance",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "B",
+   "check": "aci: accumulation (1): candidate appears violated before projection",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "B",
+   "check": "aci: accumulation (2): all H+ items within strict limits after projection",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "part": "B",
+   "check": "aci: accumulation (3): candidate within margin on the projected vector",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "B",
+   "check": "aci: accumulation (4): not admitted, both grounds reported independently",
+   "passed": true,
+   "detail": {
+    "a_assessable_on_source": true,
+    "a_holds_on_source": true,
+    "output_all_finite": true,
+    "b_breaks_output_beyond_margin": true,
+    "b_breaks_projection_beyond_margin": false,
+    "c_output_hand_Hplus_all": false,
+    "c_projection_strict_Hplus_all": true,
+    "c_projection_change_le_1e6": false
+   }
+  },
+  {
+   "part": "B",
+   "check": "aci: floor (a): validator rejects down_up_ratio = 2.0000000005 when floor(5/2) = 2",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "B",
+   "check": "aci: floor (a): validator rejects subflow_fwd_pkts = 5e-10 when floor(2/7) = 0",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "B",
+   "check": "aci: floor (b): projection sets down_up_ratio to exactly 2.0, change below 1e-6, then passes",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "C",
+   "check": "aci: unmutated synthetic flows satisfy H+ (hand)",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aci: v2 outputs, random inputs and knobs, satisfy every applicable H+ item (hand)",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aci: boundary 'one packet' (166 flows), k=0: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aci: boundary 'one packet' (166 flows), k=max: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aci: boundary 'no backward packets' (361 flows), k=0: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aci: boundary 'no backward packets' (361 flows), k=max: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aci: boundary 'zero duration' (166 flows), k=0: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aci: boundary 'zero duration' (166 flows), k=max: H+ holds wherever applicable",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aci: very large durations (x1000): inputs and v2 outputs satisfy H+",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "part": "C",
+   "check": "aci: one-packet fixture: pkt_size_avg=120, pkt_len_mean=60, pkt_len_var=0; H-2, H-3, H-7 exact",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "C",
+   "check": "aci: n=0 fixture: no item applicable, projection leaves the row unchanged, no NaN or exception",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "C",
+   "check": "aci: boundary 'no forward packets' (C-7 fixture input) satisfies every applicable H+ item",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "part": "C",
+   "check": "aci: C-7 departure detected on the v2 output (documented expected exception)",
+   "passed": true,
+   "detail": {
+    "v2_pkt_len_min": 0.0,
+    "extractor_rule": 60.0
+   }
+  },
+  {
+   "part": "C",
+   "check": "aci: a witness with such an output is rejected under condition (c), and C-7b is the only failing item",
+   "passed": true,
+   "detail": [
+    "C-7b"
+   ]
+  }
+ ]
+}
