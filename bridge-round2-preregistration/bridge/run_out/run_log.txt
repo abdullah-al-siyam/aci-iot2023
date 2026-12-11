@@ -1,0 +1,20 @@
+2026-12-11T07:29:25+00:00 START manifest verified: 63 files, manifest sha256 6c99f82b90070b696da8fd754d44e6526b940553f84e4aeead6444247c060f56; A1 applied: eim.v5.reduce_v5.Calculus.try_derive skips complex coefficients
+2026-12-11T07:29:25+00:00 [aseados] loading inputs
+2026-12-11T07:59:31+00:00 [aseados] EIM: 201 rules after step C
+2026-12-11T08:03:27+00:00 [aseados] step D: {'rules': 201, 'dropped': 21, 'calibrated_retained': 136, 'not_calibrated': 44}
+2026-12-11T08:03:27+00:00 [aseados] checkpoint eim_rules_after_step_C: sha256 da09a686065c413e51fb06ff00c9ee3fd08480db0123a9a20aec5be63b01697d
+2026-12-11T08:03:27+00:00 [aseados] checkpoint step_D_report: sha256 2c85077438827f60979a5bc465520ef767ae5c54992f419f7e4e836d95e3cb08
+2026-12-11T08:10:42+00:00 [aseados] checkpoint classification: sha256 fc23482df2fde88f8f05ed731523cdb635dda73213df5f6b119a7b860768b996
+2026-12-11T08:10:42+00:00 [aseados] classification: R_cal 136, R-new (in R_cal) 18, R_uncal 44
+2026-12-11T08:11:57+00:00 [aseados] gate: {'V1_N4': 0.0, 'V1_N3': 0.0, 'difference': 0.0, 'upper95': 0.0, 'margin': 0.05, 'pairs': 2100, 'source_flows': 1050, 'passed': True}
+2026-12-11T08:14:29+00:00 [aseados] done
+2026-12-11T08:14:29+00:00 [aci] loading inputs
+2026-12-11T08:23:33+00:00 [aci] EIM: 205 rules after step C
+2026-12-11T08:27:22+00:00 [aci] step D: {'rules': 205, 'dropped': 10, 'calibrated_retained': 180, 'not_calibrated': 15}
+2026-12-11T08:27:22+00:00 [aci] checkpoint eim_rules_after_step_C: sha256 0a1ef17c8802bc41145568da4834f672da105895e65c0a7fe14f2d48e0574750
+2026-12-11T08:27:22+00:00 [aci] checkpoint step_D_report: sha256 466475b26ca1fdf07fda55d658134def5f21313eb3b4b9e2b50f07a93281c543
+2026-12-11T08:30:46+00:00 [aci] checkpoint classification: sha256 ff6f86a458e7199e78b1328a9cb1d3f20290f9d05a01423dbfb545b06af27838
+2026-12-11T08:30:46+00:00 [aci] classification: R_cal 180, R-new (in R_cal) 31, R_uncal 15
+2026-12-11T08:32:01+00:00 [aci] gate: {'V1_N4': 0.0, 'V1_N3': 0.0, 'difference': 0.0, 'upper95': 0.0, 'margin': 0.05, 'pairs': 2100, 'source_flows': 1050, 'passed': True}
+2026-12-11T08:34:37+00:00 [aci] done
+2026-12-11T08:34:37+00:00 END pipeline sha256 feaadbe6d04bc0fb0006fbb2c6b98be67a447672f51d63892f0e585005f0e435; Claim A established: False; Claim B established: False
