@@ -1,0 +1,468 @@
+{
+  "dataset": "aci",
+  "S0_integrity": {
+    "total_lines": 1231412,
+    "valid_lines_before_corruption": 1231412,
+    "invalid_lines": 0,
+    "first_invalid_line": null,
+    "first_invalid_byte": null,
+    "file_bytes": 625901428,
+    "official_rows": 1231411,
+    "valid_rows": 1231411,
+    "rows_loaded": 1231411
+  },
+  "S0_raw_label_counts": {
+    "Port Scan": 441282,
+    "Benign": 329295,
+    "ICMP Flood": 225234,
+    "Ping Sweep": 71928,
+    "DNS Flood": 46935,
+    "Vulnerability Scan": 39537,
+    "OS Scan": 37524,
+    "Slowloris": 18643,
+    "SYN Flood": 13857,
+    "Dictionary Attack": 6380,
+    "UDP Flood": 791,
+    "ARP Spoofing": 5
+  },
+  "S2_timestamp_fix": {
+    "iso_rows": 1069361,
+    "iso_rows_day_month_swapped": 392066,
+    "ddmmyyyy_ampm_rows": 162050,
+    "unparseable": 0
+  },
+  "S2_time_range_per_class": {
+    "ARP Spoofing": [
+      "2023-11-02 12:35:04",
+      "2023-11-02 13:39:23"
+    ],
+    "Benign": [
+      "2023-10-30 09:00:59",
+      "2023-11-03 14:51:14"
+    ],
+    "DNS Flood": [
+      "2023-11-01 11:23:38",
+      "2023-11-01 11:49:40"
+    ],
+    "Dictionary Attack": [
+      "2023-11-02 09:30:40",
+      "2023-11-02 11:44:15"
+    ],
+    "ICMP Flood": [
+      "2023-11-01 09:31:21",
+      "2023-11-01 09:55:11"
+    ],
+    "OS Scan": [
+      "2023-10-30 11:06:54",
+      "2023-10-30 12:09:54"
+    ],
+    "Ping Sweep": [
+      "2023-10-30 09:12:09",
+      "2023-10-30 11:01:46"
+    ],
+    "Port Scan": [
+      "2023-10-30 12:20:45",
+      "2023-10-30 15:56:59"
+    ],
+    "SYN Flood": [
+      "2023-11-01 10:28:31",
+      "2023-11-01 10:53:08"
+    ],
+    "Slowloris": [
+      "2023-11-01 09:59:07",
+      "2023-11-01 10:26:12"
+    ],
+    "UDP Flood": [
+      "2023-11-01 10:54:01",
+      "2023-11-01 11:21:59"
+    ],
+    "Vulnerability Scan": [
+      "2023-10-30 12:10:45",
+      "2023-10-30 12:16:16"
+    ]
+  },
+  "S2_rows_per_day_class": {
+    "2023-10-30": {
+      "ARP Spoofing": 0,
+      "Benign": 87024,
+      "DNS Flood": 0,
+      "Dictionary Attack": 0,
+      "ICMP Flood": 0,
+      "OS Scan": 37524,
+      "Ping Sweep": 71928,
+      "Port Scan": 441282,
+      "SYN Flood": 0,
+      "Slowloris": 0,
+      "UDP Flood": 0,
+      "Vulnerability Scan": 39537
+    },
+    "2023-10-31": {
+      "ARP Spoofing": 0,
+      "Benign": 72264,
+      "DNS Flood": 0,
+      "Dictionary Attack": 0,
+      "ICMP Flood": 0,
+      "OS Scan": 0,
+      "Ping Sweep": 0,
+      "Port Scan": 0,
+      "SYN Flood": 0,
+      "Slowloris": 0,
+      "UDP Flood": 0,
+      "Vulnerability Scan": 0
+    },
+    "2023-11-01": {
+      "ARP Spoofing": 0,
+      "Benign": 29328,
+      "DNS Flood": 46935,
+      "Dictionary Attack": 0,
+      "ICMP Flood": 225234,
+      "OS Scan": 0,
+      "Ping Sweep": 0,
+      "Port Scan": 0,
+      "SYN Flood": 13857,
+      "Slowloris": 18643,
+      "UDP Flood": 791,
+      "Vulnerability Scan": 0
+    },
+    "2023-11-02": {
+      "ARP Spoofing": 5,
+      "Benign": 50893,
+      "DNS Flood": 0,
+      "Dictionary Attack": 6380,
+      "ICMP Flood": 0,
+      "OS Scan": 0,
+      "Ping Sweep": 0,
+      "Port Scan": 0,
+      "SYN Flood": 0,
+      "Slowloris": 0,
+      "UDP Flood": 0,
+      "Vulnerability Scan": 0
+    },
+    "2023-11-03": {
+      "ARP Spoofing": 0,
+      "Benign": 89786,
+      "DNS Flood": 0,
+      "Dictionary Attack": 0,
+      "ICMP Flood": 0,
+      "OS Scan": 0,
+      "Ping Sweep": 0,
+      "Port Scan": 0,
+      "SYN Flood": 0,
+      "Slowloris": 0,
+      "UDP Flood": 0,
+      "Vulnerability Scan": 0
+    }
+  },
+  "S3_inf_cells": 2839,
+  "S3_nan_cells": 1009,
+  "S3_rows_dropped_nan_inf": {
+    "total": 1924,
+    "by_class": {
+      "Benign": 1790,
+      "Slowloris": 106,
+      "Port Scan": 22,
+      "Vulnerability Scan": 4,
+      "DNS Flood": 1,
+      "Dictionary Attack": 1
+    }
+  },
+  "S4_rows_dropped_negative_values": {
+    "total": 3,
+    "cols": {
+      "flow_iat_min": 3,
+      "fwd_iat_min": 1
+    },
+    "by_class": {
+      "Benign": 2,
+      "Dictionary Attack": 1
+    }
+  },
+  "S4b_timestamp_leak_features_removed": {
+    "idle_mean": {
+      "share_rows_gt_1e12us": 1.0,
+      "spearman_with_flow_start_time": 0.4145
+    },
+    "idle_std": {
+      "share_rows_gt_1e12us": 0.2031,
+      "spearman_with_flow_start_time": 0.3519
+    },
+    "idle_max": {
+      "share_rows_gt_1e12us": 1.0,
+      "spearman_with_flow_start_time": 1.0
+    },
+    "idle_min": {
+      "share_rows_gt_1e12us": 0.7969,
+      "spearman_with_flow_start_time": 0.4001
+    }
+  },
+  "S4c_label_ambiguity_fine_grained": {
+    "rows_in_ambiguous_vectors": 443602,
+    "top_label_sets": {
+      "OS Scan | Ping Sweep | Port Scan": 270723,
+      "Benign | OS Scan | Ping Sweep | Port Scan": 128727,
+      "OS Scan | Port Scan": 20249,
+      "Ping Sweep | Port Scan": 16792,
+      "Benign | OS Scan | Port Scan": 1447,
+      "Benign | Ping Sweep | Port Scan": 1270,
+      "Benign | Port Scan": 930,
+      "OS Scan | Ping Sweep": 735,
+      "Port Scan | Vulnerability Scan": 588,
+      "Port Scan | Slowloris | Vulnerability Scan": 447
+    }
+  },
+  "S4c_label_merge": {
+    "map": {
+      "Port Scan": "Recon",
+      "OS Scan": "Recon",
+      "Ping Sweep": "Recon",
+      "Vulnerability Scan": "Recon"
+    },
+    "reason": "fine-grained subtypes share identical flow-feature vectors once the timestamp leak is removed (not identifiable from flow features)"
+  },
+  "S5_shortcut_audit_macroF1_depth4_tree": {
+    "protocol_only": 0.2555,
+    "dst_port_only": 0.27,
+    "protocol+dst_port": 0.2848,
+    "timestamp_only(epoch)": 0.4173
+  },
+  "S5_protocol_by_class": {
+    "ARP Spoofing": {
+      "0": 5,
+      "6": 0,
+      "17": 0
+    },
+    "Benign": {
+      "0": 11481,
+      "6": 190944,
+      "17": 125078
+    },
+    "DNS Flood": {
+      "0": 0,
+      "6": 0,
+      "17": 46934
+    },
+    "Dictionary Attack": {
+      "0": 0,
+      "6": 6341,
+      "17": 37
+    },
+    "ICMP Flood": {
+      "0": 225234,
+      "6": 0,
+      "17": 0
+    },
+    "Recon": {
+      "0": 87,
+      "6": 585280,
+      "17": 4878
+    },
+    "SYN Flood": {
+      "0": 0,
+      "6": 13857,
+      "17": 0
+    },
+    "Slowloris": {
+      "0": 0,
+      "6": 18537,
+      "17": 0
+    },
+    "UDP Flood": {
+      "0": 0,
+      "6": 34,
+      "17": 757
+    }
+  },
+  "S5_dstport0_share_by_class": {
+    "ARP Spoofing": 1.0,
+    "Benign": 0.0351,
+    "DNS Flood": 0.0,
+    "Dictionary Attack": 0.0,
+    "ICMP Flood": 1.0,
+    "Recon": 0.0001,
+    "SYN Flood": 0.0,
+    "Slowloris": 0.0,
+    "UDP Flood": 0.1618
+  },
+  "S6_conflicting_label_rows_dropped": {
+    "rows": 134515,
+    "unique_vectors": 1503,
+    "by_class": {
+      "Recon": 129900,
+      "Benign": 3901,
+      "Slowloris": 490,
+      "UDP Flood": 124,
+      "ICMP Flood": 45,
+      "DNS Flood": 40,
+      "Dictionary Attack": 12,
+      "SYN Flood": 3
+    }
+  },
+  "S6_duplicate_rows_dropped": {
+    "rows": 480750,
+    "by_class": {
+      "Recon": 394038,
+      "Benign": 58498,
+      "DNS Flood": 26228,
+      "ICMP Flood": 1004,
+      "Dictionary Attack": 491,
+      "Slowloris": 474,
+      "SYN Flood": 14,
+      "UDP Flood": 3
+    }
+  },
+  "S7_rare_classes_excluded": {
+    "ARP Spoofing": 5
+  },
+  "S8_constant_features_removed": [
+    "bwd_psh",
+    "bwd_urg",
+    "fwd_byts_blk",
+    "fwd_pkts_blk",
+    "fwd_blk_rate",
+    "subflow_bwd_pkts"
+  ],
+  "final_feature_count": 66,
+  "final_features": [
+    "flow_duration",
+    "fwd_pkts",
+    "bwd_pkts",
+    "fwd_bytes",
+    "bwd_bytes",
+    "fwd_len_max",
+    "fwd_len_min",
+    "fwd_len_mean",
+    "fwd_len_std",
+    "bwd_len_max",
+    "bwd_len_min",
+    "bwd_len_mean",
+    "bwd_len_std",
+    "flow_byts_s",
+    "flow_pkts_s",
+    "flow_iat_mean",
+    "flow_iat_std",
+    "flow_iat_max",
+    "flow_iat_min",
+    "fwd_iat_tot",
+    "fwd_iat_mean",
+    "fwd_iat_std",
+    "fwd_iat_max",
+    "fwd_iat_min",
+    "bwd_iat_tot",
+    "bwd_iat_mean",
+    "bwd_iat_std",
+    "bwd_iat_max",
+    "bwd_iat_min",
+    "fwd_psh",
+    "fwd_urg",
+    "fwd_hdr_len",
+    "bwd_hdr_len",
+    "fwd_pkts_s",
+    "bwd_pkts_s",
+    "pkt_len_min",
+    "pkt_len_max",
+    "pkt_len_mean",
+    "pkt_len_std",
+    "pkt_len_var",
+    "fin_cnt",
+    "syn_cnt",
+    "rst_cnt",
+    "psh_cnt",
+    "ack_cnt",
+    "urg_cnt",
+    "cwr_cnt",
+    "ece_cnt",
+    "down_up_ratio",
+    "pkt_size_avg",
+    "fwd_seg_avg",
+    "bwd_seg_avg",
+    "bwd_byts_blk",
+    "bwd_pkts_blk",
+    "bwd_blk_rate",
+    "subflow_fwd_pkts",
+    "subflow_fwd_byts",
+    "subflow_bwd_byts",
+    "init_fwd_win",
+    "init_bwd_win",
+    "fwd_act_data_pkts",
+    "fwd_seg_min",
+    "active_mean",
+    "active_std",
+    "active_max",
+    "active_min"
+  ],
+  "final_label_counts": {
+    "Benign": 265104,
+    "ICMP Flood": 224185,
+    "Recon": 66307,
+    "DNS Flood": 20666,
+    "Slowloris": 17573,
+    "SYN Flood": 13840,
+    "Dictionary Attack": 5875,
+    "UDP Flood": 664
+  },
+  "final_rows": 614214,
+  "S9_split_random": {
+    "train": {
+      "Benign": 30000,
+      "ICMP Flood": 30000,
+      "Recon": 30000,
+      "DNS Flood": 12400,
+      "Slowloris": 10544,
+      "SYN Flood": 8304,
+      "Dictionary Attack": 3525,
+      "UDP Flood": 398
+    },
+    "val": {
+      "Benign": 15000,
+      "ICMP Flood": 15000,
+      "Recon": 13261,
+      "DNS Flood": 4133,
+      "Slowloris": 3515,
+      "SYN Flood": 2768,
+      "Dictionary Attack": 1175,
+      "UDP Flood": 133
+    },
+    "test": {
+      "Benign": 15000,
+      "ICMP Flood": 15000,
+      "Recon": 13262,
+      "DNS Flood": 4133,
+      "Slowloris": 3514,
+      "SYN Flood": 2768,
+      "Dictionary Attack": 1175,
+      "UDP Flood": 133
+    }
+  },
+  "S9_split_temporal": {
+    "train": {
+      "Benign": 30000,
+      "ICMP Flood": 30000,
+      "Recon": 30000,
+      "DNS Flood": 12399,
+      "Slowloris": 10543,
+      "SYN Flood": 8304,
+      "Dictionary Attack": 3525,
+      "UDP Flood": 398
+    },
+    "val": {
+      "Benign": 15000,
+      "ICMP Flood": 15000,
+      "Recon": 13261,
+      "DNS Flood": 4133,
+      "Slowloris": 3515,
+      "SYN Flood": 2768,
+      "Dictionary Attack": 1175,
+      "UDP Flood": 133
+    },
+    "test": {
+      "Benign": 15000,
+      "ICMP Flood": 15000,
+      "Recon": 13262,
+      "DNS Flood": 4134,
+      "Slowloris": 3515,
+      "SYN Flood": 2768,
+      "Dictionary Attack": 1175,
+      "UDP Flood": 133
+    }
+  }
+}

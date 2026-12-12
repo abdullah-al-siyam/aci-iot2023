@@ -1,0 +1,354 @@
+{
+ "seconds": 304.6,
+ "n_checks": 28,
+ "n_pass": 28,
+ "n_not_applicable": 0,
+ "checks": [
+  {
+   "part": "S",
+   "check": "step D seeds are disjoint from the P1 evaluation seed 2026 and from the dry-run stand-in 104",
+   "passed": true,
+   "detail": [
+    3001,
+    3002,
+    3003,
+    3101,
+    3102,
+    3201,
+    3202,
+    3301,
+    3302
+   ]
+  },
+  {
+   "part": "S",
+   "check": "the trace generator refuses seed 2026",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "S",
+   "check": "30 assessable rows from only 10 traces -> not calibrated",
+   "passed": true,
+   "detail": {
+    "rows": 30,
+    "traces": 10,
+    "row_hold": 1.0,
+    "trace_hold": 1.0,
+    "violating_rows": 0,
+    "status": "not calibrated",
+    "reason": "assessable on 30 rows from 10 traces (needs >= 30 and >= 30)"
+   }
+  },
+  {
+   "part": "S",
+   "check": "30 assessable rows from 30 traces, all holding -> calibrated and retained",
+   "passed": true,
+   "detail": {
+    "rows": 30,
+    "traces": 30,
+    "row_hold": 1.0,
+    "trace_hold": 1.0,
+    "violating_rows": 0,
+    "status": "calibrated-retained"
+   }
+  },
+  {
+   "part": "S",
+   "check": "1 violation in 1,000 rows (99.9% exactly) -> retained (holds on >= 99.9%)",
+   "passed": true,
+   "detail": {
+    "rows": 1000,
+    "traces": 1000,
+    "row_hold": 0.999,
+    "trace_hold": 0.999,
+    "violating_rows": 1,
+    "status": "calibrated-retained"
+   }
+  },
+  {
+   "part": "S",
+   "check": "2 violations in 1,000 rows (99.8%) -> dropped",
+   "passed": true,
+   "detail": {
+    "rows": 1000,
+    "traces": 1000,
+    "row_hold": 0.998,
+    "trace_hold": 0.998,
+    "violating_rows": 2,
+    "status": "dropped"
+   }
+  },
+  {
+   "part": "S",
+   "check": "trace-level rate: denominator = traces with >= 1 assessable row (39); trace 5 fails -> 38/39",
+   "passed": true,
+   "detail": {
+    "rows": 117,
+    "traces": 39,
+    "row_hold": 0.9914529914529915,
+    "trace_hold": 0.9743589743589743,
+    "violating_rows": 1,
+    "status": "dropped"
+   }
+  },
+  {
+   "part": "S",
+   "check": "Jaccard of two empty sets is 1; {1,2} vs {2,3} is 1/3",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "S",
+   "check": "stability: mean over the 6 pairs; lists of rules dropped by M but kept by >= 2 others, by all four, by one",
+   "passed": true,
+   "detail": {
+    "pairwise_jaccard": {
+     "3001/3002 vs 3101/3102": 1.0,
+     "3001/3002 vs 3201/3202": 0.3333333333333333,
+     "3001/3002 vs 3301/3302": 0.0,
+     "3101/3102 vs 3201/3202": 0.3333333333333333,
+     "3101/3102 vs 3301/3302": 0.0,
+     "3201/3202 vs 3301/3302": 0.0
+    },
+    "mean_pairwise_jaccard": 0.27777777777777773,
+    "reading": "unstable",
+    "times_dropped": {
+     "1": 3,
+     "2": 2,
+     "3": 1
+    },
+    "dropped_by_M_kept_by_two_or_more_others": [
+     2
+    ],
+    "dropped_by_all_four": [],
+    "dropped_by_exactly_one": [
+     3
+    ]
+   }
+  },
+  {
+   "part": "S",
+   "check": "stability: four empty dropped sets -> mean Jaccard 1, stable",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "S",
+   "check": "gate decision: upper bound exactly 0.05 passes, 0.0500001 fails, None fails",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "S",
+   "check": "gate on synthetic pairs: true excess ~0.5 pp -> passes; ~11 pp -> fails",
+   "passed": true,
+   "detail": {
+    "low": {
+     "V1_N4": 0.10571428571428572,
+     "V1_N3": 0.10285714285714286,
+     "difference": 0.002857142857142857,
+     "upper95": 0.004761904761904762,
+     "margin": 0.05,
+     "pairs": 2100,
+     "source_flows": 1050,
+     "passed": true
+    },
+    "high": {
+     "V1_N4": 0.2119047619047619,
+     "V1_N3": 0.10285714285714286,
+     "difference": 0.10904761904761905,
+     "upper95": 0.12047619047619047,
+     "margin": 0.05,
+     "pairs": 2100,
+     "source_flows": 1050,
+     "passed": false
+    }
+   }
+  },
+  {
+   "part": "S",
+   "check": "gate near the limit is decided by the upper bound alone",
+   "passed": true,
+   "detail": {
+    "V1_N4": 0.14095238095238094,
+    "V1_N3": 0.10285714285714286,
+    "difference": 0.0380952380952381,
+    "upper95": 0.04476190476190476,
+    "margin": 0.05,
+    "pairs": 2100,
+    "source_flows": 1050,
+    "passed": true
+   }
+  },
+  {
+   "part": "S",
+   "check": "pipeline hash: key order and NaN sign do not matter; a changed value does",
+   "passed": true,
+   "detail": [
+    {
+     "order": 0,
+     "part": "a",
+     "sha256": "e85017bc3736d0684faa1f91e8e4fc4181f5e189184f9717845cab08b4c265f5"
+    },
+    {
+     "order": 1,
+     "part": "x",
+     "sha256": "10ad21084a4018b0a9f873ea722037f966c22b7e7d7b810eecf1ae848d422c4f"
+    }
+   ]
+  },
+  {
+   "part": "K",
+   "check": "aseados: M has 3,150 rows from 1,050 traces (3 rows each)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "K",
+   "check": "aseados: M is deterministic (built twice, identical)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "K",
+   "check": "aseados: traffic-regularity rule 'fwd_len_max <= max over unmutated traces' is dropped (padding breaks it)",
+   "passed": true,
+   "detail": {
+    "rows": 3150,
+    "traces": 1050,
+    "row_hold": 0.920952380952381,
+    "trace_hold": 0.8266666666666667,
+    "status": "dropped"
+   }
+  },
+  {
+   "part": "K",
+   "check": "aseados: seed 3003 attributes it to padding",
+   "passed": true,
+   "detail": {
+    "per_mutation": {
+     "padding only": {
+      "assessable": 1050,
+      "violation_rate": 0.12571428571428572
+     },
+     "dummies only": {
+      "assessable": 1050,
+      "violation_rate": 0.0
+     },
+     "dilation only": {
+      "assessable": 1050,
+      "violation_rate": 0.0
+     }
+    },
+    "broken_by": [
+     "padding only"
+    ]
+   }
+  },
+  {
+   "part": "K",
+   "check": "aseados: extractor identity flow_pkts_s == fwd_pkts_s + bwd_pkts_s is kept (calibrated)",
+   "passed": true,
+   "detail": {
+    "rows": 3150,
+    "traces": 1050,
+    "row_hold": 1.0,
+    "status": "calibrated-retained"
+   }
+  },
+  {
+   "part": "K",
+   "check": "aseados: rule assessable on fewer than 30 rows of M is kept and listed by name as not calibrated",
+   "passed": true,
+   "detail": {
+    "rows": 25,
+    "traces": 22,
+    "status": "not calibrated",
+    "reason": "assessable on 25 rows from 22 traces (needs >= 30 and >= 30)"
+   }
+  },
+  {
+   "part": "K",
+   "check": "aseados: report lists every rule by name in exactly one of dropped / retained / not calibrated",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "K",
+   "check": "aci: M has 3,150 rows from 1,050 traces (3 rows each)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "K",
+   "check": "aci: M is deterministic (built twice, identical)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "part": "K",
+   "check": "aci: traffic-regularity rule 'fwd_len_max <= max over unmutated traces' is dropped (padding breaks it)",
+   "passed": true,
+   "detail": {
+    "rows": 3150,
+    "traces": 1050,
+    "row_hold": 0.920952380952381,
+    "trace_hold": 0.8266666666666667,
+    "status": "dropped"
+   }
+  },
+  {
+   "part": "K",
+   "check": "aci: seed 3003 attributes it to padding",
+   "passed": true,
+   "detail": {
+    "per_mutation": {
+     "padding only": {
+      "assessable": 1050,
+      "violation_rate": 0.12571428571428572
+     },
+     "dummies only": {
+      "assessable": 1050,
+      "violation_rate": 0.0
+     },
+     "dilation only": {
+      "assessable": 1050,
+      "violation_rate": 0.0
+     }
+    },
+    "broken_by": [
+     "padding only"
+    ]
+   }
+  },
+  {
+   "part": "K",
+   "check": "aci: extractor identity flow_pkts_s == fwd_pkts_s + bwd_pkts_s is kept (calibrated)",
+   "passed": true,
+   "detail": {
+    "rows": 3150,
+    "traces": 1050,
+    "row_hold": 1.0,
+    "status": "calibrated-retained"
+   }
+  },
+  {
+   "part": "K",
+   "check": "aci: rule assessable on fewer than 30 rows of M is kept and listed by name as not calibrated",
+   "passed": true,
+   "detail": {
+    "rows": 25,
+    "traces": 22,
+    "status": "not calibrated",
+    "reason": "assessable on 25 rows from 22 traces (needs >= 30 and >= 30)"
+   }
+  },
+  {
+   "part": "K",
+   "check": "aci: report lists every rule by name in exactly one of dropped / retained / not calibrated",
+   "passed": true,
+   "detail": null
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "check": "v2.2 known-answer: two-packet ASEADOS flow, single 8 s idle gap, k=5 dummies, alpha=1.5",
+ "outputs": {
+  "v2.1": {
+   "flow_iat_max": 11999995.0,
+   "idle_max": 12000000.0,
+   "idle_min": 12000000.0,
+   "idle_mean": 12000000.0
+  },
+  "v2.2": {
+   "flow_iat_max": 11999995.0,
+   "idle_max": 11999995.0,
+   "idle_min": 11999995.0,
+   "idle_mean": 11999995.0
+  }
+ },
+ "passed": true
+}
