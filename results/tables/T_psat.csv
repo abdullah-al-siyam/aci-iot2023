@@ -1,0 +1,7 @@
+dataset,backbone,clean_macro_f1,clean_fpr,cond1.0_macro_f1,PS-BB medium robust_detection,PS-BB high robust_detection,PS-BB high unseen-dummy(400B) robust_detection,PS-WB high robust_detection,PS-BB high flag-capable robust_detection,train_time_s,PS-BB high SD,seeds
+aci,LGBM,0.844,0.022,0.595,0.829,0.842,0.796,,0.841,210.732,0.003,3
+aci,MLP,0.807,0.158,0.55,0.882,0.891,0.617,0.872,0.417,101.868,0.012,5
+aseados,LGBM,0.627,0.041,0.528,0.936,0.934,0.888,,0.934,119.182,0.01,3
+aseados,MLP,0.638,0.059,0.368,0.991,0.99,0.682,0.987,0.99,81.754,0.005,5
+ids2018,LGBM,0.984,0.0,0.953,0.942,0.942,0.925,,0.942,46.472,0.007,3
+ids2018,MLP,0.973,0.002,0.702,0.95,0.948,0.685,0.947,0.948,96.699,0.006,5

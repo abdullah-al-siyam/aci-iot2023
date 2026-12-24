@@ -1,0 +1,52 @@
+=== START 2026-12-18T03:40:35Z
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/claude/rerun/src/run_roc_perclass.py", line 91, in <module>
+    run(ds, b, s)
+    ~~~^^^^^^^^^^
+  File "/home/claude/rerun/src/run_roc_perclass.py", line 61, in run
+    Xb = ps_blackbox(m, Xa, names, "high", queries=40, seed=seed)[0]
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/rerun/src/attacks.py", line 69, in ps_blackbox
+    M = Mutator(model_features(model, X))
+                ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/claude/rerun/src/attacks.py", line 141, in model_features
+    return model._features
+           ^^^^^^^^^^^^^^^
+AttributeError: 'SkModel' object has no attribute '_features'
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/claude/rerun/src/run_roc_perclass.py", line 91, in <module>
+    run(ds, b, s)
+    ~~~^^^^^^^^^^
+  File "/home/claude/rerun/src/run_roc_perclass.py", line 61, in run
+    Xb = ps_blackbox(m, Xa, names, "high", queries=40, seed=seed)[0]
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/rerun/src/attacks.py", line 69, in ps_blackbox
+    M = Mutator(model_features(model, X))
+                ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/claude/rerun/src/attacks.py", line 141, in model_features
+    return model._features
+           ^^^^^^^^^^^^^^^
+AttributeError: 'TorchModel' object has no attribute '_features'
+=== END rc=1 2026-12-18T03:48:34Z
+=== START 2026-12-18T03:52:30Z
+aci LGBM 0 {'train_time_s': 322.55, 'Standard PS-BB high robust_detection': 0.073, 'Standard AUC clean': 0.983, 'Standard AUC attacked': 0.785, 'ARCADE PS-BB high robust_detection': 0.687, 'ARCADE AUC clean': 0.98, 'ARCADE AUC attacked': 0.966}
+aci MLP 0 {'train_time_s': 147.782, 'Standard PS-BB high robust_detection': 0.242, 'Standard AUC clean': 0.964, 'Standard AUC attacked': 0.484, 'ARCADE PS-BB high robust_detection': 0.933, 'ARCADE AUC clean': 0.971, 'ARCADE AUC attacked': 0.961}
+aseados LGBM 0 {'train_time_s': 129.269, 'Standard PS-BB high robust_detection': 0.261, 'Standard AUC clean': 0.992, 'Standard AUC attacked': 0.962, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 0.993, 'ARCADE AUC attacked': 0.986}
+aseados MLP 0 {'train_time_s': 112.554, 'Standard PS-BB high robust_detection': 0.961, 'Standard AUC clean': 0.988, 'Standard AUC attacked': 0.974, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 0.992, 'ARCADE AUC attacked': 0.985}
+aci LGBM 1 {'train_time_s': 326.621, 'Standard PS-BB high robust_detection': 0.071, 'Standard AUC clean': 0.984, 'Standard AUC attacked': 0.772, 'ARCADE PS-BB high robust_detection': 0.878, 'ARCADE AUC clean': 0.98, 'ARCADE AUC attacked': 0.977}
+aci MLP 1 {'train_time_s': 147.723, 'Standard PS-BB high robust_detection': 0.263, 'Standard AUC clean': 0.965, 'Standard AUC attacked': 0.485, 'ARCADE PS-BB high robust_detection': 0.696, 'ARCADE AUC clean': 0.971, 'ARCADE AUC attacked': 0.895}
+aseados LGBM 1 {'train_time_s': 118.221, 'Standard PS-BB high robust_detection': 0.241, 'Standard AUC clean': 0.991, 'Standard AUC attacked': 0.961, 'ARCADE PS-BB high robust_detection': 0.997, 'ARCADE AUC clean': 0.992, 'ARCADE AUC attacked': 0.985}
+aseados MLP 1 {'train_time_s': 111.257, 'Standard PS-BB high robust_detection': 0.96, 'Standard AUC clean': 0.987, 'Standard AUC attacked': 0.949, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 0.989, 'ARCADE AUC attacked': 0.983}
+aci LGBM 2 {'train_time_s': 325.364, 'Standard PS-BB high robust_detection': 0.075, 'Standard AUC clean': 0.984, 'Standard AUC attacked': 0.778, 'ARCADE PS-BB high robust_detection': 0.856, 'ARCADE AUC clean': 0.985, 'ARCADE AUC attacked': 0.983}
+aci MLP 2 {'train_time_s': 143.031, 'Standard PS-BB high robust_detection': 0.197, 'Standard AUC clean': 0.971, 'Standard AUC attacked': 0.484, 'ARCADE PS-BB high robust_detection': 0.712, 'ARCADE AUC clean': 0.974, 'ARCADE AUC attacked': 0.889}
+aseados LGBM 2 {'train_time_s': 115.079, 'Standard PS-BB high robust_detection': 0.254, 'Standard AUC clean': 0.991, 'Standard AUC attacked': 0.962, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 0.992, 'ARCADE AUC attacked': 0.972}
+aseados MLP 2 {'train_time_s': 108.962, 'Standard PS-BB high robust_detection': 0.822, 'Standard AUC clean': 0.992, 'Standard AUC attacked': 0.962, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 0.989, 'ARCADE AUC attacked': 0.983}
+aci MLP 3 {'train_time_s': 146.594, 'Standard PS-BB high robust_detection': 0.241, 'Standard AUC clean': 0.965, 'Standard AUC attacked': 0.397, 'ARCADE PS-BB high robust_detection': 0.678, 'ARCADE AUC clean': 0.969, 'ARCADE AUC attacked': 0.888}
+aseados MLP 3 {'train_time_s': 110.697, 'Standard PS-BB high robust_detection': 0.965, 'Standard AUC clean': 0.986, 'Standard AUC attacked': 0.959, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 0.989, 'ARCADE AUC attacked': 0.981}
+aci MLP 4 {'train_time_s': 144.141, 'Standard PS-BB high robust_detection': 0.211, 'Standard AUC clean': 0.971, 'Standard AUC attacked': 0.452, 'ARCADE PS-BB high robust_detection': 0.937, 'ARCADE AUC clean': 0.975, 'ARCADE AUC attacked': 0.964}
+aseados MLP 4 {'train_time_s': 109.207, 'Standard PS-BB high robust_detection': 0.889, 'Standard AUC clean': 0.987, 'Standard AUC attacked': 0.963, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 0.989, 'ARCADE AUC attacked': 0.984}
+=== END rc=0 2026-12-18T04:40:25Z

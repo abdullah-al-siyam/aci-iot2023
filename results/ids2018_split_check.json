@@ -1,0 +1,20 @@
+{
+ "global_temporal": {
+  "macro_f1": 0.6659,
+  "benign_recall": 0.0165,
+  "fpr": 0.9835,
+  "benign_test_days": [
+   "2018-02-16"
+  ]
+ },
+ "per_day_temporal": {
+  "macro_f1": 0.9716,
+  "benign_recall": 0.9995,
+  "fpr": 0.0005,
+  "benign_test_days": [
+   "2018-02-14",
+   "2018-02-15",
+   "2018-02-16"
+  ]
+ }
+}

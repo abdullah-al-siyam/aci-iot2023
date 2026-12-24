@@ -1,0 +1,108 @@
+{
+ "LGBM": {
+  "ARCADE (M1+M2+M3, full)": {
+   "clean_macro_f1": 0.985,
+   "PS-BB medium robust_detection": 1.0,
+   "PS-BB high robust_detection": 1.0,
+   "PS-BB high unseen-dummy(400B) robust_detection": 1.0,
+   "PS-BB high flag-capable robust_detection": 1.0,
+   "quarantine_rate_clean_benign": 0.0201
+  },
+  "ARCADE-M1 (RCAT)": {
+   "clean_macro_f1": 0.9875,
+   "PS-BB medium robust_detection": 0.9431,
+   "PS-BB high robust_detection": 0.9429,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.9536,
+   "PS-BB high flag-capable robust_detection": 0.9429,
+   "quarantine_rate_clean_benign": NaN
+  },
+  "ARCADE-M1+M2 (RCAT+IVE)": {
+   "clean_macro_f1": 0.985,
+   "PS-BB medium robust_detection": 0.9456,
+   "PS-BB high robust_detection": 0.9451,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.9527,
+   "PS-BB high flag-capable robust_detection": 0.9451,
+   "quarantine_rate_clean_benign": NaN
+  },
+  "FS-AT (PGD adv. training)": {
+   "clean_macro_f1": 0.9872,
+   "PS-BB medium robust_detection": 0.3344,
+   "PS-BB high robust_detection": 0.2362,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.5236,
+   "PS-BB high flag-capable robust_detection": 0.2362,
+   "quarantine_rate_clean_benign": NaN
+  },
+  "Gaussian-noise aug.": {
+   "clean_macro_f1": 0.9844,
+   "PS-BB medium robust_detection": 0.4444,
+   "PS-BB high robust_detection": 0.27,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.5744,
+   "PS-BB high flag-capable robust_detection": 0.27,
+   "quarantine_rate_clean_benign": NaN
+  },
+  "Standard": {
+   "clean_macro_f1": 0.9823,
+   "PS-BB medium robust_detection": 0.5304,
+   "PS-BB high robust_detection": 0.4376,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.5931,
+   "PS-BB high flag-capable robust_detection": 0.4376,
+   "quarantine_rate_clean_benign": NaN
+  }
+ },
+ "MLP": {
+  "ARCADE (M1+M2+M3, full)": {
+   "clean_macro_f1": 0.9641,
+   "PS-BB medium robust_detection": 0.9903,
+   "PS-BB high robust_detection": 0.9903,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.988,
+   "PS-BB high flag-capable robust_detection": 0.9903,
+   "PS-WB high robust_detection": 0.9836,
+   "quarantine_rate_clean_benign": 0.0203
+  },
+  "ARCADE-M1 (RCAT)": {
+   "clean_macro_f1": 0.9695,
+   "PS-BB medium robust_detection": 0.868,
+   "PS-BB high robust_detection": 0.868,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.6532,
+   "PS-BB high flag-capable robust_detection": 0.868,
+   "PS-WB high robust_detection": 0.8685,
+   "quarantine_rate_clean_benign": NaN
+  },
+  "ARCADE-M1+M2 (RCAT+IVE)": {
+   "clean_macro_f1": 0.9641,
+   "PS-BB medium robust_detection": 0.8689,
+   "PS-BB high robust_detection": 0.8691,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.6636,
+   "PS-BB high flag-capable robust_detection": 0.8691,
+   "PS-WB high robust_detection": 0.87,
+   "quarantine_rate_clean_benign": NaN
+  },
+  "FS-AT (PGD adv. training)": {
+   "clean_macro_f1": 0.9846,
+   "PS-BB medium robust_detection": 0.0829,
+   "PS-BB high robust_detection": 0.0829,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.4787,
+   "PS-BB high flag-capable robust_detection": 0.0829,
+   "PS-WB high robust_detection": 0.0815,
+   "quarantine_rate_clean_benign": NaN
+  },
+  "Gaussian-noise aug.": {
+   "clean_macro_f1": 0.9708,
+   "PS-BB medium robust_detection": 0.1812,
+   "PS-BB high robust_detection": 0.1772,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.4844,
+   "PS-BB high flag-capable robust_detection": 0.1772,
+   "PS-WB high robust_detection": 0.174,
+   "quarantine_rate_clean_benign": NaN
+  },
+  "Standard": {
+   "clean_macro_f1": 0.974,
+   "PS-BB medium robust_detection": 0.038,
+   "PS-BB high robust_detection": 0.038,
+   "PS-BB high unseen-dummy(400B) robust_detection": 0.454,
+   "PS-BB high flag-capable robust_detection": 0.038,
+   "PS-WB high robust_detection": 0.0379,
+   "quarantine_rate_clean_benign": NaN
+  }
+ }
+}

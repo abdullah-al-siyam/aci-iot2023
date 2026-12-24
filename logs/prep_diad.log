@@ -1,0 +1,10 @@
+diad final rows 1584583 features 69
+DDoS          629881
+Benign        341665
+DoS           247132
+Recon         189178
+Spoofing      148775
+Mirai          13670
+Web-based      10844
+BruteForce      3438
+dtype: int64

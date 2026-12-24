@@ -1,0 +1,38 @@
+[
+ {
+  "file": "Wednesday-14-02-2018__UCAP172.31.69.25",
+  "sample_mod": 4,
+  "flows": 95879,
+  "secs": 58.1
+ },
+ {
+  "file": "Thursday-15-02-2018__UCAP172.31.69.25",
+  "sample_mod": 1,
+  "flows": 59796,
+  "secs": 12.8
+ },
+ {
+  "file": "Friday-16-02-2018__UCAP172.31.69.25-part1",
+  "sample_mod": 22,
+  "flows": 166158,
+  "secs": 217.3
+ },
+ {
+  "file": "Wednesday-14-02-2018__capPC1-172.31.67.27",
+  "sample_mod": 3,
+  "flows": 7827,
+  "secs": 7.1
+ },
+ {
+  "file": "Thursday-15-02-2018__capPC1-172.31.66.111",
+  "sample_mod": 4,
+  "flows": 4596,
+  "secs": 8.0
+ },
+ {
+  "file": "Friday-16-02-2018__capPC1-172.31.64.31",
+  "sample_mod": 3,
+  "flows": 7368,
+  "secs": 7.2
+ }
+]

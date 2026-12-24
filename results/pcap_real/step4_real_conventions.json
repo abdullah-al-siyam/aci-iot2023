@@ -1,0 +1,103 @@
+{
+ "matched": 196744,
+ "all_within_1pct": 0.9455841092993942,
+ "cells_within_1pct": 0.9941705511176498,
+ "per_feature": {
+  "idle_mean": 0.9601,
+  "idle_max": 0.9604,
+  "idle_min": 0.9604,
+  "flow_duration": 0.9847,
+  "flow_iat_mean": 0.9847,
+  "flow_pkts_s": 0.9847,
+  "flow_iat_max": 0.9848,
+  "fwd_pkts_s": 0.9848,
+  "flow_iat_min": 0.9849,
+  "fwd_iat_min": 0.9859,
+  "fwd_iat_tot": 0.9874,
+  "fwd_iat_mean": 0.9874,
+  "fwd_iat_max": 0.9875,
+  "bwd_pkts_s": 0.9884,
+  "flow_byts_s": 0.989,
+  "active_min": 0.9892,
+  "active_max": 0.9893,
+  "active_mean": 0.9893,
+  "fwd_iat_std": 0.9905,
+  "flow_iat_std": 0.9905,
+  "bwd_iat_min": 0.9911,
+  "bwd_iat_max": 0.9918,
+  "bwd_iat_std": 0.9919,
+  "bwd_iat_mean": 0.9921,
+  "bwd_iat_tot": 0.9921,
+  "init_fwd_win": 0.9966,
+  "init_bwd_win": 0.9969,
+  "active_std": 0.9995,
+  "fwd_hdr_len": 0.9997,
+  "bwd_hdr_len": 0.9997,
+  "fwd_seg_min": 0.9999,
+  "rst_cnt": 0.9999,
+  "ece_cnt": 0.9999,
+  "idle_std": 0.9999,
+  "fin_cnt": 1.0,
+  "ack_cnt": 1.0,
+  "bwd_bytes": 1.0,
+  "fwd_len_min": 1.0,
+  "fwd_psh": 1.0,
+  "fwd_len_std": 1.0,
+  "fwd_len_mean": 1.0,
+  "bwd_len_min": 1.0,
+  "bwd_len_max": 1.0,
+  "bwd_len_std": 1.0,
+  "bwd_len_mean": 1.0,
+  "fwd_pkts": 1.0,
+  "fwd_len_max": 1.0,
+  "fwd_bytes": 1.0,
+  "pkt_size_avg": 1.0,
+  "down_up_ratio": 1.0,
+  "urg_cnt": 1.0,
+  "psh_cnt": 1.0,
+  "syn_cnt": 1.0,
+  "pkt_len_mean": 1.0,
+  "pkt_len_std": 1.0,
+  "pkt_len_var": 1.0,
+  "pkt_len_min": 1.0,
+  "subflow_bwd_byts": 1.0,
+  "subflow_bwd_pkts": 1.0,
+  "subflow_fwd_byts": 1.0,
+  "bwd_seg_avg": 1.0,
+  "fwd_seg_avg": 1.0,
+  "bwd_pkts": 1.0,
+  "pkt_len_max": 1.0,
+  "fwd_act_data_pkts": 1.0,
+  "subflow_fwd_pkts": 1.0
+ },
+ "by_label": {
+  "Benign": {
+   "size": 23890,
+   "mean": 0.9321
+  },
+  "DoS attacks-GoldenEye": {
+   "size": 41508,
+   "mean": 0.8065
+  },
+  "DoS attacks-Hulk": {
+   "size": 21099,
+   "mean": 0.9892
+  },
+  "DoS attacks-SlowHTTPTest": {
+   "size": 4020,
+   "mean": 1.0
+  },
+  "DoS attacks-Slowloris": {
+   "size": 10986,
+   "mean": 0.9394
+  },
+  "FTP-BruteForce": {
+   "size": 48340,
+   "mean": 0.9969
+  },
+  "SSH-Bruteforce": {
+   "size": 46901,
+   "mean": 0.9997
+  }
+ }
+}

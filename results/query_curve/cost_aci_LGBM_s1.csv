@@ -1,0 +1,2 @@
+dataset,backbone,seed,n_train,n_train_arcade,n_invariant,train_s_standard,train_s_arcade,infer_us_standard,infer_us_arcade
+aci,LGBM,1,125169,235337,23,22.31592458700004,266.179648712,191.1658903999978,355.5217060999894

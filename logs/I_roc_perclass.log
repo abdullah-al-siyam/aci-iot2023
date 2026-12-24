@@ -1,0 +1,12 @@
+=== START python3 -m src.run_roc_perclass --ds ids2018 --backbones LGBM --seeds 0 1 2 2026-12-18T13:34:57Z
+ids2018 LGBM 0 {'train_time_s': 79.141, 'Standard PS-BB high robust_detection': 0.48, 'Standard AUC clean': 1.0, 'Standard AUC attacked': 0.999, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 1.0, 'ARCADE AUC attacked': 1.0}
+ids2018 LGBM 1 {'train_time_s': 70.411, 'Standard PS-BB high robust_detection': 0.362, 'Standard AUC clean': 1.0, 'Standard AUC attacked': 0.999, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 1.0, 'ARCADE AUC attacked': 1.0}
+ids2018 LGBM 2 {'train_time_s': 74.098, 'Standard PS-BB high robust_detection': 0.359, 'Standard AUC clean': 1.0, 'Standard AUC attacked': 0.999, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 1.0, 'ARCADE AUC attacked': 1.0}
+=== END rc=0 2026-12-18T13:39:04Z
+=== START python3 -m src.run_roc_perclass --ds ids2018 --backbones MLP --seeds 0 1 2 3 4 2026-12-18T13:39:04Z
+ids2018 MLP 0 {'train_time_s': 144.114, 'Standard PS-BB high robust_detection': 0.005, 'Standard AUC clean': 1.0, 'Standard AUC attacked': 0.789, 'ARCADE PS-BB high robust_detection': 0.997, 'ARCADE AUC clean': 0.999, 'ARCADE AUC attacked': 0.999}
+ids2018 MLP 1 {'train_time_s': 140.139, 'Standard PS-BB high robust_detection': 0.004, 'Standard AUC clean': 1.0, 'Standard AUC attacked': 0.761, 'ARCADE PS-BB high robust_detection': 0.995, 'ARCADE AUC clean': 0.999, 'ARCADE AUC attacked': 0.999}
+ids2018 MLP 2 {'train_time_s': 139.857, 'Standard PS-BB high robust_detection': 0.003, 'Standard AUC clean': 1.0, 'Standard AUC attacked': 0.751, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 0.999, 'ARCADE AUC attacked': 0.999}
+ids2018 MLP 3 {'train_time_s': 141.461, 'Standard PS-BB high robust_detection': 0.004, 'Standard AUC clean': 1.0, 'Standard AUC attacked': 0.798, 'ARCADE PS-BB high robust_detection': 0.979, 'ARCADE AUC clean': 0.992, 'ARCADE AUC attacked': 0.992}
+ids2018 MLP 4 {'train_time_s': 143.073, 'Standard PS-BB high robust_detection': 0.089, 'Standard AUC clean': 1.0, 'Standard AUC attacked': 0.747, 'ARCADE PS-BB high robust_detection': 1.0, 'ARCADE AUC clean': 1.0, 'ARCADE AUC attacked': 1.0}
+=== END rc=0 2026-12-18T13:51:02Z

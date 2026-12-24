@@ -1,0 +1,54 @@
+{
+ "flows": 1750,
+ "split_share": 0.08914285714285715,
+ "A_strict": 0.4742857142857143,
+ "A_tol": 0.696,
+ "A_tol_unsplit": 0.7641154328732748,
+ "B_strict": 0.3777142857142857,
+ "B_tol": 0.5874285714285714,
+ "B_tol_unsplit": 0.644918444165621,
+ "A_tol_by_knob": {
+  "all": 0.696,
+  "dummies": 0.8457,
+  "padding": 1.0,
+  "slowdown": 0.8297
+ },
+ "A_tol_by_label": {
+  "Benign": 0.6667,
+  "DoS attacks-GoldenEye": 0.704,
+  "DoS attacks-Hulk": 0.984,
+  "DoS attacks-Slowloris": 0.344,
+  "SSH-Bruteforce": 0.84
+ },
+ "B_tol_by_label": {
+  "Benign": 0.4347,
+  "DoS attacks-GoldenEye": 0.648,
+  "DoS attacks-Hulk": 0.976,
+  "DoS attacks-Slowloris": 0.344,
+  "SSH-Bruteforce": 0.84
+ },
+ "B_tol_unsplit_by_label": {
+  "Benign": 0.4423,
+  "DoS attacks-GoldenEye": 0.648,
+  "DoS attacks-Hulk": 0.976,
+  "DoS attacks-Slowloris": 0.8037,
+  "SSH-Bruteforce": 0.84
+ },
+ "split_by_label": {
+  "Benign": 0.0173,
+  "DoS attacks-GoldenEye": 0.0,
+  "DoS attacks-Hulk": 0.0,
+  "DoS attacks-Slowloris": 0.572,
+  "SSH-Bruteforce": 0.0
+ },
+ "B_tol_top_bad": {
+  "flow_duration": 395,
+  "flow_pkts_s": 392,
+  "fwd_pkts_s": 392,
+  "flow_iat_std": 372,
+  "flow_iat_max": 357,
+  "flow_iat_mean": 352,
+  "flow_byts_s": 349,
+  "idle_mean": 341
+ }
+}

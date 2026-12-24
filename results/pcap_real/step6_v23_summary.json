@@ -1,0 +1,62 @@
+{
+ "Standard LightGBM": {
+  "flows": 1000,
+  "clean_detection": 0.992,
+  "robust_detection_feature_level": 0.475,
+  "robust_detection_realized": 0.475,
+  "decision_agreement": 0.996,
+  "split_share": 0.0,
+  "by_label": {
+   "DoS attacks-GoldenEye": {
+    "n": 250,
+    "feat": 0.488,
+    "real": 0.48
+   },
+   "DoS attacks-Hulk": {
+    "n": 250,
+    "feat": 0.02,
+    "real": 0.028
+   },
+   "DoS attacks-Slowloris": {
+    "n": 250,
+    "feat": 0.392,
+    "real": 0.392
+   },
+   "SSH-Bruteforce": {
+    "n": 250,
+    "feat": 1.0,
+    "real": 1.0
+   }
+  }
+ },
+ "Full ARCADE (LightGBM)": {
+  "flows": 1000,
+  "clean_detection": 1.0,
+  "robust_detection_feature_level": 1.0,
+  "robust_detection_realized": 1.0,
+  "decision_agreement": 1.0,
+  "split_share": 0.0,
+  "by_label": {
+   "DoS attacks-GoldenEye": {
+    "n": 250,
+    "feat": 1.0,
+    "real": 1.0
+   },
+   "DoS attacks-Hulk": {
+    "n": 250,
+    "feat": 1.0,
+    "real": 1.0
+   },
+   "DoS attacks-Slowloris": {
+    "n": 250,
+    "feat": 1.0,
+    "real": 1.0
+   },
+   "SSH-Bruteforce": {
+    "n": 250,
+    "feat": 1.0,
+    "real": 1.0
+   }
+  }
+ }
+}

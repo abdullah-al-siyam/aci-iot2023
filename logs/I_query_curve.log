@@ -1,0 +1,12 @@
+=== START python3 -m src.run_query_curve --ds ids2018 --backbones LGBM MLP --seeds 0 1 2 2026-12-18T13:51:02Z
+ids2018 LGBM 0 k=40 {'Standard': 0.48, 'ARCADE': 1.0} k=200 {'Standard': 0.411, 'ARCADE': 1.0} {'train_s_standard': 9.3, 'train_s_arcade': 69.4, 'infer_us_standard': 28.6, 'infer_us_arcade': 63.0}
+ids2018 MLP 0 k=40 {'Standard': 0.005, 'ARCADE': 0.997} k=200 {'Standard': 0.005, 'ARCADE': 0.997} {'train_s_standard': 30.7, 'train_s_arcade': 107.5, 'infer_us_standard': 1.6, 'infer_us_arcade': 3.3}
+ids2018 LGBM 1 k=40 {'Standard': 0.362, 'ARCADE': 1.0} k=200 {'Standard': 0.322, 'ARCADE': 1.0} {'train_s_standard': 9.2, 'train_s_arcade': 61.8, 'infer_us_standard': 26.0, 'infer_us_arcade': 62.4}
+ids2018 MLP 1 k=40 {'Standard': 0.004, 'ARCADE': 0.995} k=200 {'Standard': 0.004, 'ARCADE': 0.995} {'train_s_standard': 29.8, 'train_s_arcade': 111.4, 'infer_us_standard': 1.7, 'infer_us_arcade': 3.3}
+ids2018 LGBM 2 k=40 {'Standard': 0.359, 'ARCADE': 1.0} k=200 {'Standard': 0.313, 'ARCADE': 1.0} {'train_s_standard': 8.8, 'train_s_arcade': 67.4, 'infer_us_standard': 28.7, 'infer_us_arcade': 64.4}
+ids2018 MLP 2 k=40 {'Standard': 0.003, 'ARCADE': 1.0} k=200 {'Standard': 0.003, 'ARCADE': 1.0} {'train_s_standard': 31.6, 'train_s_arcade': 118.1, 'infer_us_standard': 1.7, 'infer_us_arcade': 3.4}
+=== END rc=0 2026-12-18T14:03:46Z
+=== START python3 -m src.run_query_curve --ds ids2018 --backbones MLP --seeds 3 4 2026-12-18T14:03:46Z
+ids2018 MLP 3 k=40 {'Standard': 0.004, 'ARCADE': 0.979} k=200 {'Standard': 0.003, 'ARCADE': 0.979} {'train_s_standard': 34.8, 'train_s_arcade': 121.9, 'infer_us_standard': 1.3, 'infer_us_arcade': 2.6}
+ids2018 MLP 4 k=40 {'Standard': 0.089, 'ARCADE': 1.0} k=200 {'Standard': 0.089, 'ARCADE': 1.0} {'train_s_standard': 30.9, 'train_s_arcade': 116.0, 'infer_us_standard': 1.6, 'infer_us_arcade': 3.1}
+=== END rc=0 2026-12-18T14:09:00Z

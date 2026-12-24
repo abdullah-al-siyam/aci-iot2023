@@ -1,0 +1,23 @@
+=== START python3 -m src.run_clean --ds ids2018 --protocol random --models LR RF XGB LGBM MLP CNN1D FTT --seeds 0 1 2 2026-12-18T14:23:25Z
+ids2018  random   LR     s0 macroF1=0.9965 acc=0.9975 DR=0.9997 FPR=0.0057 t=5s
+ids2018  random   LR     s1 macroF1=0.9965 acc=0.9975 DR=0.9997 FPR=0.0057 t=5s
+ids2018  random   LR     s2 macroF1=0.9965 acc=0.9975 DR=0.9997 FPR=0.0057 t=5s
+ids2018  random   RF     s0 macroF1=0.9995 acc=0.9996 DR=0.9999 FPR=0.0004 t=7s
+ids2018  random   RF     s1 macroF1=0.9995 acc=0.9997 DR=0.9999 FPR=0.0003 t=7s
+ids2018  random   RF     s2 macroF1=0.9995 acc=0.9996 DR=0.9999 FPR=0.0004 t=7s
+ids2018  random   XGB    s0 macroF1=0.9997 acc=0.9998 DR=0.9999 FPR=0.0001 t=13s
+ids2018  random   XGB    s1 macroF1=0.9997 acc=0.9998 DR=0.9999 FPR=0.0001 t=13s
+ids2018  random   XGB    s2 macroF1=0.9998 acc=0.9999 DR=0.9999 FPR=0.0001 t=14s
+ids2018  random   LGBM   s0 macroF1=0.9998 acc=0.9999 DR=0.9999 FPR=0.0000 t=9s
+ids2018  random   LGBM   s1 macroF1=0.9998 acc=0.9999 DR=0.9999 FPR=0.0000 t=9s
+ids2018  random   LGBM   s2 macroF1=0.9999 acc=0.9999 DR=0.9999 FPR=0.0000 t=9s
+ids2018  random   MLP    s0 macroF1=0.9989 acc=0.9993 DR=1.0000 FPR=0.0015 t=32s
+ids2018  random   MLP    s1 macroF1=0.9985 acc=0.9993 DR=1.0000 FPR=0.0017 t=32s
+ids2018  random   MLP    s2 macroF1=0.9988 acc=0.9993 DR=1.0000 FPR=0.0015 t=33s
+ids2018  random   CNN1D  s0 macroF1=0.9988 acc=0.9993 DR=1.0000 FPR=0.0013 t=144s
+ids2018  random   CNN1D  s1 macroF1=0.9987 acc=0.9992 DR=0.9999 FPR=0.0015 t=154s
+ids2018  random   CNN1D  s2 macroF1=0.9986 acc=0.9992 DR=1.0000 FPR=0.0018 t=142s
+/home/claude/rerun/src/models.py:97: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.t = nn.TransformerEncoder(enc, layers)
+ids2018  random   FTT    s0 macroF1=0.9986 acc=0.9993 DR=1.0000 FPR=0.0011 t=825s
+=== END rc=0 2026-12-18T14:48:16Z

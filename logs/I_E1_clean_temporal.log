@@ -1,0 +1,32 @@
+=== START python3 -m src.run_clean --ds ids2018 --protocol temporal --models LR RF XGB LGBM MLP CNN1D FTT --seeds 0 1 2 2026-12-18T10:18:02Z
+ids2018  temporal LR     s0 macroF1=0.9760 acc=0.9916 DR=0.9948 FPR=0.0060 t=5s
+ids2018  temporal LR     s1 macroF1=0.9760 acc=0.9916 DR=0.9948 FPR=0.0060 t=5s
+ids2018  temporal LR     s2 macroF1=0.9760 acc=0.9916 DR=0.9948 FPR=0.0060 t=5s
+ids2018  temporal RF     s0 macroF1=0.9712 acc=0.9918 DR=0.9932 FPR=0.0009 t=7s
+ids2018  temporal RF     s1 macroF1=0.9710 acc=0.9918 DR=0.9944 FPR=0.0010 t=7s
+ids2018  temporal RF     s2 macroF1=0.9717 acc=0.9919 DR=0.9929 FPR=0.0008 t=8s
+ids2018  temporal XGB    s0 macroF1=0.9816 acc=0.9946 DR=0.9959 FPR=0.0004 t=14s
+ids2018  temporal XGB    s1 macroF1=0.9820 acc=0.9947 DR=0.9960 FPR=0.0004 t=13s
+ids2018  temporal XGB    s2 macroF1=0.9820 acc=0.9947 DR=0.9960 FPR=0.0004 t=13s
+ids2018  temporal LGBM   s0 macroF1=0.9817 acc=0.9948 DR=0.9956 FPR=0.0001 t=10s
+ids2018  temporal LGBM   s1 macroF1=0.9826 acc=0.9950 DR=0.9957 FPR=0.0001 t=10s
+ids2018  temporal LGBM   s2 macroF1=0.9826 acc=0.9950 DR=0.9957 FPR=0.0001 t=9s
+ids2018  temporal MLP    s0 macroF1=0.9710 acc=0.9915 DR=0.9939 FPR=0.0020 t=34s
+ids2018  temporal MLP    s1 macroF1=0.9711 acc=0.9915 DR=0.9940 FPR=0.0020 t=32s
+ids2018  temporal MLP    s2 macroF1=0.9818 acc=0.9943 DR=0.9981 FPR=0.0023 t=34s
+=== START python3 -m src.run_clean --ds ids2018 --protocol temporal --models LR RF XGB LGBM MLP CNN1D FTT --seeds 0 1 2 2026-12-18T11:39:51Z
+ids2018  temporal CNN1D  s0 macroF1=0.9885 acc=0.9962 DR=0.9963 FPR=0.0021 t=140s
+ids2018  temporal CNN1D  s1 macroF1=0.9843 acc=0.9950 DR=0.9949 FPR=0.0023 t=139s
+ids2018  temporal CNN1D  s2 macroF1=0.9845 acc=0.9951 DR=0.9950 FPR=0.0023 t=137s
+/home/claude/rerun/src/models.py:97: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.t = nn.TransformerEncoder(enc, layers)
+ids2018  temporal FTT    s0 macroF1=0.9896 acc=0.9965 DR=0.9963 FPR=0.0023 t=767s
+/home/claude/rerun/src/models.py:97: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.t = nn.TransformerEncoder(enc, layers)
+ids2018  temporal FTT    s1 macroF1=0.9892 acc=0.9962 DR=0.9985 FPR=0.0028 t=771s
+/home/claude/rerun/src/models.py:97: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.t = nn.TransformerEncoder(enc, layers)
+ids2018  temporal FTT    s2 macroF1=0.9895 acc=0.9963 DR=0.9964 FPR=0.0027 t=782s
+=== END rc=0 2026-12-18T12:26:18Z
+=== START python3 -m src.run_clean --ds ids2018 --protocol temporal --models LR RF XGB LGBM MLP CNN1D FTT --seeds 0 1 2 2026-12-18T13:16:48Z
+=== END rc=0 2026-12-18T13:16:52Z

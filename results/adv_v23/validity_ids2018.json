@@ -1,0 +1,38 @@
+{
+  "fs_pgd_mlp_validity": {
+    "valid_rate": 0.0,
+    "non_negative": 0.0,
+    "fwd_min<=mean<=max": 0.68,
+    "fwd_bytes=mean*pkts": 0.01,
+    "fwd_len_max<=MTU": 1.0,
+    "pkts_integer": 0.0,
+    "pkts_rate=pkts/dur": 0.004666666666666667,
+    "pkt_len_max>=fwd_len_max": 0.45066666666666666
+  },
+  "fs_pgd_mlp_extractor_consistency": {
+    "consistent_rate": 0.0,
+    "first_pkt_nonneg": 0.16,
+    "pkt_len_mean_rule": 0.026,
+    "pkt_len_var_rule": 0.0006666666666666666,
+    "fwd_bytes=mean*pkts": 0.0,
+    "fwd_min<=mean<=max": 0.68,
+    "pkts_integer": 0.0033333333333333335,
+    "iat_mean=dur/(n-1)": 0.0013333333333333333,
+    "pkt_rate=n/dur": 0.0033333333333333335,
+    "subflow_rule": 0.5973333333333334,
+    "act_data<=fwd_pkts": 0.8806666666666667
+  },
+  "real_attack_pool_extractor_consistency": {
+    "consistent_rate": 1.0,
+    "first_pkt_nonneg": 1.0,
+    "pkt_len_mean_rule": 1.0,
+    "pkt_len_var_rule": 1.0,
+    "fwd_bytes=mean*pkts": 1.0,
+    "fwd_min<=mean<=max": 1.0,
+    "pkts_integer": 1.0,
+    "iat_mean=dur/(n-1)": 1.0,
+    "pkt_rate=n/dur": 1.0,
+    "subflow_rule": 1.0,
+    "act_data<=fwd_pkts": 1.0
+  }
+}

@@ -1,0 +1,7 @@
+ids2018 final rows 812808 features 66
+Benign                   522301
+DoS attacks-Hulk         145199
+SSH-Bruteforce            94041
+DoS attacks-GoldenEye     41406
+DoS attacks-Slowloris      9861
+dtype: int64

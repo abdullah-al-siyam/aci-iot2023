@@ -1,0 +1,69 @@
+{
+  "accuracy": 0.9946792145507194,
+  "balanced_accuracy": 0.9715073802181499,
+  "macro_f1": 0.9819715945305123,
+  "weighted_f1": 0.9945036602802326,
+  "mcc": 0.9929716630971038,
+  "macro_auc_ovr": 0.9999790661516468,
+  "per_class_recall": {
+    "Benign": 0.9996,
+    "DoS attacks-GoldenEye": 0.9998792562183048,
+    "DoS attacks-Hulk": 1.0,
+    "DoS attacks-Slowloris": 0.858590978205778,
+    "SSH-Bruteforce": 0.9994666666666666
+  },
+  "attack_detection_rate": 0.9959508135635324,
+  "false_positive_rate": 0.0004,
+  "confusion": [
+    [
+      14994,
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      8281,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      15000,
+      0,
+      0
+    ],
+    [
+      162,
+      117,
+      0,
+      1694,
+      0
+    ],
+    [
+      0,
+      8,
+      0,
+      0,
+      14992
+    ]
+  ],
+  "dataset": "ids2018",
+  "protocol": "temporal",
+  "model": "XGB",
+  "seed": 2,
+  "train_time_s": 13.26460337638855,
+  "infer_us_per_flow": 4.890426533565878,
+  "n_train": 120759,
+  "n_test": 55255,
+  "classes": [
+    "Benign",
+    "DoS attacks-GoldenEye",
+    "DoS attacks-Hulk",
+    "DoS attacks-Slowloris",
+    "SSH-Bruteforce"
+  ]
+}

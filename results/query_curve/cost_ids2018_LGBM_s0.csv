@@ -1,0 +1,2 @@
+dataset,backbone,seed,n_train,n_train_arcade,n_invariant,train_s_standard,train_s_arcade,infer_us_standard,infer_us_arcade
+ids2018,LGBM,0,120759,226517,20,9.273492264999732,69.43811448499946,28.61084749993097,62.96030540006541

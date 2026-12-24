@@ -1,0 +1,18 @@
+=== START 2026-12-18T04:51:01Z
+aci LGBM 0 k=40 {'Standard': 0.073, 'ARCADE': 0.687} k=200 {'Standard': 0.065, 'ARCADE': 0.683} {'train_s_standard': 23.7, 'train_s_arcade': 267.3, 'infer_us_standard': 191.5, 'infer_us_arcade': 349.1}
+aci MLP 0 k=40 {'Standard': 0.242, 'ARCADE': 0.933} k=200 {'Standard': 0.239, 'ARCADE': 0.929} {'train_s_standard': 30.8, 'train_s_arcade': 106.2, 'infer_us_standard': 1.3, 'infer_us_arcade': 2.7}
+aseados LGBM 0 k=40 {'Standard': 0.261, 'ARCADE': 1.0} k=200 {'Standard': 0.241, 'ARCADE': 1.0} {'train_s_standard': 16.4, 'train_s_arcade': 97.8, 'infer_us_standard': 142.0, 'infer_us_arcade': 139.6}
+aseados MLP 0 k=40 {'Standard': 0.961, 'ARCADE': 1.0} k=200 {'Standard': 0.961, 'ARCADE': 1.0} {'train_s_standard': 23.9, 'train_s_arcade': 83.0, 'infer_us_standard': 1.3, 'infer_us_arcade': 2.7}
+aci LGBM 1 k=40 {'Standard': 0.071, 'ARCADE': 0.878} k=200 {'Standard': 0.066, 'ARCADE': 0.856} {'train_s_standard': 22.3, 'train_s_arcade': 266.2, 'infer_us_standard': 191.2, 'infer_us_arcade': 355.5}
+aci MLP 1 k=40 {'Standard': 0.263, 'ARCADE': 0.696} k=200 {'Standard': 0.258, 'ARCADE': 0.653} {'train_s_standard': 29.0, 'train_s_arcade': 106.7, 'infer_us_standard': 1.4, 'infer_us_arcade': 3.0}
+aseados LGBM 1 k=40 {'Standard': 0.241, 'ARCADE': 0.997} k=200 {'Standard': 0.214, 'ARCADE': 0.997} {'train_s_standard': 15.8, 'train_s_arcade': 99.1, 'infer_us_standard': 143.0, 'infer_us_arcade': 144.5}
+aseados MLP 1 k=40 {'Standard': 0.96, 'ARCADE': 1.0} k=200 {'Standard': 0.96, 'ARCADE': 1.0} {'train_s_standard': 22.7, 'train_s_arcade': 82.1, 'infer_us_standard': 1.3, 'infer_us_arcade': 2.7}
+aci LGBM 2 k=40 {'Standard': 0.075, 'ARCADE': 0.856} k=200 {'Standard': 0.071, 'ARCADE': 0.83} {'train_s_standard': 22.5, 'train_s_arcade': 265.2, 'infer_us_standard': 194.8, 'infer_us_arcade': 347.6}
+aci MLP 2 k=40 {'Standard': 0.197, 'ARCADE': 0.712} k=200 {'Standard': 0.193, 'ARCADE': 0.653} {'train_s_standard': 29.9, 'train_s_arcade': 107.2, 'infer_us_standard': 1.3, 'infer_us_arcade': 2.8}
+aseados LGBM 2 k=40 {'Standard': 0.253, 'ARCADE': 1.0} k=200 {'Standard': 0.237, 'ARCADE': 1.0} {'train_s_standard': 15.6, 'train_s_arcade': 96.2, 'infer_us_standard': 140.0, 'infer_us_arcade': 135.2}
+aseados MLP 2 k=40 {'Standard': 0.822, 'ARCADE': 1.0} k=200 {'Standard': 0.802, 'ARCADE': 1.0} {'train_s_standard': 23.4, 'train_s_arcade': 83.3, 'infer_us_standard': 1.7, 'infer_us_arcade': 2.7}
+aci MLP 3 k=40 {'Standard': 0.241, 'ARCADE': 0.678} k=200 {'Standard': 0.241, 'ARCADE': 0.646} {'train_s_standard': 30.6, 'train_s_arcade': 108.1, 'infer_us_standard': 1.4, 'infer_us_arcade': 2.9}
+aseados MLP 3 k=40 {'Standard': 0.965, 'ARCADE': 1.0} k=200 {'Standard': 0.965, 'ARCADE': 1.0} {'train_s_standard': 24.3, 'train_s_arcade': 85.1, 'infer_us_standard': 1.3, 'infer_us_arcade': 2.8}
+aci MLP 4 k=40 {'Standard': 0.211, 'ARCADE': 0.937} k=200 {'Standard': 0.198, 'ARCADE': 0.933} {'train_s_standard': 28.7, 'train_s_arcade': 110.5, 'infer_us_standard': 1.4, 'infer_us_arcade': 2.9}
+aseados MLP 4 k=40 {'Standard': 0.889, 'ARCADE': 1.0} k=200 {'Standard': 0.88, 'ARCADE': 1.0} {'train_s_standard': 23.1, 'train_s_arcade': 84.5, 'infer_us_standard': 1.4, 'infer_us_arcade': 2.8}
+=== END rc=0 2026-12-18T05:47:42Z

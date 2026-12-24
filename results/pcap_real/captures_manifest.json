@@ -1,0 +1,50 @@
+[
+ {
+  "day": "Wednesday-14-02-2018",
+  "role": "victim",
+  "member": "pcap/UCAP172.31.69.25",
+  "bytes": 852795392,
+  "crc32": 3256110313,
+  "file": "ws/pcap_raw/Wednesday-14-02-2018__UCAP172.31.69.25.pcap"
+ },
+ {
+  "day": "Thursday-15-02-2018",
+  "role": "victim",
+  "member": "pcap/UCAP172.31.69.25",
+  "bytes": 189153280,
+  "crc32": 3050995615,
+  "file": "ws/pcap_raw/Thursday-15-02-2018__UCAP172.31.69.25.pcap"
+ },
+ {
+  "day": "Friday-16-02-2018",
+  "role": "victim",
+  "member": "pcap/UCAP172.31.69.25-part1.pcap",
+  "bytes": 4312494308,
+  "crc32": 3027323594,
+  "file": "ws/pcap_raw/Friday-16-02-2018__UCAP172.31.69.25-part1.pcap"
+ },
+ {
+  "day": "Wednesday-14-02-2018",
+  "role": "desktop",
+  "member": "pcap/capPC1-172.31.67.27",
+  "bytes": 532585820,
+  "crc32": 2129804849,
+  "file": "ws/pcap_raw/Wednesday-14-02-2018__capPC1-172.31.67.27.pcap"
+ },
+ {
+  "day": "Thursday-15-02-2018",
+  "role": "desktop",
+  "member": "pcap/capPC1-172.31.66.111",
+  "bytes": 742858412,
+  "crc32": 928003600,
+  "file": "ws/pcap_raw/Thursday-15-02-2018__capPC1-172.31.66.111.pcap"
+ },
+ {
+  "day": "Friday-16-02-2018",
+  "role": "desktop",
+  "member": "pcap/capPC1-172.31.64.31",
+  "bytes": 617293774,
+  "crc32": 579981853,
+  "file": "ws/pcap_raw/Friday-16-02-2018__capPC1-172.31.64.31.pcap"
+ }
+]

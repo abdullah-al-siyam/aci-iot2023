@@ -1,0 +1,340 @@
+{
+  "dataset": "aseados",
+  "S0_integrity": {
+    "total_lines": 457045,
+    "valid_lines_before_corruption": 457045,
+    "invalid_lines": 0,
+    "first_invalid_line": null,
+    "first_invalid_byte": null,
+    "file_bytes": 242144496,
+    "official_rows": 457044,
+    "valid_rows": 457044,
+    "rows_loaded": 457044
+  },
+  "S0_raw_label_counts": {
+    "Benign": 260797,
+    "Dos": 127772,
+    "DDoS": 51465,
+    "Bot": 9090,
+    "Prob": 7920
+  },
+  "S2_timestamp_fix": {
+    "format": "dd/mm/YYYY hh:mm:ss AM/PM",
+    "unparseable": 0
+  },
+  "S2_time_range_per_class": {
+    "Benign": [
+      "2025-03-10 21:24:07",
+      "2025-03-24 12:23:14"
+    ],
+    "Bot": [
+      "2025-03-12 14:38:51",
+      "2025-03-12 15:11:08"
+    ],
+    "DDoS": [
+      "2025-03-10 15:47:43",
+      "2025-03-10 16:06:20"
+    ],
+    "DoS": [
+      "2023-11-22 02:24:11",
+      "2025-03-24 16:34:07"
+    ],
+    "Probe": [
+      "2025-02-10 16:45:56",
+      "2025-03-10 20:32:21"
+    ]
+  },
+  "S2_rows_per_day_class": {
+    "2023-11-22": {
+      "Benign": 0,
+      "Bot": 0,
+      "DDoS": 0,
+      "DoS": 20711,
+      "Probe": 0
+    },
+    "2025-02-10": {
+      "Benign": 0,
+      "Bot": 0,
+      "DDoS": 0,
+      "DoS": 0,
+      "Probe": 7489
+    },
+    "2025-03-10": {
+      "Benign": 11417,
+      "Bot": 0,
+      "DDoS": 51465,
+      "DoS": 0,
+      "Probe": 431
+    },
+    "2025-03-12": {
+      "Benign": 16156,
+      "Bot": 9090,
+      "DDoS": 0,
+      "DoS": 0,
+      "Probe": 0
+    },
+    "2025-03-14": {
+      "Benign": 40468,
+      "Bot": 0,
+      "DDoS": 0,
+      "DoS": 0,
+      "Probe": 0
+    },
+    "2025-03-18": {
+      "Benign": 105764,
+      "Bot": 0,
+      "DDoS": 0,
+      "DoS": 0,
+      "Probe": 0
+    },
+    "2025-03-24": {
+      "Benign": 86992,
+      "Bot": 0,
+      "DDoS": 0,
+      "DoS": 107061,
+      "Probe": 0
+    }
+  },
+  "S3_inf_cells": 74,
+  "S3_nan_cells": 66,
+  "S3_rows_dropped_nan_inf": {
+    "total": 70,
+    "by_class": {
+      "Probe": 35,
+      "Benign": 21,
+      "DDoS": 8,
+      "DoS": 6
+    }
+  },
+  "S4_rows_dropped_negative_values": {
+    "total": 427,
+    "cols": {
+      "flow_duration": 2,
+      "flow_pkts_s": 2,
+      "flow_iat_mean": 2,
+      "flow_iat_max": 1,
+      "flow_iat_min": 427,
+      "fwd_iat_min": 10,
+      "bwd_iat_tot": 1,
+      "bwd_iat_mean": 1,
+      "bwd_iat_max": 1,
+      "bwd_iat_min": 11
+    },
+    "by_class": {
+      "Benign": 427
+    }
+  },
+  "S4b_timestamp_leak_features_removed": {},
+  "S4c_label_ambiguity_fine_grained": {
+    "rows_in_ambiguous_vectors": 3698,
+    "top_label_sets": {
+      "Benign | DDoS | Probe": 816,
+      "Benign | DoS": 490,
+      "Benign | DDoS | DoS | Probe": 463,
+      "DDoS | DoS": 235,
+      "Benign | DDoS": 235,
+      "Bot | DoS": 233,
+      "DoS | Probe": 140,
+      "DDoS | DoS | Probe": 117,
+      "Bot | DDoS | DoS": 106,
+      "Benign | Bot": 96
+    }
+  },
+  "S5_shortcut_audit_macroF1_depth4_tree": {
+    "protocol_only": 0.2628,
+    "dst_port_only": 0.4797,
+    "protocol+dst_port": 0.4797,
+    "timestamp_only(epoch)": 1.0
+  },
+  "S5_protocol_by_class": {
+    "Benign": {
+      "0": 42724,
+      "6": 216081,
+      "17": 1544
+    },
+    "Bot": {
+      "0": 9090,
+      "6": 0,
+      "17": 0
+    },
+    "DDoS": {
+      "0": 51457,
+      "6": 0,
+      "17": 0
+    },
+    "DoS": {
+      "0": 16069,
+      "6": 111654,
+      "17": 43
+    },
+    "Probe": {
+      "0": 7885,
+      "6": 0,
+      "17": 0
+    }
+  },
+  "S5_dstport0_share_by_class": {
+    "Benign": 0.1641,
+    "Bot": 1.0,
+    "DDoS": 1.0,
+    "DoS": 0.1258,
+    "Probe": 1.0
+  },
+  "S6_conflicting_label_rows_dropped": {
+    "rows": 3698,
+    "unique_vectors": 708,
+    "by_class": {
+      "DDoS": 1302,
+      "DoS": 959,
+      "Benign": 624,
+      "Probe": 458,
+      "Bot": 355
+    }
+  },
+  "S6_duplicate_rows_dropped": {
+    "rows": 27873,
+    "by_class": {
+      "Benign": 26766,
+      "DoS": 769,
+      "DDoS": 245,
+      "Probe": 47,
+      "Bot": 46
+    }
+  },
+  "S7_rare_classes_excluded": {},
+  "S8_constant_features_removed": [
+    "fwd_psh",
+    "fwd_urg",
+    "bwd_urg",
+    "urg_cnt",
+    "cwr_cnt",
+    "ece_cnt",
+    "fwd_byts_blk",
+    "fwd_pkts_blk",
+    "fwd_blk_rate",
+    "bwd_byts_blk",
+    "bwd_pkts_blk",
+    "bwd_blk_rate",
+    "init_fwd_win",
+    "fwd_seg_min"
+  ],
+  "final_feature_count": 62,
+  "final_features": [
+    "flow_duration",
+    "fwd_pkts",
+    "bwd_pkts",
+    "fwd_bytes",
+    "bwd_bytes",
+    "fwd_len_max",
+    "fwd_len_min",
+    "fwd_len_mean",
+    "fwd_len_std",
+    "bwd_len_max",
+    "bwd_len_min",
+    "bwd_len_mean",
+    "bwd_len_std",
+    "flow_byts_s",
+    "flow_pkts_s",
+    "flow_iat_mean",
+    "flow_iat_std",
+    "flow_iat_max",
+    "flow_iat_min",
+    "fwd_iat_tot",
+    "fwd_iat_mean",
+    "fwd_iat_std",
+    "fwd_iat_max",
+    "fwd_iat_min",
+    "bwd_iat_tot",
+    "bwd_iat_mean",
+    "bwd_iat_std",
+    "bwd_iat_max",
+    "bwd_iat_min",
+    "bwd_psh",
+    "fwd_hdr_len",
+    "bwd_hdr_len",
+    "fwd_pkts_s",
+    "bwd_pkts_s",
+    "pkt_len_min",
+    "pkt_len_max",
+    "pkt_len_mean",
+    "pkt_len_std",
+    "pkt_len_var",
+    "fin_cnt",
+    "syn_cnt",
+    "rst_cnt",
+    "psh_cnt",
+    "ack_cnt",
+    "down_up_ratio",
+    "pkt_size_avg",
+    "fwd_seg_avg",
+    "bwd_seg_avg",
+    "subflow_fwd_pkts",
+    "subflow_fwd_byts",
+    "subflow_bwd_pkts",
+    "subflow_bwd_byts",
+    "init_bwd_win",
+    "fwd_act_data_pkts",
+    "active_mean",
+    "active_std",
+    "active_max",
+    "active_min",
+    "idle_mean",
+    "idle_std",
+    "idle_max",
+    "idle_min"
+  ],
+  "final_label_counts": {
+    "Benign": 232959,
+    "DoS": 126038,
+    "DDoS": 49910,
+    "Bot": 8689,
+    "Probe": 7380
+  },
+  "final_rows": 424976,
+  "S9_split_random": {
+    "train": {
+      "Benign": 30000,
+      "DoS": 30000,
+      "DDoS": 29946,
+      "Bot": 5213,
+      "Probe": 4428
+    },
+    "val": {
+      "Benign": 15000,
+      "DoS": 15000,
+      "DDoS": 9982,
+      "Bot": 1738,
+      "Probe": 1476
+    },
+    "test": {
+      "Benign": 15000,
+      "DoS": 15000,
+      "DDoS": 9982,
+      "Bot": 1738,
+      "Probe": 1476
+    }
+  },
+  "S9_split_temporal": {
+    "train": {
+      "Benign": 30000,
+      "DoS": 30000,
+      "DDoS": 29946,
+      "Bot": 5213,
+      "Probe": 4428
+    },
+    "val": {
+      "Benign": 15000,
+      "DoS": 15000,
+      "DDoS": 9982,
+      "Bot": 1738,
+      "Probe": 1476
+    },
+    "test": {
+      "Benign": 15000,
+      "DoS": 15000,
+      "DDoS": 9982,
+      "Bot": 1738,
+      "Probe": 1476
+    }
+  }
+}

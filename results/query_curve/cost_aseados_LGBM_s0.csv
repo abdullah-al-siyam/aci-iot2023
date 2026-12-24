@@ -1,0 +1,2 @@
+dataset,backbone,seed,n_train,n_train_arcade,n_invariant,train_s_standard,train_s_arcade,infer_us_standard,infer_us_arcade
+aseados,LGBM,0,99587,184173,17,16.391928770999925,97.80106994000005,141.9531475000099,139.63507209999761

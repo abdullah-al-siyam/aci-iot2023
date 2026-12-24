@@ -1,0 +1,343 @@
+{
+  "dataset": "ids2018",
+  "S0_integrity": {
+    "total_lines": 1635250,
+    "valid_lines_before_corruption": 1635250,
+    "invalid_lines": 0,
+    "first_invalid_line": null,
+    "first_invalid_byte": null,
+    "file_bytes": 543629259,
+    "official_rows": null,
+    "valid_rows": 1635249,
+    "rows_loaded": 1635249
+  },
+  "S0_raw_label_counts": {
+    "Benign": 600000,
+    "DoS attacks-Hulk": 461912,
+    "FTP-BruteForce": 193360,
+    "SSH-Bruteforce": 187589,
+    "DoS attacks-SlowHTTPTest": 139890,
+    "DoS attacks-GoldenEye": 41508,
+    "DoS attacks-Slowloris": 10990
+  },
+  "S2_timestamp_fix": {
+    "format": "%d/%m/%Y %H:%M:%S",
+    "unparseable": 0
+  },
+  "S2_time_range_per_class": {
+    "Benign": [
+      "1970-01-12 07:17:56",
+      "2018-02-16 12:58:24"
+    ],
+    "DoS attacks-GoldenEye": [
+      "2018-02-15 09:27:42",
+      "2018-02-15 10:02:59"
+    ],
+    "DoS attacks-Hulk": [
+      "2018-02-16 01:45:27",
+      "2018-02-16 01:48:44"
+    ],
+    "DoS attacks-SlowHTTPTest": [
+      "2018-02-16 10:12:14",
+      "2018-02-16 10:58:08"
+    ],
+    "DoS attacks-Slowloris": [
+      "2018-02-15 11:00:12",
+      "2018-02-15 11:42:01"
+    ],
+    "FTP-BruteForce": [
+      "2018-02-14 10:33:26",
+      "2018-02-14 12:10:31"
+    ],
+    "SSH-Bruteforce": [
+      "2018-02-14 02:01:21",
+      "2018-02-14 03:32:30"
+    ]
+  },
+  "S2_rows_per_day_class": {
+    "1970-01-12": {
+      "Benign": 1,
+      "DoS attacks-GoldenEye": 0,
+      "DoS attacks-Hulk": 0,
+      "DoS attacks-SlowHTTPTest": 0,
+      "DoS attacks-Slowloris": 0,
+      "FTP-BruteForce": 0,
+      "SSH-Bruteforce": 0
+    },
+    "2018-02-14": {
+      "Benign": 199999,
+      "DoS attacks-GoldenEye": 0,
+      "DoS attacks-Hulk": 0,
+      "DoS attacks-SlowHTTPTest": 0,
+      "DoS attacks-Slowloris": 0,
+      "FTP-BruteForce": 193360,
+      "SSH-Bruteforce": 187589
+    },
+    "2018-02-15": {
+      "Benign": 200000,
+      "DoS attacks-GoldenEye": 41508,
+      "DoS attacks-Hulk": 0,
+      "DoS attacks-SlowHTTPTest": 0,
+      "DoS attacks-Slowloris": 10990,
+      "FTP-BruteForce": 0,
+      "SSH-Bruteforce": 0
+    },
+    "2018-02-16": {
+      "Benign": 200000,
+      "DoS attacks-GoldenEye": 0,
+      "DoS attacks-Hulk": 461912,
+      "DoS attacks-SlowHTTPTest": 139890,
+      "DoS attacks-Slowloris": 0,
+      "FTP-BruteForce": 0,
+      "SSH-Bruteforce": 0
+    }
+  },
+  "S3_inf_cells": 3877,
+  "S3_nan_cells": 1703,
+  "S3_rows_dropped_nan_inf": {
+    "total": 2790,
+    "by_class": {
+      "Benign": 2784,
+      "FTP-BruteForce": 6
+    }
+  },
+  "S4_rows_dropped_negative_values": {
+    "total": 1,
+    "cols": {
+      "flow_duration": 1,
+      "flow_pkts_s": 1,
+      "flow_iat_mean": 1,
+      "flow_iat_min": 1,
+      "fwd_iat_tot": 1,
+      "fwd_iat_mean": 1,
+      "fwd_iat_min": 1
+    },
+    "by_class": {
+      "Benign": 1
+    }
+  },
+  "S4b_timestamp_leak_features_removed": {},
+  "S4c_label_ambiguity_fine_grained": {
+    "rows_in_ambiguous_vectors": 253208,
+    "top_label_sets": {
+      "DoS attacks-SlowHTTPTest | FTP-BruteForce | SSH-Bruteforce": 225705,
+      "DoS attacks-SlowHTTPTest | FTP-BruteForce": 14051,
+      "FTP-BruteForce | SSH-Bruteforce": 12742,
+      "Benign | DoS attacks-Slowloris": 710
+    }
+  },
+  "S5_shortcut_audit_macroF1_depth4_tree": {
+    "protocol_only": 0.1214,
+    "dst_port_only": 0.5061,
+    "protocol+dst_port": 0.5061,
+    "timestamp_only(epoch)": 0.607
+  },
+  "S5_protocol_by_class": {
+    "Benign": {
+      "0": 7364,
+      "6": 457970,
+      "17": 131881
+    },
+    "DoS attacks-GoldenEye": {
+      "0": 0,
+      "6": 41508,
+      "17": 0
+    },
+    "DoS attacks-Hulk": {
+      "0": 0,
+      "6": 461912,
+      "17": 0
+    },
+    "DoS attacks-SlowHTTPTest": {
+      "0": 0,
+      "6": 139890,
+      "17": 0
+    },
+    "DoS attacks-Slowloris": {
+      "0": 0,
+      "6": 10990,
+      "17": 0
+    },
+    "FTP-BruteForce": {
+      "0": 0,
+      "6": 193354,
+      "17": 0
+    },
+    "SSH-Bruteforce": {
+      "0": 0,
+      "6": 187589,
+      "17": 0
+    }
+  },
+  "S5_dstport0_share_by_class": {
+    "Benign": 0.0123,
+    "DoS attacks-GoldenEye": 0.0,
+    "DoS attacks-Hulk": 0.0,
+    "DoS attacks-SlowHTTPTest": 0.0,
+    "DoS attacks-Slowloris": 0.0,
+    "FTP-BruteForce": 0.0,
+    "SSH-Bruteforce": 0.0
+  },
+  "S6_conflicting_label_rows_dropped": {
+    "rows": 253208,
+    "unique_vectors": 61,
+    "by_class": {
+      "FTP-BruteForce": 175191,
+      "DoS attacks-SlowHTTPTest": 77277,
+      "Benign": 611,
+      "DoS attacks-Slowloris": 99,
+      "SSH-Bruteforce": 30
+    }
+  },
+  "S6_duplicate_rows_dropped": {
+    "rows": 566360,
+    "by_class": {
+      "DoS attacks-Hulk": 316713,
+      "SSH-Bruteforce": 93518,
+      "Benign": 74303,
+      "DoS attacks-SlowHTTPTest": 62570,
+      "FTP-BruteForce": 18124,
+      "DoS attacks-Slowloris": 1030,
+      "DoS attacks-GoldenEye": 102
+    }
+  },
+  "S7_rare_classes_excluded": {
+    "DoS attacks-SlowHTTPTest": 43,
+    "FTP-BruteForce": 39
+  },
+  "S8_constant_features_removed": [
+    "bwd_psh",
+    "fwd_urg",
+    "bwd_urg",
+    "cwr_cnt",
+    "fwd_byts_blk",
+    "fwd_pkts_blk",
+    "fwd_blk_rate",
+    "bwd_byts_blk",
+    "bwd_pkts_blk",
+    "bwd_blk_rate"
+  ],
+  "final_feature_count": 66,
+  "final_features": [
+    "flow_duration",
+    "fwd_pkts",
+    "bwd_pkts",
+    "fwd_bytes",
+    "bwd_bytes",
+    "fwd_len_max",
+    "fwd_len_min",
+    "fwd_len_mean",
+    "fwd_len_std",
+    "bwd_len_max",
+    "bwd_len_min",
+    "bwd_len_mean",
+    "bwd_len_std",
+    "flow_byts_s",
+    "flow_pkts_s",
+    "flow_iat_mean",
+    "flow_iat_std",
+    "flow_iat_max",
+    "flow_iat_min",
+    "fwd_iat_tot",
+    "fwd_iat_mean",
+    "fwd_iat_std",
+    "fwd_iat_max",
+    "fwd_iat_min",
+    "bwd_iat_tot",
+    "bwd_iat_mean",
+    "bwd_iat_std",
+    "bwd_iat_max",
+    "bwd_iat_min",
+    "fwd_psh",
+    "fwd_hdr_len",
+    "bwd_hdr_len",
+    "fwd_pkts_s",
+    "bwd_pkts_s",
+    "pkt_len_min",
+    "pkt_len_max",
+    "pkt_len_mean",
+    "pkt_len_std",
+    "pkt_len_var",
+    "fin_cnt",
+    "syn_cnt",
+    "rst_cnt",
+    "psh_cnt",
+    "ack_cnt",
+    "urg_cnt",
+    "ece_cnt",
+    "down_up_ratio",
+    "pkt_size_avg",
+    "fwd_seg_avg",
+    "bwd_seg_avg",
+    "subflow_fwd_pkts",
+    "subflow_fwd_byts",
+    "subflow_bwd_pkts",
+    "subflow_bwd_byts",
+    "init_fwd_win",
+    "init_bwd_win",
+    "fwd_act_data_pkts",
+    "fwd_seg_min",
+    "active_mean",
+    "active_std",
+    "active_max",
+    "active_min",
+    "idle_mean",
+    "idle_std",
+    "idle_max",
+    "idle_min"
+  ],
+  "final_label_counts": {
+    "Benign": 522301,
+    "DoS attacks-Hulk": 145199,
+    "SSH-Bruteforce": 94041,
+    "DoS attacks-GoldenEye": 41406,
+    "DoS attacks-Slowloris": 9861
+  },
+  "final_rows": 812808,
+  "S9_split_random": {
+    "train": {
+      "Benign": 30000,
+      "DoS attacks-Hulk": 30000,
+      "SSH-Bruteforce": 30000,
+      "DoS attacks-GoldenEye": 24844,
+      "DoS attacks-Slowloris": 5917
+    },
+    "val": {
+      "Benign": 15000,
+      "DoS attacks-Hulk": 15000,
+      "SSH-Bruteforce": 15000,
+      "DoS attacks-GoldenEye": 8281,
+      "DoS attacks-Slowloris": 1972
+    },
+    "test": {
+      "Benign": 15000,
+      "DoS attacks-Hulk": 15000,
+      "SSH-Bruteforce": 15000,
+      "DoS attacks-GoldenEye": 8281,
+      "DoS attacks-Slowloris": 1972
+    }
+  },
+  "S9_split_temporal": {
+    "train": {
+      "Benign": 30000,
+      "DoS attacks-Hulk": 30000,
+      "SSH-Bruteforce": 30000,
+      "DoS attacks-GoldenEye": 24843,
+      "DoS attacks-Slowloris": 5916
+    },
+    "val": {
+      "Benign": 15000,
+      "DoS attacks-Hulk": 15000,
+      "SSH-Bruteforce": 15000,
+      "DoS attacks-GoldenEye": 8281,
+      "DoS attacks-Slowloris": 1972
+    },
+    "test": {
+      "Benign": 15000,
+      "DoS attacks-Hulk": 15000,
+      "SSH-Bruteforce": 15000,
+      "DoS attacks-GoldenEye": 8282,
+      "DoS attacks-Slowloris": 1973
+    }
+  }
+}

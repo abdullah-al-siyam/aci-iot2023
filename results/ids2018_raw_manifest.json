@@ -1,0 +1,35 @@
+[
+ {
+  "file": "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+  "rows_in_file": 1048575,
+  "benign_in_file": 667626,
+  "rows_used": 580949,
+  "labels": {
+   "Benign": 200000,
+   "FTP-BruteForce": 193360,
+   "SSH-Bruteforce": 187589
+  }
+ },
+ {
+  "file": "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+  "rows_in_file": 1048575,
+  "benign_in_file": 996077,
+  "rows_used": 252498,
+  "labels": {
+   "Benign": 200000,
+   "DoS attacks-GoldenEye": 41508,
+   "DoS attacks-Slowloris": 10990
+  }
+ },
+ {
+  "file": "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+  "rows_in_file": 1048575,
+  "benign_in_file": 446772,
+  "rows_used": 801802,
+  "labels": {
+   "DoS attacks-Hulk": 461912,
+   "Benign": 200000,
+   "DoS attacks-SlowHTTPTest": 139890
+  }
+ }
+]

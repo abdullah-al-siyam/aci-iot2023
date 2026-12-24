@@ -1,0 +1,124 @@
+{
+ "flows": 341624,
+ "with_candidate": 209401,
+ "matched": 196744,
+ "matched_share_of_candidates": 0.9395561625780202,
+ "all_features_within_1pct": 0.0,
+ "all_features_within_5pct": 0.0,
+ "cells_within_1pct": 0.9092453167876052,
+ "per_feature_within_1pct": {
+  "active_mean": 0.0415,
+  "active_min": 0.0702,
+  "active_max": 0.1072,
+  "fwd_psh": 0.4084,
+  "psh_cnt": 0.4084,
+  "syn_cnt": 0.4084,
+  "init_bwd_win": 0.4216,
+  "fin_cnt": 0.8706,
+  "urg_cnt": 0.8716,
+  "active_std": 0.9012,
+  "idle_mean": 0.9104,
+  "idle_min": 0.9113,
+  "idle_max": 0.9497,
+  "idle_std": 0.9605,
+  "flow_iat_mean": 0.9847,
+  "flow_duration": 0.9847,
+  "flow_pkts_s": 0.9847,
+  "flow_iat_max": 0.9848,
+  "fwd_pkts_s": 0.9848,
+  "flow_iat_min": 0.9849,
+  "fwd_iat_min": 0.9859,
+  "fwd_iat_mean": 0.9874,
+  "fwd_iat_tot": 0.9874,
+  "fwd_iat_max": 0.9875,
+  "bwd_pkts_s": 0.9884,
+  "flow_byts_s": 0.989,
+  "fwd_iat_std": 0.9905,
+  "flow_iat_std": 0.9905,
+  "bwd_iat_min": 0.9911,
+  "bwd_iat_max": 0.9918,
+  "bwd_iat_std": 0.9919,
+  "bwd_iat_tot": 0.9921,
+  "bwd_iat_mean": 0.9921,
+  "init_fwd_win": 0.9966,
+  "rst_cnt": 0.9989,
+  "fwd_hdr_len": 0.9997,
+  "bwd_hdr_len": 0.9997,
+  "fwd_seg_min": 0.9999,
+  "ece_cnt": 0.9999,
+  "ack_cnt": 1.0,
+  "bwd_len_mean": 1.0,
+  "bwd_len_min": 1.0,
+  "bwd_len_max": 1.0,
+  "bwd_len_std": 1.0,
+  "bwd_bytes": 1.0,
+  "fwd_pkts": 1.0,
+  "fwd_len_max": 1.0,
+  "fwd_len_std": 1.0,
+  "fwd_len_mean": 1.0,
+  "fwd_len_min": 1.0,
+  "pkt_len_std": 1.0,
+  "down_up_ratio": 1.0,
+  "pkt_len_max": 1.0,
+  "pkt_len_mean": 1.0,
+  "pkt_len_var": 1.0,
+  "pkt_len_min": 1.0,
+  "pkt_size_avg": 1.0,
+  "subflow_bwd_byts": 1.0,
+  "subflow_bwd_pkts": 1.0,
+  "subflow_fwd_byts": 1.0,
+  "bwd_seg_avg": 1.0,
+  "fwd_seg_avg": 1.0,
+  "bwd_pkts": 1.0,
+  "fwd_bytes": 1.0,
+  "fwd_act_data_pkts": 1.0,
+  "subflow_fwd_pkts": 1.0
+ },
+ "by_label": {
+  "Benign": {
+   "n": 23890,
+   "all1": 0.0
+  },
+  "DoS attacks-GoldenEye": {
+   "n": 41508,
+   "all1": 0.0
+  },
+  "DoS attacks-Hulk": {
+   "n": 21099,
+   "all1": 0.0
+  },
+  "DoS attacks-SlowHTTPTest": {
+   "n": 4020,
+   "all1": 0.0
+  },
+  "DoS attacks-Slowloris": {
+   "n": 10986,
+   "all1": 0.0
+  },
+  "FTP-BruteForce": {
+   "n": 48340,
+   "all1": 0.0
+  },
+  "SSH-Bruteforce": {
+   "n": 46901,
+   "all1": 0.0
+  }
+ },
+ "by_day": {
+  "Friday-16-02-2018": {
+   "flows": 173526,
+   "cand": 0.2613,
+   "matched": 0.261
+  },
+  "Thursday-15-02-2018": {
+   "flows": 64392,
+   "cand": 0.9795,
+   "matched": 0.8539
+  },
+  "Wednesday-14-02-2018": {
+   "flows": 103706,
+   "cand": 0.9739,
+   "matched": 0.9303
+  }
+ }
+}

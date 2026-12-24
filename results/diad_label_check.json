@@ -1,0 +1,11 @@
+{
+ "temporal": {
+  "macro_f1": 0.4133,
+  "fpr": 0.4689
+ },
+ "random": {
+  "macro_f1": 0.642,
+  "fpr": 0.3283
+ },
+ "attack_rows_with_ip_pair_seen_in_benign_captures": 0.1324
+}

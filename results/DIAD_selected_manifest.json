@@ -1,0 +1,170 @@
+[
+ {
+  "file": "BenignTraffic.pcap_Flow.csv",
+  "rows_in_file": 183630,
+  "rows_used": 183630,
+  "family": "Benign",
+  "sub_attack": "BenignTraffic"
+ },
+ {
+  "file": "BenignTraffic1.pcap_Flow.csv",
+  "rows_in_file": 84526,
+  "rows_used": 84526,
+  "family": "Benign",
+  "sub_attack": "BenignTraffic"
+ },
+ {
+  "file": "BenignTraffic2.pcap_Flow.csv",
+  "rows_in_file": 91279,
+  "rows_used": 91279,
+  "family": "Benign",
+  "sub_attack": "BenignTraffic"
+ },
+ {
+  "file": "DDoS-ACK_Fragmentation.pcap_Flow.csv",
+  "rows_in_file": 323886,
+  "rows_used": 200000,
+  "family": "DDoS",
+  "sub_attack": "DDoS-ACK_Fragmentation"
+ },
+ {
+  "file": "DDoS-ACK_Fragmentation1.pcap_Flow.csv",
+  "rows_in_file": 137172,
+  "rows_used": 137172,
+  "family": "DDoS",
+  "sub_attack": "DDoS-ACK_Fragmentation"
+ },
+ {
+  "file": "DDoS-ACK_Fragmentation10.pcap_Flow.csv",
+  "rows_in_file": 166796,
+  "rows_used": 166796,
+  "family": "DDoS",
+  "sub_attack": "DDoS-ACK_Fragmentation"
+ },
+ {
+  "file": "DDoS-HTTP_Flood-.pcap_Flow.csv",
+  "rows_in_file": 505720,
+  "rows_used": 200000,
+  "family": "DDoS",
+  "sub_attack": "DDoS-HTTP_Flood"
+ },
+ {
+  "file": "DDoS-ICMP_Flood1.pcap_Flow.csv",
+  "rows_in_file": 8263,
+  "rows_used": 8263,
+  "family": "DDoS",
+  "sub_attack": "DDoS-ICMP_Flood"
+ },
+ {
+  "file": "DDoS-ICMP_Flood10.pcap_Flow.csv",
+  "rows_in_file": 7558,
+  "rows_used": 7558,
+  "family": "DDoS",
+  "sub_attack": "DDoS-ICMP_Flood"
+ },
+ {
+  "file": "DDoS-ICMP_Fragmentation1.pcap_Flow.csv",
+  "rows_in_file": 17480,
+  "rows_used": 17480,
+  "family": "DDoS",
+  "sub_attack": "DDoS-ICMP_Fragmentation"
+ },
+ {
+  "file": "DDoS-ICMP_Fragmentation10.pcap_Flow.csv",
+  "rows_in_file": 14420,
+  "rows_used": 14420,
+  "family": "DDoS",
+  "sub_attack": "DDoS-ICMP_Fragmentation"
+ },
+ {
+  "file": "DNS_Spoofing.pcap_Flow.csv",
+  "rows_in_file": 74856,
+  "rows_used": 74856,
+  "family": "Spoofing",
+  "sub_attack": "DNS_Spoofing"
+ },
+ {
+  "file": "DictionaryBruteForce.pcap_Flow.csv",
+  "rows_in_file": 3619,
+  "rows_used": 3619,
+  "family": "BruteForce",
+  "sub_attack": "DictionaryBruteForce"
+ },
+ {
+  "file": "DoS-HTTP_Flood1.pcap_Flow.csv",
+  "rows_in_file": 710231,
+  "rows_used": 200000,
+  "family": "DoS",
+  "sub_attack": "DoS-HTTP_Flood"
+ },
+ {
+  "file": "DoS-UDP_Flood11.pcap_Flow.csv",
+  "rows_in_file": 57086,
+  "rows_used": 57086,
+  "family": "DoS",
+  "sub_attack": "DoS-UDP_Flood"
+ },
+ {
+  "file": "DoS-UDP_Flood15.pcap_Flow.csv",
+  "rows_in_file": 66453,
+  "rows_used": 66453,
+  "family": "DoS",
+  "sub_attack": "DoS-UDP_Flood"
+ },
+ {
+  "file": "MITM-ArpSpoofing.pcap_Flow.csv",
+  "rows_in_file": 73033,
+  "rows_used": 73033,
+  "family": "Spoofing",
+  "sub_attack": "MITM-ArpSpoofing"
+ },
+ {
+  "file": "MITM-ArpSpoofing1.pcap_Flow.csv",
+  "rows_in_file": 9349,
+  "rows_used": 9349,
+  "family": "Spoofing",
+  "sub_attack": "MITM-ArpSpoofing"
+ },
+ {
+  "file": "Mirai-greeth_flood1.pcap_Flow.csv",
+  "rows_in_file": 10856,
+  "rows_used": 10856,
+  "family": "Mirai",
+  "sub_attack": "Mirai-greeth_flood"
+ },
+ {
+  "file": "Mirai-greeth_flood12.pcap_Flow.csv",
+  "rows_in_file": 6423,
+  "rows_used": 6423,
+  "family": "Mirai",
+  "sub_attack": "Mirai-greeth_flood"
+ },
+ {
+  "file": "SqlInjection.pcap_Flow.csv",
+  "rows_in_file": 6603,
+  "rows_used": 6603,
+  "family": "Web-based",
+  "sub_attack": "SqlInjection"
+ },
+ {
+  "file": "Uploading_Attack.pcap_Flow.csv",
+  "rows_in_file": 1348,
+  "rows_used": 1348,
+  "family": "Web-based",
+  "sub_attack": "Uploading_Attack"
+ },
+ {
+  "file": "VulnerabilityScan.pcap_Flow.csv",
+  "rows_in_file": 442158,
+  "rows_used": 200000,
+  "family": "Recon",
+  "sub_attack": "VulnerabilityScan"
+ },
+ {
+  "file": "XSS.pcap_Flow.csv",
+  "rows_in_file": 3377,
+  "rows_used": 3377,
+  "family": "Web-based",
+  "sub_attack": "XSS"
+ }
+]

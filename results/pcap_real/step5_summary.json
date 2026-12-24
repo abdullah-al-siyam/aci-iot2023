@@ -1,0 +1,51 @@
+{
+ "flows": 1750,
+ "split_share": 0.08914285714285715,
+ "A_all_within_1pct": 0.4742857142857143,
+ "A_all_within_1pct_unsplit": 0.520702634880803,
+ "B_all_within_1pct": 0.3777142857142857,
+ "B_all_within_1pct_unsplit": 0.41468005018820575,
+ "A_cells": 0.9215497835497836,
+ "B_cells": 0.904069264069264,
+ "A_by_label": {
+  "Benign": 0.5333,
+  "DoS attacks-GoldenEye": 0.376,
+  "DoS attacks-Hulk": 0.96,
+  "DoS attacks-Slowloris": 0.248,
+  "SSH-Bruteforce": 0.136
+ },
+ "B_by_label": {
+  "Benign": 0.3067,
+  "DoS attacks-GoldenEye": 0.36,
+  "DoS attacks-Hulk": 0.96,
+  "DoS attacks-Slowloris": 0.268,
+  "SSH-Bruteforce": 0.136
+ },
+ "n_by_label": {
+  "Benign": 750,
+  "SSH-Bruteforce": 250,
+  "DoS attacks-GoldenEye": 250,
+  "DoS attacks-Slowloris": 250,
+  "DoS attacks-Hulk": 250
+ },
+ "A_worst": {
+  "active_min": 0.688,
+  "active_mean": 0.6943,
+  "active_max": 0.7366,
+  "flow_iat_min": 0.7617,
+  "flow_iat_std": 0.8034,
+  "fwd_pkts_s": 0.8211,
+  "flow_iat_mean": 0.8211,
+  "flow_pkts_s": 0.8211
+ },
+ "B_worst": {
+  "flow_iat_mean": 0.6943,
+  "flow_pkts_s": 0.6949,
+  "fwd_pkts_s": 0.6949,
+  "flow_duration": 0.6954,
+  "flow_iat_std": 0.7029,
+  "flow_iat_max": 0.72,
+  "flow_iat_min": 0.7446,
+  "flow_byts_s": 0.7566
+ }
+}

@@ -1,0 +1,2 @@
+./run_ids2018_resume.sh: line 13: syntax error near unexpected token `>'
+./run_ids2018_resume.sh: line 13: `  run python3 -m src.run_defense_ext --ds ids2018 --backbones $b --seeds $s          >>> logs/I_E6ext.log 2>&1'

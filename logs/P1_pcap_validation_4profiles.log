@@ -1,0 +1,24 @@
+pcaps written: DoS-HTTP
+pcaps written: SYN-flood
+pcaps written: UDP-flood
+pcaps written: DNS
+pcaps written: Slowloris
+pcaps written: Port-scan
+pcaps written: Brute-force
+cross-check agreement 0.997037037037037
+aci/v1 flows 2100 all<=1% 0.0 all<=5% 0.0 cells<=1% 0.7892 identities 0.0
+   worst: {'subflow_fwd_byts': 0.011428571428571429, 'pkt_size_avg': 0.0380952380952381, 'flow_iat_min': 0.10857142857142857, 'fwd_iat_min': 0.11047619047619048, 'subflow_fwd_pkts': 0.11523809523809524, 'pkt_len_var': 0.16857142857142857, 'pkt_len_mean': 0.19285714285714287, 'flow_iat_std': 0.22095238095238096}
+aci/v2 flows 3150 all<=1% 0.9314 all<=5% 0.9568 cells<=1% 0.997 identities 1.0
+   worst: {'active_mean': 0.9587301587301588, 'active_std': 0.9587301587301588, 'active_max': 0.9587301587301588, 'active_min': 0.979047619047619, 'flow_iat_std': 0.9841269841269841, 'flow_iat_max': 0.9857142857142858, 'flow_iat_min': 0.993015873015873, 'fwd_iat_max': 0.9946031746031746}
+aseados/v1 flows 2100 all<=1% 0.0 all<=5% 0.0 cells<=1% 0.8339 identities 0.0
+   worst: {'pkt_len_mean': 0.010952380952380953, 'pkt_len_var': 0.08904761904761904, 'flow_iat_min': 0.10857142857142857, 'fwd_iat_min': 0.11047619047619048, 'pkt_len_std': 0.20952380952380953, 'flow_iat_std': 0.22095238095238096, 'fwd_len_std': 0.22476190476190477, 'fwd_act_data_pkts': 0.28714285714285714}
+aseados/v2 flows 3150 all<=1% 0.9314 all<=5% 0.9568 cells<=1% 0.9948 identities 1.0
+   worst: {'active_mean': 0.9587301587301588, 'active_std': 0.9587301587301588, 'active_max': 0.9587301587301588, 'idle_mean': 0.9587301587301588, 'idle_std': 0.9587301587301588, 'idle_min': 0.9587301587301588, 'active_min': 0.979047619047619, 'flow_iat_std': 0.9841269841269841}
+diad/v1 flows 2100 all<=1% 0.0 all<=5% 0.0 cells<=1% 0.7998 identities 0.0
+   worst: {'subflow_fwd_byts': 0.0009523809523809524, 'pkt_size_avg': 0.0380952380952381, 'flow_iat_min': 0.10857142857142857, 'fwd_iat_min': 0.11047619047619048, 'subflow_fwd_pkts': 0.11714285714285715, 'pkt_len_var': 0.16857142857142857, 'pkt_len_mean': 0.19285714285714287, 'flow_iat_std': 0.22095238095238096}
+diad/v2 flows 3150 all<=1% 0.913 all<=5% 0.9384 cells<=1% 0.9943 identities 1.0
+   worst: {'active_mean': 0.9587301587301588, 'active_std': 0.9587301587301588, 'active_max': 0.9587301587301588, 'idle_mean': 0.9587301587301588, 'idle_std': 0.9587301587301588, 'idle_min': 0.9587301587301588, 'active_min': 0.979047619047619, 'subflow_fwd_pkts': 0.9815873015873016}
+ids2018/v1 flows 2100 all<=1% 0.0 all<=5% 0.0062 cells<=1% 0.8302 identities 0.0
+   worst: {'pkt_size_avg': 0.0380952380952381, 'flow_iat_min': 0.10857142857142857, 'fwd_iat_min': 0.11047619047619048, 'pkt_len_var': 0.16857142857142857, 'pkt_len_mean': 0.19285714285714287, 'flow_iat_std': 0.22095238095238096, 'fwd_len_std': 0.22476190476190477, 'pkt_len_std': 0.24047619047619048}
+ids2018/v2 flows 3150 all<=1% 0.9314 all<=5% 0.9568 cells<=1% 0.9951 identities 1.0
+   worst: {'active_mean': 0.9587301587301588, 'active_std': 0.9587301587301588, 'active_max': 0.9587301587301588, 'idle_mean': 0.9587301587301588, 'idle_std': 0.9587301587301588, 'idle_min': 0.9587301587301588, 'active_min': 0.979047619047619, 'flow_iat_std': 0.9841269841269841}

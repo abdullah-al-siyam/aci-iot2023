@@ -1,0 +1,3 @@
+dataset,backbone,seed,variant,n_features,n_dropped,n_invariant,fusion_w,clean_macro_f1,clean_fpr,attack_pool_clean_detection,PS-BB high robust_detection,PS-BB high unseen-dummy(400B) robust_detection,train_time_s,quarantine_rate_clean_benign
+ids2018,MLP,4,Standard (no server-side features),48,18,,,0.9851158688054829,0.002266666666666667,0.9946666666666667,0.0,0.0026666666666666666,144.14279532432556,
+ids2018,MLP,4,ARCADE full (no server-side features),48,18,9.0,0.5,0.9847108538698688,0.0013333333333333333,0.9866666666666667,0.9866666666666667,0.9866666666666667,144.14279532432556,0.0102
