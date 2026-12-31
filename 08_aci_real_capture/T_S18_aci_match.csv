@@ -1,0 +1,6 @@
+cls,n,cand,matched,share
+Benign Pcaps,15963,12183,9112,0.5708
+Brute Force Pcaps,20000,18174,14472,0.7236
+DoS_Pcaps,20000,67,45,0.0022
+Recon Pcaps,20000,15467,15137,0.7568
+Spoofing Pcaps,20000,18657,14297,0.7148

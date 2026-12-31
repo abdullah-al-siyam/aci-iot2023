@@ -1,0 +1,7 @@
+label,n,A,B,A_nontiming,B_nontiming
+Benign,300,0.723,0.273,0.963,0.963
+DNS Flood,22,0.864,0.545,1.0,1.0
+Dictionary Attack,300,0.51,0.39,0.993,0.993
+Recon,300,0.98,0.567,1.0,1.0
+Slowloris,10,0.8,0.6,1.0,1.0
+UDP Flood,1,1.0,0.0,1.0,1.0
